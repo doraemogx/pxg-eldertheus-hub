@@ -2,6 +2,296 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-26-11-2026",
+      "date": "26/11/2026",
+      "title": "Atualização PXG · 26/11/2026",
+      "body": "Disponível a partir de 27/11/2026 às 07:40 (ajustado ao seu fuso horário). \nNovidades \nAdicionamos a quinta e última parte da Team Rocket Storyline, a Giovanni’s Return Quest. O início dessa etapa ocorre por meio do NPC Looker, localizado na delegacia de Goldenrod. \nObservação: Conforme informado em divulgações anteriores, apenas jogadores que já concluíram a The Time Traveler Quest poderão iniciar essa nova etapa da storyline. \nObservação: Em determinadas etapas da Giovanni’s Return Quest, também será necessário ter concluído as missões Silver’s Journey, Johto Pokémon League e Mewtwo Main Quest para avançar. \nAdicionamos uma nova ilha ao continente de Johto, o Mount Quena. O local possui áreas de caça de diversos Pokémon BUG-type, com destaque para o Pokémon Yanmega. \nSobre o farm pós-Giovanni’s Return Quest \nPara que os jogadores tenham as informações necessárias para escolher a dificuldade da quest, detalhamos abaixo a progressão para obtenção do T1H Speedster, considerando que a quest também possui outras recompensas. \nO T1H Speedster poderá ser adquirido por 500 Gold Rocket Coins. \nAo concluir toda a quest na dificuldade Normal, o jogador receberá um total de 170 Gold Rocket Coins, distribuídas entre os diferentes desafios. \nAo concluir toda a quest na dificuldade Hard, o jogador receberá um total de 205 Gold Rocket Coins, distribuídas entre os diferentes desafios. \nAo concluir toda a quest na dificuldade Extreme, o jogador receberá um total de 300 Gold Rocket Coins, incluindo as 50 Gold Rocket Coins concedidas pelo Extreme Challenge. \nO farm pós-quest será composto por diversos conteúdos mensais. \nJogadores que concluírem a quest nas dificuldades Normal ou Hard poderão obter o T1H Speedster no terceiro mês ao somar as Gold Rocket Coins recebidas durante a quest às adquiridas nos conteúdos mensais. \nObservação: A quantidade de moedas restantes dependerá da dificuldade escolhida e da quantidade de conteúdos mensais realizados. \nJogadores que concluírem a quest na dificuldade Extreme poderão obter o T1H Speedster no segundo mês ao somar as Gold Rocket Coins recebidas durante a quest às adquiridas nos conteúdos mensais. \nOs conteúdos mensais poderão ser realizados no mesmo mês em que o jogador concluir a quest. \nObservação: No lançamento dos conteúdos mensais, divulgaremos informações mais detalhadas sobre seu funcionamento. \nAlterações Gerais \nAdicionamos uma nova aba Conta à janela de opções, permitindo alterar o e-mail ou a senha diretamente pelo client, sem a necessidade de acessar o site. \nObservação: Também realizamos pequenas alterações na tela de login, incluindo um botão que permite visualizar a senha digitada. \nAtualizamos visualmente o ataque Thunder adaptado. \nAtualizamos visualmente os Pokémon Persian e Shiny Persian. \nAlteramos o ataque Psychic do Pokémon Meowstic para sua versão instantânea. \nAtualizamos o mapa da delegacia de Goldenrod para adequá-lo à nova missão adicionada ao jogo. \nAdicionamos lockers e zonas de proteção em determinadas áreas do mapa de Johto para atender às necessidades da nova missão. \nRemovemos a possibilidade de o Pokémon Shiny Venusaur selvagem utilizar o ataque Vine Grab. \nRevisamos a frequência de uso dos ataques do Pokémon Butterfree selvagem. \nAtualizamos o ícone do ataque Dragon Blast. \nAceleramos a animação da versão em área do ataque Solar Beam nos casos em que o Pokémon não possui uma animação exclusiva para o ataque. \nReduzimos a distância de acerto do ataque Metal Claw do Pokémon Mega Metagross. \nAlteramos a entrada do Indigo Plateau para exibir opções de acesso às diferentes versões do local quando o jogador estiver na etapa da versão destruída da Rainbow Hero. \nAdicionamos o novo ataque King’s Roar ao Pokémon TM Slaking. Devido a essa alteração, revisamos os tempos de recarga de seus ataques. \nObservação: Os tempos de recarga atualizados não correspondem mais aos apresentados em seu spotlight. \nAlteramos as cores dos ataques da TM Shiny Delphox e atualizamos o visual do ataque Mystical Fire. \nAlterações em Pokémon \nMega Meganium - Ajuste \nAlteramos o ataque Solar Beam adaptado para que não aplique mais a condição negativa BLIND. \nObservação: Essa alteração afeta todos os Pokémon que utilizam essa versão do ataque. \nAdicionamos o ataque Sweet Scent. \nShiny Bellossom - Buff \nAumentamos o bônus de velocidade de movimento concedido pelo ataque Sunny Day. \nShiny Girafarig - Buff \nRemovemos os ataques Nasty Plot e Stored Power. \nAdicionamos o ataque Psy Impact. \nRevisamos a força do combo em área. \nShiny Flareon - Buff \nAumentamos levemente a velocidade de movimento. \nDachsbun - Buff \nAumentamos a velocidade de movimento. \nGothitelle - Buff \nReduzimos o tempo de recarga do ataque Instant Teleportation de 90 para 50 segundos. \nTM Alolan Raticate - Buff \nTM Shiny Magneton - Buff \nRemovemos o ataque Flash Cannon. \nAdicionamos o ataque Steel Beam. \nTM Shiny Ariados - Buff \nRemovemos os ataques Infestation e Megahorn. \nAdicionamos o ataque Pounce. \nAlteramos o ataque X-Scissor para sua versão em área, revisamos levemente seu visual e aumentamos sua área de efeito. \nRevisamos a força dos ataques em área. \nObservação: O dano total em área foi mantido. \nTM Shiny Politoed - Buff \nRemovemos o ataque Tongue Grap. \nAdicionamos o ataque Water Pulse. \nTM Dusknoir - Buff \nRemovemos os ataques Shadow Cannon e Shadow Sneak. \nAdicionamos os ataques Astonish e Hex. \nTM Shiny Rhydon - Buff \nRemovemos o ataque Bulldoze. \nAdicionamos o ataque Earthquake. \nTM Metagross - Buff \nRemovemos o ataque Psy Impact. \nAdicionamos o ataque Hone Claws. \nAlteramos o ataque Psyshock para sua versão em área. \nAumentamos levemente a força do ataque Psychic. \nTM Electivire - Buff \nRemovemos o ataque Focus Blast. \nAdicionamos o ataque Thunder. \nTM Magmortar - Buff \nRemovemos os ataques Fire Blast e Flamethrower. \nAdicionamos os ataques Temper Flare e Sunny Day. \nTM Shiny Dodrio - Buff \nRemovemos o ataque Brave Bird. \nAdicionamos o ataque Swords Dance. \nReduzimos levemente a força dos ataques de alvo único. \nTM Mega Kangaskhan - Buff \nAdicionamos o ataque Anger Release. \nCorreções \nCorrigimos um erro de mapa na Ilex Forest. \nCorrigimos um erro de mapa próximo à Union Cave que fazia com que algumas decorações fossem exibidas em posições incorretas. \nCorrigimos um erro de mapa que fazia com que dois pilares fossem exibidos no canto do archway do Museu de Altomare. \nCorrigimos um erro que fazia com que o target selecionado fosse perdido ao trocar de Pokémon durante o modo Pokéview. \nFonte: canal oficial do PokeXGames no Discord. \nGiovanni's Return Quest \nOlá, treinadores! \nA Giovanni's Return Quest está chegando para marcar o quinto e último capítulo da Team Rocket Storyline! \nCom o destino de Johto em jogo, chegou a hora de enfrentar os desafios deste último capítulo e descobrir até onde Giovanni está disposto a ir para concretizar seus planos. E, desta vez, vocês poderão escolher como desejam enfrentar essa jornada! \nRequisitos de Acesso \nPara iniciar e avançar na Giovanni's Return Quest, os jogadores deverão atender aos seguintes requisitos: \nNível 500 ou superior. \nJohto Pokémon League Quest \nThe Time Traveler Quest \nRival's Path: Silver's Journey \nMewtwo Main Quest \nSistema de Dificuldades \nA Giovanni's Return Quest contará com três níveis de dificuldade: Normal, Hard e Extreme. Na maioria dos desafios, os jogadores poderão escolher a dificuldade em que desejam realizá-los, de acordo com sua preparação e seus objetivos. \nAs dificuldades serão balanceadas considerando os seguintes Pokémon: \nNormal: Pokémon Tier 2. \nHard: Pokémon T1H. \nExtreme: Pokémon TM. \nIndependentemente da dificuldade escolhida, todos os jogadores que concluírem a Quest receberão um TM Collection da função Burst Damage Dealer, acompanhado de um item que permite aumentar o boost do Pokémon de +70 para +80, além de todas as demais recompensas principais, que serão descobertas ao finalizar a aventura! \nAo longo dessa história, vocês acompanharam cada etapa do plano elaborado por Archer, Ariana, Proton e Petrel: desde a arrecadação de dinheiro por meio da venda dos rabos dos Slowpoke que vivem próximos a Azalea, passando pelos testes com o sinal de rádio que deixaram os Gyarados do Lake of Rage furiosos, até a tomada da Radio Tower de Goldenrod, na tentativa de trazer Giovanni de volta de seu exílio, e a criação da temida Dark Ball, que trouxe Pokémon do passado para Johto devido às atividades traiçoeiras do Iron-Masked Marauder. \nAgora, no quinto e último capítulo dessa história, Giovanni finalmente começa a colocar em prática seu plano final, meticulosamente elaborado durante os três longos anos em que esteve ausente. \nA história toma um rumo sombrio com a produção em massa das Dark Balls. Roubos constantes se espalham pela região, a polícia está à beira do colapso e Johto está prestes a cair diante do crescente poder da Equipe Rocket. O único trunfo da polícia é a recente prisão do Iron-Masked Marauder, que aguarda em sua cela o momento de seu interrogatório. \nA diferença estará nas bonificações adicionais. Quanto maior a dificuldade, maior será a quantidade de Gold Rocket Coins obtidas, permitindo acelerar, no conteúdo pós-Quest, a obtenção dos Pokémon T1H Speedsters e de outras recompensas. \nObservação: Os jogadores também poderão combinar diferentes dificuldades ao longo da Quest, escolhendo uma dificuldade para cada conteúdo. Dessa forma, a quantidade de Gold Rocket Coins obtidas poderá variar conforme as dificuldades escolhidas, permitindo alcançar quantidades intermediárias de moedas. \nDesafio Extremo \nPara os treinadores que desejam colocar suas habilidades à prova, preparamos um desafio especial! \nO Desafio Extremo consiste em concluir todos os conteúdos da Giovanni's Return Quest na dificuldade Extreme, sem optar pelas dificuldades Normal ou Hard em nenhum deles. \nOs jogadores que cumprirem esse requisito receberão uma bonificação de 50 Gold Rocket Coins e 100 Silver Rocket Coins adicionais, além de um Avatar e um Background exclusivos, ambos comercializáveis. \nImportante: O Desafio Extremo só poderá ser realizado durante a primeira conclusão da Quest. Caso o jogador conclua qualquer um dos desafios nas dificuldades Normal ou Hard, não será possível refazê-lo posteriormente na dificuldade Extreme para obter as recompensas do Desafio Extremo. \nNão é necessário completar o Desafio Extremo para finalizar a Quest ou receber suas recompensas principais. Os jogadores poderão combinar dificuldades livremente, mas a bonificação especial será concedida exclusivamente àqueles que concluírem todos os conteúdos no Extreme durante sua primeira realização da Quest. \nRecompensas e Conteúdo Pós-Quest \nA conclusão da Giovanni's Return Quest marcará o fim de uma longa jornada, mas isso não significa que os desafios terminarão por aqui! \nDiferentemente de outras Quests, a Giovanni's Return Quest não desbloqueará uma Mystery Dungeon. Em vez disso, alguns dos desafios encontrados durante a história se tornarão atividades repetíveis após sua conclusão. \nEssas atividades permitirão obter Gold Rocket Coins e Silver Rocket Coins, moedas que poderão ser trocadas por Pokémon T1H Speedsters e outras recompensas que serão reveladas futuramente. \nObservação: O conteúdo pós-Quest estará disponível a partir do dia 04/12, uma semana após o lançamento da Giovanni's Return Quest. \nAssim, os jogadores poderão continuar progredindo no conteúdo pós-Quest, escolhendo as dificuldades que melhor se adaptem à sua preparação e ao ritmo de farm desejado. \nRecomendação: Não deixem de manter os sons do jogo ativados para aproveitar a experiência completa! Dedicamos atenção especial aos aspectos sonoros da Quest, principalmente em suas etapas mais avançadas. \nLocal de início: Os jogadores interessados em iniciar a Giovanni's Return Quest deverão continuar de onde pararam na The Time Traveler Quest, dirigindo-se à delegacia de Goldenrod, onde encontrarão o Iron-Masked Marauder preso em sua cela. \nDepois de tantos confrontos com a Equipe Rocket, chegou o momento de descobrir o desfecho dos planos de Giovanni e encerrar uma história que acompanhou os treinadores ao longo de cinco Quests. \nVocês estão preparados para o capítulo final da Team Rocket Storyline?",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 27/11/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos a quinta e última parte da Team Rocket Storyline, a Giovanni’s Return Quest. O início dessa etapa ocorre por meio do NPC Looker, localizado na delegacia de Goldenrod.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Conforme informado em divulgações anteriores, apenas jogadores que já concluíram a The Time Traveler Quest poderão iniciar essa nova etapa da storyline.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Em determinadas etapas da Giovanni’s Return Quest, também será necessário ter concluído as missões Silver’s Journey, Johto Pokémon League e Mewtwo Main Quest para avançar.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos uma nova ilha ao continente de Johto, o Mount Quena. O local possui áreas de caça de diversos Pokémon BUG-type, com destaque para o Pokémon Yanmega.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Sobre o farm pós-Giovanni’s Return Quest",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Para que os jogadores tenham as informações necessárias para escolher a dificuldade da quest, detalhamos abaixo a progressão para obtenção do T1H Speedster, considerando que a quest também possui outras recompensas.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "O T1H Speedster poderá ser adquirido por 500 Gold Rocket Coins.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Ao concluir toda a quest na dificuldade Normal, o jogador receberá um total de 170 Gold Rocket Coins, distribuídas entre os diferentes desafios.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Ao concluir toda a quest na dificuldade Hard, o jogador receberá um total de 205 Gold Rocket Coins, distribuídas entre os diferentes desafios.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Ao concluir toda a quest na dificuldade Extreme, o jogador receberá um total de 300 Gold Rocket Coins, incluindo as 50 Gold Rocket Coins concedidas pelo Extreme Challenge.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "O farm pós-quest será composto por diversos conteúdos mensais.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Jogadores que concluírem a quest nas dificuldades Normal ou Hard poderão obter o T1H Speedster no terceiro mês ao somar as Gold Rocket Coins recebidas durante a quest às adquiridas nos conteúdos mensais.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: A quantidade de moedas restantes dependerá da dificuldade escolhida e da quantidade de conteúdos mensais realizados.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Jogadores que concluírem a quest na dificuldade Extreme poderão obter o T1H Speedster no segundo mês ao somar as Gold Rocket Coins recebidas durante a quest às adquiridas nos conteúdos mensais.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Os conteúdos mensais poderão ser realizados no mesmo mês em que o jogador concluir a quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: No lançamento dos conteúdos mensais, divulgaremos informações mais detalhadas sobre seu funcionamento.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos uma nova aba Conta à janela de opções, permitindo alterar o e-mail ou a senha diretamente pelo client, sem a necessidade de acessar o site.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Também realizamos pequenas alterações na tela de login, incluindo um botão que permite visualizar a senha digitada.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos visualmente o ataque Thunder adaptado.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos visualmente os Pokémon Persian e Shiny Persian.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o ataque Psychic do Pokémon Meowstic para sua versão instantânea.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos o mapa da delegacia de Goldenrod para adequá-lo à nova missão adicionada ao jogo.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos lockers e zonas de proteção em determinadas áreas do mapa de Johto para atender às necessidades da nova missão.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos a possibilidade de o Pokémon Shiny Venusaur selvagem utilizar o ataque Vine Grab.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Revisamos a frequência de uso dos ataques do Pokémon Butterfree selvagem.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos o ícone do ataque Dragon Blast.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aceleramos a animação da versão em área do ataque Solar Beam nos casos em que o Pokémon não possui uma animação exclusiva para o ataque.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos a distância de acerto do ataque Metal Claw do Pokémon Mega Metagross.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos a entrada do Indigo Plateau para exibir opções de acesso às diferentes versões do local quando o jogador estiver na etapa da versão destruída da Rainbow Hero.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos o novo ataque King’s Roar ao Pokémon TM Slaking. Devido a essa alteração, revisamos os tempos de recarga de seus ataques.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Os tempos de recarga atualizados não correspondem mais aos apresentados em seu spotlight.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos as cores dos ataques da TM Shiny Delphox e atualizamos o visual do ataque Mystical Fire.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o ataque Solar Beam adaptado para que não aplique mais a condição negativa BLIND.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Essa alteração afeta todos os Pokémon que utilizam essa versão do ataque.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-23-11-2026",
       "date": "23/11/2026",
       "title": "Atualização PXG · 23/11/2026",
