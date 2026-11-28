@@ -2,6 +2,88 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-27-11-2026",
+      "date": "27/11/2026",
+      "title": "Atualização PXG · 27/11/2026",
+      "body": "Já disponível. \nAlterações Gerais \nAlteramos o ataque Grassy Terrain do Pokémon TM Tangrowth para que não cure mais personagens. \nCorreções \nCorrigimos um erro que impedia a conclusão da luta contra a Rocket Airship. \nCorrigimos um erro que fazia com que alguns Mega Pokémon fossem exibidos como Shiny Mega no launcher do jogo. \nCorrigimos um erro na descrição do ataque X-Scissor do Pokémon TM Shiny Ariados. \nCorrigimos um erro que fazia com que o ataque Sludge Bomb do Pokémon TM Shiny Tentacruel não exibisse seu efeito visual. \nCorrigimos um erro relacionado ao ouro encontrado em algumas instâncias da arena do Rocket Grunt Malefic durante a Giovanni's Return Quest. \nCorrigimos um erro que permitia que determinados ataques curassem a vida do personagem durante algumas dungeons da Giovanni's Return Quest. \n27/11 · Guia da Giovanni Return \nQuests: Giovanni Return. Novo guia da quest Giovanni Return, a final de Johto, montado a partir do spoiler dos jogadores enquanto a wiki oficial não publica: as 5 partes com os NPCs, as dungeons do MT Silver, os duelos da Liga, o Celebi e a nave da Equipe Rocket, com as coordenadas para copiar ou ver no mapa.",
+      "sections": [
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o ataque Grassy Terrain do Pokémon TM Tangrowth para que não cure mais personagens.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que impedia a conclusão da luta contra a Rocket Airship.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que alguns Mega Pokémon fossem exibidos como Shiny Mega no launcher do jogo.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro na descrição do ataque X-Scissor do Pokémon TM Shiny Ariados.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que o ataque Sludge Bomb do Pokémon TM Shiny Tentacruel não exibisse seu efeito visual.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro relacionado ao ouro encontrado em algumas instâncias da arena do Rocket Grunt Malefic durante a Giovanni's Return Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia que determinados ataques curassem a vida do personagem durante algumas dungeons da Giovanni's Return Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "27/11 · Guia da Giovanni Return",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Quests: Giovanni Return. Novo guia da quest Giovanni Return, a final de Johto, montado a partir do spoiler dos jogadores enquanto a wiki oficial não publica: as 5 partes com os NPCs, as dungeons do MT Silver, os duelos da Liga, o Celebi e a nave da Equipe Rocket, com as coordenadas para copiar ou ver no mapa.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-26-11-2026",
       "date": "26/11/2026",
       "title": "Atualização PXG · 26/11/2026",
