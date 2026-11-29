@@ -1,0 +1,22 @@
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+const browser=await chromium.launch({headless:true});const report=[];fs.mkdirSync('test-output',{recursive:true});
+try{
+for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
+ const p=await browser.newPage({viewport,deviceScaleFactor:1});const errors=[];p.on('pageerror',e=>errors.push(String(e)));
+ await p.goto('http://localhost:8000/',{waitUntil:'domcontentloaded'});await p.waitForSelector('.atlas-cover',{timeout:15000});
+ await p.waitForTimeout(1200);
+ for(const route of ['home','professions','professor','engenheiro','aventureiro','estilista','hunts','team','catch','runes','stars','gauntlet','planner','guides','quests-atlas','nightmare-atlas','updates']){
+  await p.evaluate(x=>location.hash=x,route);await p.waitForTimeout(400);
+  const data=await p.evaluate(()=>({content:document.querySelector('#page')?.innerText.length||0,overflow:document.documentElement.scrollWidth>innerWidth+2,external:[...document.querySelectorAll('a[href]')].filter(a=>a.getClientRects().length&&!a.hidden&&new URL(a.href,location.href).origin!==location.origin).length}));
+  report.push({viewport:viewport.width,route,...data});
+  if(!data.content||data.external)throw Error(JSON.stringify(report.at(-1)));
+  if(['home','professions','professor','planner'].includes(route))await p.screenshot({path:'test-output/'+viewport.width+'-'+route+'.png',fullPage:false});
+ }
+ await p.evaluate(()=>location.hash='planner');await p.waitForSelector('#ac-xp');
+ await p.fill('#ac-xp','105');await p.fill('#ac-craft','20');await p.fill('#ac-qty','3');await p.fill('#ac-stock','4');
+ if(await p.locator('#ac-count').innerText()!=='6'||await p.locator('#ac-missing').innerText()!=='14')throw Error('Material calculation mismatch');
+ await p.locator('[data-goal="0"]').check();await p.reload();await p.waitForSelector('[data-goal="0"]');if(!await p.locator('[data-goal="0"]').isChecked())throw Error('Checklist persistence failed');
+ if(errors.length)throw Error(errors.join('\n'));await p.close();
+}
+}finally{fs.writeFileSync('test-output/report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));await browser.close();}
