@@ -67,7 +67,8 @@ def quest_data():
         title=clean(h.get_text(" ",strip=True)).replace("[editar]","").strip()
         if not title: continue
         chunks=[]
-        for sib in h.next_siblings:
+        anchor=h.parent if h.parent and "mw-heading" in " ".join(h.parent.get("class",[])) else h
+        for sib in anchor.next_siblings:
             if getattr(sib,"name",None) in ("h1","h2"): break
             if hasattr(sib,"get_text"): chunks.append(clean(sib.get_text(" ",strip=True)))
         joined=" ".join(chunks)
@@ -77,11 +78,13 @@ def quest_data():
         out.append({"name":title,"level":int(level.group(1))})
     if len(out)<10: raise ValueError("Quest markup changed; retained previous dataset")
     return out
-def pages_data():
+def pages_data(previous=None):
     # Index PT-language titles and revision metadata, not bulk copying article text.
-    rows=[]; cont={}
-    for _ in range(40):
-        d=api({"action":"query","generator":"allpages","gapnamespace":0,"gaplimit":100,"prop":"revisions","rvprop":"ids|timestamp",**cont})
+    previous=previous or {}
+    cont=previous.get('indexContinuation',{}) if not previous.get('indexComplete') else {}
+    rows=list(previous.get('pages',[])) if cont else []
+    for _ in range(30):
+        d=api({"action":"query","generator":"allpages","gapnamespace":0,"gaplimit":500,"prop":"revisions","rvprop":"ids|timestamp",**cont})
         if "error" in d: raise ValueError(str(d["error"]))
         for p in d.get("query",{}).get("pages",{}).values():
             title=p.get("title",""); rev=(p.get("revisions") or [{}])[0]
@@ -91,11 +94,11 @@ def pages_data():
         if not cont: break
         time.sleep(.25)
     if not rows: raise ValueError("Empty index")
-    return {"pages":rows,"indexComplete":not bool(cont)}
+    return {"pages":list({r["title"]:r for r in rows}.values()),"indexComplete":not bool(cont),"indexContinuation":cont}
 def main():
     old=json.loads(OUT.read_text()) if OUT.exists() else {}
     result=dict(old); errors={}
-    for key,func in [("pages",pages_data),("students",student_data),("quests",quest_data)]:
+    for key,func in [("pages",lambda: pages_data(old)),("students",student_data),("quests",quest_data)]:
         try:
             value=func()
             if key=="pages": result.update(value)
