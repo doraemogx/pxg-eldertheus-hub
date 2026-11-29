@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "reviewed": "2026-11-29",
+  "guides": [
+    {
+      "id": "regional",
+      "group": "Johto",
+      "title": "Nível regional",
+      "source": "Regional Level",
+      "icon": "map",
+      "summary": "A jornada de Johto possui progressão independente do nível geral, de 5 a 200.",
+      "steps": [
+        "Fale com Hiro e escolha iniciar a jornada.",
+        "Evolua até o nível regional 200 para recuperar seu poder normal em Johto.",
+        "No nível regional 200 a EXP acumulada é incorporada ao nível geral."
+      ],
+      "tip": "Nível 598 não substitui automaticamente a progressão regional. Confira se já foi concluída na conta."
+    },
+    {
+      "id": "hiro",
+      "group": "Johto",
+      "title": "NPC Hiro",
+      "source": "NPC Hiro",
+      "icon": "map",
+      "summary": "Hiro administra a escolha de progressão regional.",
+      "steps": [
+        "Se já concluiu Johto com outro personagem elegível, a opção de pular pode estar disponível.",
+        "Ao completar a jornada: 129kk de EXP bônus, 15 Premier Balls, 5 Pokélog Boosters e cinco Condensed Mysteries de cada cor azul e vermelha."
+      ],
+      "tip": "Não pule sem avaliar a perda das recompensas."
+    },
+    {
+      "id": "mystery",
+      "group": "Johto",
+      "title": "Mystery Dungeons",
+      "source": "Mystery Dungeons",
+      "icon": "battle",
+      "summary": "Rejogue desafios de missões que você já concluiu.",
+      "steps": [
+        "Abra a interface de Mystery Dungeons e confira os desafios liberados.",
+        "Compare energia consumida e recompensa em cada dificuldade.",
+        "Escolha a dificuldade compatível com sua equipe."
+      ],
+      "tip": "Maior dificuldade não implica melhor experiência por energia."
+    },
+    {
+      "id": "nightmare",
+      "group": "Nightmare",
+      "title": "Nightmare World",
+      "source": "Nightmare World",
+      "icon": "moon",
+      "summary": "Área de progressão avançada recomendada a partir do nível 300.",
+      "steps": [
+        "Verifique se sua introdução ao Nightmare World foi concluída.",
+        "Consulte o nível Nightmare e os requisitos de cada atividade.",
+        "Planeje consumíveis específicos, acesso e retorno antes de iniciar."
+      ],
+      "tip": "O nível Nightmare adiciona poder apenas nessa dimensão; não confundir com nível geral."
+    },
+    {
+      "id": "rifts",
+      "group": "Nightmare",
+      "title": "Nightmare Rifts",
+      "source": "Nightmare Rifts",
+      "icon": "moon",
+      "summary": "Dungeons avançadas abertas por Rift Crystals negociáveis.",
+      "steps": [
+        "Obtenha o cristal específico via Arqueólogo, Cozinheiro ou comércio.",
+        "Verifique requisitos e monte a equipe.",
+        "Escolha a categoria Épica ou Mítica e evite armadilhas."
+      ],
+      "tip": "Uma morte encerra o progresso da Rift e o cristal gasto não retorna."
+    },
+    {
+      "id": "lab",
+      "group": "Nightmare",
+      "title": "Ultra Lab",
+      "source": "Ultra Lab",
+      "icon": "battle",
+      "summary": "Conteúdo de alto nível, especialmente interessante para equipamentos T8.",
+      "steps": [
+        "Confirme Sarkies Quest e desbloqueios do laboratório.",
+        "Prepare a equipe e identifique as mecânicas dos minibosses.",
+        "Use Access Card para o Advanced Ultra Lab quando elegível."
+      ],
+      "tip": "Nível 598 atende ao requisito 550; ainda é necessário confirmar acesso e grupo."
+    },
+    {
+      "id": "jenny",
+      "group": "Nightmare",
+      "title": "Daily da Officer Jenny",
+      "source": "Nightmare Officer Jenny",
+      "icon": "daily",
+      "summary": "Atividade de Nightmare com recompensa documentada de 3.000 Nightmare EXP e 5 tokens, além de EXP variável.",
+      "steps": [
+        "Fale com Police Officer na entrada da Resistência de Cerulean para liberar a atividade.",
+        "Consulte a missão atual e complete seus objetivos.",
+        "Retorne ao NPC e confira o limite diário de tokens."
+      ],
+      "tip": "Requisito de nível geral: 300."
+    },
+    {
+      "id": "questlog",
+      "group": "Exploração",
+      "title": "Registro de missões",
+      "source": "Registro de Missões",
+      "icon": "map",
+      "summary": "Organize quests e tasks por progresso, região e requisitos.",
+      "steps": [
+        "Abra o registro de missões no cliente.",
+        "Use os filtros de região, nível e situação.",
+        "Veja o ponto inicial no mapa e marque a atividade após concluí-la."
+      ],
+      "tip": "O nível 598 é apenas um dos requisitos; valide pré-quests e Nightmare Level."
+    },
+    {
+      "id": "quests",
+      "group": "Exploração",
+      "title": "Quests",
+      "source": "Quests",
+      "icon": "map",
+      "summary": "Missões com requisitos e recompensas específicas por região.",
+      "steps": [
+        "Defina o objetivo: acesso, recompensa, progressão ou coleção.",
+        "Verifique nível, VIP e pré-requisitos.",
+        "Conclua as etapas na ordem solicitada e registre a recompensa."
+      ],
+      "tip": "Priorize quests que abrem conteúdos ainda inacessíveis ou concedem pontos de constelação."
+    },
+    {
+      "id": "tasks",
+      "group": "Exploração",
+      "title": "Tasks",
+      "source": "Tasks",
+      "icon": "daily",
+      "summary": "Tarefas de combate e aventura organizadas por região.",
+      "steps": [
+        "Filtre por região e nível.",
+        "Confira NPC, objetivo e recompensa.",
+        "Combine a task com uma hunt compatível; marque a tarefa concluída."
+      ],
+      "tip": "Não confunda EXP da recompensa com XP por hora da hunt."
+    },
+    {
+      "id": "dz",
+      "group": "Combate",
+      "title": "Dimensional Zone",
+      "source": "Dimensional Zone",
+      "icon": "battle",
+      "summary": "Dungeons de grupo com diferentes dificuldades.",
+      "steps": [
+        "Confira a rotação disponível.",
+        "Monte a party e compare os requisitos de cada dificuldade.",
+        "Planeje revives e elixires antes de entrar."
+      ],
+      "tip": "As regras de consumíveis variam por atividade. Não assuma que todos os limites são iguais."
+    },
+    {
+      "id": "rotation",
+      "group": "Combate",
+      "title": "Rotação Dimensional Zone",
+      "source": "Rotação Dimensional Zone",
+      "icon": "battle",
+      "summary": "O calendário alterna semanas comuns e Golden Week.",
+      "steps": [
+        "Consulte a semana atual no jogo.",
+        "Em semanas comuns, duas DZ Gold e duas Silver ficam disponíveis.",
+        "Escolha a dificuldade e prepare os Pokémon compatíveis."
+      ],
+      "tip": "Não atribuímos uma rotação específica sem confirmação da semana."
+    },
+    {
+      "id": "park",
+      "group": "Captura",
+      "title": "PokéPark",
+      "source": "PokéPark",
+      "icon": "capture",
+      "summary": "Evento de captura que concede Park Points; Unite Ball usa uma mecânica separada.",
+      "steps": [
+        "Escolha os Pokémon do parque e confira a bola adequada.",
+        "Acompanhe a pontuação das capturas.",
+        "Para Unite Ball, procure alvos com o indicador específico e acompanhe o progresso com Diana."
+      ],
+      "tip": "Ter registro prévio pode favorecer a captura, mas não há probabilidade numérica universal."
+    },
+    {
+      "id": "boost",
+      "group": "Equipamentos",
+      "title": "Boost de Pokémon",
+      "source": "Tabela de Boost",
+      "icon": "gear",
+      "summary": "Fortalecimento com pedras e materiais adequados à categoria do Pokémon.",
+      "steps": [
+        "Confira a categoria de boost na Pokédex.",
+        "Procure o laboratório de Yves a oeste de Viridian ou a Silph Co. em Saffron.",
+        "Calcule o custo de cada faixa antes de comprar materiais."
+      ],
+      "tip": "Do +70 ao +80 a tabela documenta uma Pink Star Piece por etapa; não confunda boost com Held."
+    },
+    {
+      "id": "loot",
+      "group": "Utilidades",
+      "title": "Saque automático",
+      "source": "Sistema de Saque Automático",
+      "icon": "gear",
+      "summary": "Colete o loot sem ter de se aproximar da criatura derrotada.",
+      "steps": [
+        "Abra a ferramenta com X, se o atalho estiver no padrão.",
+        "Confira a configuração de saque no PokéCase.",
+        "Acompanhe os itens efetivamente recebidos durante a hunt."
+      ],
+      "tip": "Saque automático não elimina penalidades de loot por nível."
+    },
+    {
+      "id": "recovery",
+      "group": "Utilidades",
+      "title": "Recuperação de experiência",
+      "source": "Sistema de Recuperação de Experiência",
+      "icon": "gear",
+      "summary": "Ferramenta de recuperação após morrer sem Bless, disponível a partir do nível 100.",
+      "steps": [
+        "Abra o Diamond Shop após a derrota.",
+        "Confira o registro da morte e as alternativas oferecidas.",
+        "Compare custo e benefício antes de confirmar."
+      ],
+      "tip": "Não presuma que a recuperação seja gratuita ou que todas as perdas possam ser revertidas."
+    },
+    {
+      "id": "joey",
+      "group": "Captura",
+      "title": "Joey Quest",
+      "source": "Joey Quest",
+      "icon": "capture",
+      "summary": "Missão de coleção com recompensas por Pokémon e por clã.",
+      "steps": [
+        "Identifique os registros que ainda faltam.",
+        "Use a Pokébola adequada ao alvo.",
+        "Registre as capturas e resgate as recompensas de Joey."
+      ],
+      "tip": "Combinar com hunts de Água e Voador pode ajudar, dependendo dos alvos que faltam."
+    },
+    {
+      "id": "profession100",
+      "group": "Profissões",
+      "title": "Introdução ao Rank S",
+      "source": "Introdução às Especializações",
+      "icon": "gear",
+      "summary": "O conteúdo Rank S exige skill 100, nível geral 300 e a introdução correspondente.",
+      "steps": [
+        "Conclua a progressão E–A.",
+        "Libere a área da Resistência de Cerulean.",
+        "Encontre o mentor Rank S e escolha a especialização."
+      ],
+      "tip": "Escolha considerando a rotina de coleta, as receitas e a demanda do mercado."
+    }
+  ]
+}
