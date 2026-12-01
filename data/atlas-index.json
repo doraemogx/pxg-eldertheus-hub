@@ -457,8 +457,8 @@
     },
     {
       "title": "Ancient Temple",
-      "revision": 135002,
-      "modified": "2026-08-26T04:06:54Z"
+      "revision": 143744,
+      "modified": "2026-11-30T02:33:42Z"
     },
     {
       "title": "Ancient Token",
@@ -13737,8 +13737,8 @@
     },
     {
       "title": "Nightmare World",
-      "revision": 142111,
-      "modified": "2026-11-04T14:39:14Z"
+      "revision": 143734,
+      "modified": "2026-11-29T16:49:40Z"
     },
     {
       "title": "Nightmare Yami",
@@ -20267,8 +20267,8 @@
     },
     {
       "title": "Star Signs",
-      "revision": 143509,
-      "modified": "2026-11-26T13:59:30Z"
+      "revision": 143748,
+      "modified": "2026-11-30T12:52:49Z"
     },
     {
       "title": "Star TV Camera",
@@ -25209,7 +25209,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-11-29T11:33:28.823349+00:00",
+  "checked": "2026-12-01T00:11:37.796706+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
