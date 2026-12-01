@@ -2,6 +2,296 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-30-11-2026",
+      "date": "30/11/2026",
+      "title": "Atualização PXG · 30/11/2026",
+      "body": "Disponível a partir de 01/12/2026 às 07:40 (ajustado ao seu fuso horário). \nAlterações Gerais \nAlteramos o funcionamento da aparição dos Super Recursos para que ocorram simultaneamente em todos os servidores, incluindo os Unites. \nObservação: A coleta dos Super Recursos continua limitada a 3 vezes por recurso. Caso o jogador já tenha atingido o limite de coleta de um Super Recurso em um servidor, não poderá coletá-lo novamente em outro. \nMelhoramos as mensagens do Festival de Ecruteak para deixá-las mais claras e informar por quantos dias o festival permanecerá ativo. \nAlteramos o Festival de Ecruteak para que cada conclusão da Rainbow Hero adicione 1 dia à duração do festival. Caso vários jogadores concluam a missão, os dias serão acumulados, estendendo sua duração. \nAlteramos o requisito para iniciar o diálogo com o NPC Ren, responsável pela missão Torch Walk to the Bell Tower durante o Festival de Ecruteak. Agora, é necessário possuir nível 80 ou superior. \nAdicionamos cores no minimapa a alguns itens utilizados como obstáculos na decoração dos locais de caça de Togekiss e Drifblim, no Mt. Silver, facilitando sua identificação. \nAdicionamos a cor verde no minimapa a um piso de grama utilizado no local de caça do Pokémon T1H Gardevoir, na Cosmic Island, facilitando a identificação dos diferentes tipos de piso. \nObservação: Essa alteração também afeta todos os outros locais em que esse piso é utilizado. \nAtualizamos as missões dos NPCs Corey, Carrie e Reyna, seguidores das Bestas Lendárias que desafiam o jogador a derrotar 10.000 Pokémon elementais: \nCorey: Adicionamos Delphox, Nightmare Chandelure, Nightmare Lampent, Nightmare Litwick e Nightmare Pyroar. \nCarrie: Adicionamos Greninja. \nReyna: Adicionamos Zebstrika. \nAtualizamos as tarefas dos Grandmasters do Nightmare World: \nAgora, as tarefas exigem que o jogador derrote Pokémon fortes, encontrados em locais de caça de dificuldade elevada, dos elementos correspondentes ao clã. \nExemplo: O Seavell Grandmaster agora exige que o jogador derrote 200 Pokémon WATER-type e 200 Pokémon ICE-type. \nRevisamos as recompensas dessas tarefas: \n50 Cyan Nightmare Gems → 50 Cyan Nightmare Gems + 1 Black Nightmare Gem. \nObservação: Para jogadores que já estavam realizando essas tarefas, a quantidade restante de Pokémon de cada elemento foi ajustada de acordo com o progresso anterior, respeitando o limite de 200 Pokémon por elemento das novas tarefas. \nCaso faltassem 150 Nightmare Miltank antes da atualização, será necessário derrotar apenas 150 Pokémon NORMAL-type na nova tarefa. \nCaso faltassem 250 Nightmare Machamp antes da atualização, será necessário derrotar apenas 200 Pokémon FIGHTING-type na nova tarefa. \nAdicionamos um locker e uma zona de proteção no local onde a NPC Liza é encontrada durante uma etapa da Cosmic Island Quest, no subsolo do local de caça do Pokémon Grumpig, no Nightmare World. \nAlteramos a posição para a qual o jogador é teleportado ao ser derrotado pela NPC Liza, deixando-o mais próximo da Resistência de Cerulean. \nRevisamos a captura do Pokémon Yanmega. \nAdicionamos as missões Kanto Pokémon League Quest e Johto Pokémon League Quest à janela de Registro de Missões. \nNightmare Garchomp \nAdicionamos um novo local de caça exclusivo para o Pokémon Garchomp, localizado no nono andar do subsolo acessado a partir do andar da prisão na Resistência de Lavender. \nObservação: O chefe do local é o Mega Drampa. \nAumentamos a frequência de uso dos ataques Dual Chop e Dragon Claw pelo Pokémon Garchomp selvagem. \nMovemos o NPC Jon, responsável pela tarefa de derrotar Garchomp, para o subsolo da torre, próximo ao novo local de caça. \nCorreções \nCorrigimos um erro que, em determinadas instâncias, impedia o uso do bastão para atordoar o Rocket Guard no primeiro andar do HQ Rocket de Olivine durante a Giovanni’s Return Quest. \nCorrigimos um erro que fazia com que o encontro com Ho-Oh não acontecesse corretamente em Cherrygrove durante uma das etapas da The Rainbow Hero Quest. \nCorrigimos um erro que permitia utilizar alguns transportes de submarino de Orre sem Diamond Account. Agora, o requisito é aplicado a todas as viagens. \nCorrigimos um erro no subsolo da Embedded Tower que permitia contornar a Protection Zone e utilizar poções de cura. \nCorrigimos um erro visual na Battle Frontier, em Johto, que permitia que o jogador se movimentasse diagonalmente no prédio principal. \nCorrigimos um erro visual que, em determinadas situações, fazia com que o boss King Raticate permanecesse visível na arena durante a fase em que invoca outros Rattata e Raticate caso utilizasse o ataque Crunch durante a transição, em uma das etapas da Sprout Tower Quest. \nCorrigimos um erro que, em determinadas situações, impedia os jogadores de entregar o Pokégear ao NPC Red no topo do Mt. Silver. \nCorrigimos um erro na dungeon de transporte da tocha até a Bell Tower, durante o Festival de Ecruteak, que permitia acessar indevidamente o interior da torre por uma passagem alternativa sem bloqueio. \nCorrigimos um erro que fazia com que a Mystery Dungeon The Red Gyarados não exibisse a confirmação de device. \nCorrigimos um erro que impedia os treinadores de passar sobre determinados itens durante a tarefa do NPC Diego, em Altomare. \nCorrigimos a exibição do Giant Tentacruel na janela de estatísticas. \nCorrigimos um erro na dungeon do Ascension Path que permitia que o jogador continuasse se movimentando durante a transição após concluir o caminho Ghost da sala Malefic e retornar para a batalha contra Zoroark. Isso possibilitava sair da arena antes de seu fechamento e ficar preso fora da área da batalha. \nCorrigimos o tempo de espera para que o boss Zoroark comece a atacar o jogador na sala Malefic da dungeon do Ascension Path, evitando situações em que o jogador recebia dano antes de soltar seu Pokémon. \nCorrigimos um erro no NPC Vinni que fazia com que o registro da missão e seus ícones permanecessem desatualizados mesmo após a conclusão da tarefa. \nCorrigimos um erro que impedia o uso correto de Surf em um dos buracos do Lake of Rage, no continente de Johto. \nCorrigimos um erro que permitia que o jogador voasse para fora dos limites do mapa dentro da caverna de Pokémon FIRE-type em Ecruteak, no continente de Johto. \nCorrigimos um erro no mapa da dungeon Raibolt, presente no Caminho da Ascensão. \nCorrigimos um erro de mapa que fazia com que alguns SQMs do lobby da Ilha dos Primarcas não fossem considerados zona de proteção. \nCorrigimos um erro que impedia a conclusão de qualquer troca entre jogadores caso um deles estivesse carregando mais Pokémon do que o limite permitido por espécie. \nReduzimos a chance de saque da Fire Stone pelo Nightmare Houndoom. Em compensação, aumentamos as chances de obter Corrupted Pot of Lava. \nMotivo: A alteração visa padronizar as chances de saque das Stones entre os Pokémon do Nightmare World. O aumento das chances dos outros itens compensa essa redução, mantendo o valor médio do loot equivalente. \nReduzimos a quantidade de obstáculos na arena da batalha contra o Ho-Oh controlado pelo Mask of Ice. \nAumentamos o tempo total da dungeon subterrânea da Sprout Tower de 10 minutos para 10 minutos e 30 segundos. \nMotivo: A alteração foi realizada devido a uma mudança em um dos ataques do boss durante uma das etapas da Sprout Tower Quest. \nAlterações em Novos Servidores \nReduzimos de 150 para 90 dias o período de isolamento dos novos servidores, durante o qual o acesso às instâncias globais Unite e Global permanece separado dos demais servidores e restrito ao Unite2 e Global2, respectivamente. \nMotivo: A alteração permite integrar os novos servidores aos demais mais cedo, facilitando a busca por jogadores para conteúdos em grupo e permitindo que conteúdos com amigos de outros servidores sejam realizados mais rapidamente. \nReduzimos de 60 para 45 dias o período necessário para liberação da categoria de torneio Master Cup. \nObservação: Após esse período, todo o cronograma de torneios dos novos servidores passará a seguir o padrão do Global1. \nReduzimos de 90 para 60 dias o período de disponibilidade da NPC Juliana, responsável pela venda de Salac Berry no acampamento das Bestas Lendárias. \nAlterações em Locais de Caça \nKanto \nRealizamos diversas melhorias e atualizações nos locais de caça de Kanto, incluindo reformulações de spawns, ajustes em Pokémon e NPCs e novas áreas para exploração. \nJynx - Christmas Island \nExpandimos o local de caça do Pokémon Jynx, aumentando sua área e a quantidade de Pokémon disponíveis. \nBloqueamos o uso do ataque Ice Punch pelo Pokémon Jynx selvagem. \nReduzimos levemente a chance de uso do ataque Heart Stamp pelo Pokémon Jynx selvagem. \nMagcargo - Ascorbia \nExpandimos o local de caça do Pokémon Magcargo, aumentando sua área e a quantidade de Pokémon disponíveis. \nAdicionamos uma nova passagem para facilitar o acesso ao local. \nMuk - Cerulean Swap \nExpandimos o local de caça do Pokémon Muk, aumentando sua área e a quantidade de Pokémon disponíveis. \nReposicionamos os NPCs da Brotherhood presentes no local. \nArcanine - Cinnabar \nAdicionamos um novo local de caça para o Pokémon Arcanine. \nAdicionamos uma nova posição para um NPC da Brotherhood. \nShell Island \nReconstruímos completamente a Shell Island, expandindo sua área para comportar os locais de caça atualizados. \nAtualizamos o local de caça do Pokémon Blastoise, aumentando sua área e a quantidade de Pokémon disponíveis. \nAtualizamos o local de caça do Pokémon Starmie, aumentando sua área e a quantidade de Pokémon disponíveis. \nAtualizamos a missão de Acadêmico para se adequar ao novo visual do local. \nReposicionamos os NPCs da Brotherhood, NPCs de missões, mapas de Aventureiro e Super Recursos das profissões presentes na região. \nOrre \nAtualizamos a ilha congelada e as rotas de submarinos, além de realizarmos melhorias e expansões em diferentes locais de caça do continente de Orre. \nAmpliamos as rotas dos submarinos de Orre. Agora, todos os pontos de embarque permitem viajar para qualquer um dos demais destinos: Phenac, Safari Artificial, Agate, porto de Gateon e a ilha congelada a leste de Orre. \nAdicionamos um ponto de embarque na ilha congelada a leste de Orre, integrando-a às rotas dos submarinos. \nSubstituímos os trajetos percorridos pelo personagem durante as viagens de submarino por uma breve cinemática, tornando o transporte mais rápido. \nAdicionamos Lucario e Abomasnow à lista de Pokémon da Daily Kill da NPC Officer Jenny. \nRevisamos a quantidade de Froslass e Gardevoir exigida pela Daily Kill da NPC Officer Jenny. \nAbomasnow \nAdicionamos um novo local de caça para o Pokémon Abomasnow no topo das montanhas da ilha congelada. \nReposicionamos o baú presente na ilha. \nRevisamos a experiência concedida ao derrotar Abomasnow e Snover. \nRevisamos o saque do Pokémon Abomasnow. \nFroslass \nMovemos e expandimos o local de caça do Pokémon Froslass para o subsolo da ilha congelada. \nGardevoir \nSeparamos o Pokémon Gardevoir de suas pré-evoluções. O antigo local de caça agora é exclusivo para Kirlia e Ralts. \nAdicionamos um novo local de caça exclusivo para Gardevoir, com entrada próxima à localização anterior. \nAdicionamos uma nova passagem para o local de caça pelo deserto. \nBloqueamos o uso dos ataques Stored Power e Charm pelo Pokémon Gardevoir selvagem. \nRevisamos o saque dos Pokémon Gardevoir e Kirlia. \nRemovemos a possibilidade de aparição de Enraged Gardevoir a partir dos Pokémon Kirlia e Ralts. Agora, em seu lugar, podem ser encontrados Chefes de Orre, como Metagross e Magmortar, entre outros. \nManectric \nAmpliamos o local de caça do Pokémon Manectric. \nAdicionamos duas novas salas para o Pokémon Magnezone. \nSableye \nExpandimos o local de caça do Pokémon Sableye, aumentando sua área e a quantidade de Pokémon disponíveis. \nNightmare World \nAdicionamos um novo local de caça para o Pokémon Lucario e revisamos os locais relacionados à antiga Mixed Dragon. \nNightmare Lucario \nAdicionamos um novo local de caça para o Pokémon Lucario em sua versão Nightmare, com dano STEEL-type e voltado para jogadores do clã Volcanic. \nObservação: O local está situado no topo da Dark Manor. O acesso mais próximo ocorre pela Resistência de Pewter. \nDefinimos Shiny Lucario como o Pokémon Angry do local e Mega Lucario como o chefe. \nAdicionamos o novo NPC Aaron ao local, com uma tarefa de derrotar Nightmare Lucario. \nDragon Tunnel \nAlteramos o antigo local de caça dos Pokémon Gible e Gabite para um local de caça de Nightmare Dratini e Nightmare Dragonair. \nRevisamos pontualmente as decorações temáticas do local. \nNightmare Dragonite \nRemovemos o Pokémon Garchomp desse local de caça, que agora possui uma área própria. \nReduzimos a frequência de uso dos ataques Dragon Breath e Twister pelo Pokémon Dragonite selvagem. \nAumentamos levemente a força do ataque Scale Shot. \nNightmare Gible/Gabite \nAdicionamos um novo local de caça para os Pokémon Gible e Gabite no subsolo da Dragon Tunnel. \nFonte: canal oficial do PokeXGames no Discord. \nEventos de Lançamento - Servidor Amber \nOlá, treinadores! \nA criação de personagens no novo servidor Amber já está disponível! O servidor será aberto no dia 04/12/2026 às 20:00. \nPara aqueles que pretendem iniciar uma nova jornada em Amber, preparamos diversos eventos de lançamento, com bônus especiais e recompensas exclusivas para auxiliar na progressão dos jogadores. Confiram abaixo todos os detalhes! \nRecompensas de Lançamento \nTodos os treinadores que jogarem durante o lançamento do servidor Amber receberão recompensas especiais ao atingir os seguintes níveis: \nNível 30: 1 Aerodactyl Bag (30 slots). \nNível 50: 1 Deluxe Rare Candy. \nNível 80: 1 Aerodactyl Locker e 1 Deluxe Rare Candy. \nNível 100: 1 Mega Aerodactyl Bag (40 slots) e 1 Deluxe Rare Candy. \nNível 120: 1 Mega Aerodactyl Locker e 1 Premier Ball Box (contém 10 Premier Balls). \nNível 150: 2 Premier Ball Boxes (contêm 10 Premier Balls cada) e 2 Deluxe Rare Candy. \nNível 200: 2 Premier Ball Boxes (contêm 10 Premier Balls cada) e 1 Deluxe Rare Candy. \n▶ Ver vídeo no Discord oficial \nObservações: \nO GamePass estará disponível de 04/12/2026 às 20:00, até 02/02/2027 às 07:40. \nO Passe Premium estará disponível por 59 Diamonds. \nA partir do nível 51 do GamePass, a recompensa será de 5 Mighty Tokens por nível, tanto na modalidade Free quanto na Premium. \nOs jogadores dos servidores antigos poderão adquirir os cosméticos desta edição por meio da Amber Box, disponível na Loja de Diamantes por 59 Diamonds. \nAmber Box \nA Amber Box estará disponível na Loja de Diamantes dos servidores antigos por 59 Diamonds e contém os seguintes itens: \nAmber Skyraider Outfit nas versões masculina e feminina (disponível para toda a conta). Ao adquirir a Outfit, o jogador também desbloqueará os avatares masculino e feminino. \nAerodactyl Toy Car Key (item Unique que, após ser utilizado, desbloqueia o veículo para toda a conta). \nOld Amber Backpack (40 slots). \n15 Premier Balls. \n3 Blue Pulse Ball Capsules. \nGrátis: Todos os jogadores poderão participar gratuitamente do GamePass, completando tarefas e desbloqueando recompensas a cada nível alcançado. \nAo obter a Aerodactyl Toy Car Key, o jogador poderá desbloquear o veículo temático de Aerodactyl. A chave é um item Unique e, após o desbloqueio, o veículo ficará disponível para toda a conta. \nVersões do Passe \nPremium: Ao obter a versão Premium, é possível adquirir recompensas extras além das gratuitas. \nTornando-se Premium \nMelhore sua experiência adquirindo o passe por 59 Diamonds. Basta clicar no ícone &quot;Game Pass&quot; localizado na parte superior central da tela do jogo e escolher a opção “Comprar Passe”. \nAs modalidades Grátis e Premium compartilham a mesma progressão, diferenciando-se pelas recompensas oferecidas em cada nível. \nA partir do nível-limite do GamePass, as recompensas passarão a ser Mighty Tokens. \nO passe terá duração até 02/02/2027 às 07:40. \nInformações Extras \nAo obter a Amber Skyraider Outfit, o jogador desbloqueará as versões masculina e feminina, incluindo a personalização das cores, além dos avatares correspondentes. A Outfit ficará disponível para toda a conta. \nO evento é exclusivo para o servidor Amber e Amber2. \nAs recompensas de lançamento estarão disponíveis apenas para aqueles que atingirem as metas até 02/02/2027 às 07:40. \nAs Premier Ball Boxes, Backpacks e Lockers poderão ser transferidos para outros servidores até 02/03/2027 às 07:40, por meio do NPC Hiro, localizado no Trade Center de Amber. \nDeluxe Rare Candy \nO Deluxe Rare Candy é um item que permite avançar níveis instantaneamente, de acordo com o nível atual do jogador: \nAté o nível 299: +3 níveis. \nEntre os níveis 300 e 474: +2 níveis. \nEntre os níveis 475 e 599: +1 nível. \nOs Deluxe Rare Candies somente poderão ser utilizados no servidor Amber a partir de 08/01/2027 às 20:00, quando o servidor perderá o status de New Server. \nTodos os Deluxe Rare Candies deverão ser utilizados ou trocados até o início do próximo novo servidor. Após essa data, serão convertidos em itens descartáveis. \nOs jogadores poderão optar por trocar cada Deluxe Rare Candy por 2 Jade Fortune Totems com o NPC Jean, localizado no Trade Center. \nBônus Especiais no Servidor Amber \nDurante o lançamento do servidor Amber, alguns bônus estarão ativos exclusivamente no novo servidor, de 04/12/2026 às 20:00 até o shutdown diário de 08/01/2027 às 07:40. São eles: \n10% a mais de recursos de profissão. \n10% a mais de experiência. \n10% a mais de chance de captura. \n10% de bônus na obtenção de loot. \nAumento na velocidade de Fly, Surf e Ride. \nAumento na chance de aparição de Shiny Pokémon e Hisuian Pokémon. \nRedução de 50% no tempo de recarga de teletransporte. \nPasse de Batalha - Servidor Amber \nUm novo Passe de Batalha estará disponível, com recompensas exclusivas como outfit, mochila, acessórios, veículo e diversos itens para auxiliar na progressão dos jogadores. Complete as tarefas, avance pelos níveis e resgate suas recompensas! \nNesta edição, o passe terá como tema Aerodactyl e Mega Aerodactyl, além de um foco especial na progressão dos jogadores. \nComplete as tarefas disponíveis, avance pelos níveis do GamePass e resgate suas recompensas!",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 01/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o funcionamento da aparição dos Super Recursos para que ocorram simultaneamente em todos os servidores, incluindo os Unites.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Profissões e economia",
+          "kind": "Profissões e economia",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: A coleta dos Super Recursos continua limitada a 3 vezes por recurso. Caso o jogador já tenha atingido o limite de coleta de um Super Recurso em um servidor, não poderá coletá-lo novamente em outro.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Melhoramos as mensagens do Festival de Ecruteak para deixá-las mais claras e informar por quantos dias o festival permanecerá ativo.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o Festival de Ecruteak para que cada conclusão da Rainbow Hero adicione 1 dia à duração do festival. Caso vários jogadores concluam a missão, os dias serão acumulados, estendendo sua duração.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o requisito para iniciar o diálogo com o NPC Ren, responsável pela missão Torch Walk to the Bell Tower durante o Festival de Ecruteak. Agora, é necessário possuir nível 80 ou superior.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Togekiss",
+          "kind": "Quests e mapas",
+          "pokemon": "Togekiss",
+          "num": 468,
+          "change": "Adicionamos cores no minimapa a alguns itens utilizados como obstáculos na decoração dos locais de caça de Togekiss e Drifblim, no Mt. Silver, facilitando sua identificação.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos a cor verde no minimapa a um piso de grama utilizado no local de caça do Pokémon T1H Gardevoir, na Cosmic Island, facilitando a identificação dos diferentes tipos de piso.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Essa alteração também afeta todos os outros locais em que esse piso é utilizado.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos as missões dos NPCs Corey, Carrie e Reyna, seguidores das Bestas Lendárias que desafiam o jogador a derrotar 10.000 Pokémon elementais:",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corey: Adicionamos Delphox, Nightmare Chandelure, Nightmare Lampent, Nightmare Litwick e Nightmare Pyroar.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Carrie: Adicionamos Greninja.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Reyna: Adicionamos Zebstrika.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos as tarefas dos Grandmasters do Nightmare World:",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Agora, as tarefas exigem que o jogador derrote Pokémon fortes, encontrados em locais de caça de dificuldade elevada, dos elementos correspondentes ao clã.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Exemplo: O Seavell Grandmaster agora exige que o jogador derrote 200 Pokémon WATER-type e 200 Pokémon ICE-type.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Revisamos as recompensas dessas tarefas:",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "50 Cyan Nightmare Gems → 50 Cyan Nightmare Gems + 1 Black Nightmare Gem.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Para jogadores que já estavam realizando essas tarefas, a quantidade restante de Pokémon de cada elemento foi ajustada de acordo com o progresso anterior, respeitando o limite de 200 Pokémon por elemento das novas tarefas.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Caso faltassem 150 Nightmare Miltank antes da atualização, será necessário derrotar apenas 150 Pokémon NORMAL-type na nova tarefa.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Caso faltassem 250 Nightmare Machamp antes da atualização, será necessário derrotar apenas 200 Pokémon FIGHTING-type na nova tarefa.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos um locker e uma zona de proteção no local onde a NPC Liza é encontrada durante uma etapa da Cosmic Island Quest, no subsolo do local de caça do Pokémon Grumpig, no Nightmare World.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos a posição para a qual o jogador é teleportado ao ser derrotado pela NPC Liza, deixando-o mais próximo da Resistência de Cerulean.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Revisamos a captura do Pokémon Yanmega.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos as missões Kanto Pokémon League Quest e Johto Pokémon League Quest à janela de Registro de Missões.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos um novo local de caça exclusivo para o Pokémon Garchomp, localizado no nono andar do subsolo acessado a partir do andar da prisão na Resistência de Lavender.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: O chefe do local é o Mega Drampa.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos a frequência de uso dos ataques Dual Chop e Dragon Claw pelo Pokémon Garchomp selvagem.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Movemos o NPC Jon, responsável pela tarefa de derrotar Garchomp, para o subsolo da torre, próximo ao novo local de caça.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que, em determinadas instâncias, impedia o uso do bastão para atordoar o Rocket Guard no primeiro andar do HQ Rocket de Olivine durante a Giovanni’s Return Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que o encontro com Ho-Oh não acontecesse corretamente em Cherrygrove durante uma das etapas da The Rainbow Hero Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia utilizar alguns transportes de submarino de Orre sem Diamond Account. Agora, o requisito é aplicado a todas as viagens.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro no subsolo da Embedded Tower que permitia contornar a Protection Zone e utilizar poções de cura.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro visual na Battle Frontier, em Johto, que permitia que o jogador se movimentasse diagonalmente no prédio principal.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro visual que, em determinadas situações, fazia com que o boss King Raticate permanecesse visível na arena durante a fase em que invoca outros Rattata e Raticate caso utilizasse o ataque Crunch durante a transição, em uma das etapas da Sprout Tower Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-28-11-2026",
       "date": "28/11/2026",
       "title": "Atualização PXG · 28/11/2026",
