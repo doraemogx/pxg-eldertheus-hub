@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - 'atlas.js'
+      - 'atlas-images.js'
+      - 'profession-journey.js'
+      - 'data/wiki-images.json'
       - 'atlas.css'
       - 'index.html'
       - 'scripts/test_atlas.mjs'
