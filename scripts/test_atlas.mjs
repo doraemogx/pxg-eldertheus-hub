@@ -13,14 +13,15 @@ for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
   if(!data.content||data.external||data.overflow)throw Error(JSON.stringify(report.at(-1)));
   if(['home','professions','professor','planner'].includes(route))await p.screenshot({path:'test-output/'+viewport.width+'-'+route+'.png',fullPage:false});
  }
- await p.evaluate(()=>location.hash='professor');await p.waitForSelector('#pj-recipe',{timeout:30000});
- const pictures=await p.locator('.pj-visual-grid img,#pj-materials .pj-material>img,.pj-recipe>img').count();if(pictures<7)throw Error('Missing profession or material image markup');
+ await p.evaluate(()=>location.hash='professor');await p.waitForSelector('#pj-start',{timeout:30000});
+ if(await p.locator('#pj-count,#pj-gain,#pj-save,#ac-xp').count())throw Error('Manual XP inputs still present');
+ await p.selectOption('#pj-start','1');await p.selectOption('#pj-goal','20');
+ const total=await p.locator('.pj-route-summary').innerText();if(!total.includes('Pure Grass')||!total.includes('19/19'))throw Error('Automatic route missing: '+total);
+ await p.locator('[data-pj-level="20"]').first().click();if(await p.locator('#pj-materials .pj-material').count()<1)throw Error('No level materials');
  await p.locator('.pj-visual-grid').first().scrollIntoViewIfNeeded();await p.waitForFunction(()=>Array.from(document.querySelectorAll('.pj-visual-grid:not(.two) img')).length===4&&Array.from(document.querySelectorAll('.pj-visual-grid:not(.two) img')).every(i=>i.complete&&i.naturalWidth>0&&!i.classList.contains('atlas-missing-image')),{},{timeout:45000});
- await p.locator('.pj-recipe>img').scrollIntoViewIfNeeded();await p.waitForFunction(()=>{const i=document.querySelector('.pj-recipe>img');return i&&i.complete&&i.naturalWidth>0&&!i.classList.contains('atlas-missing-image')},{},{timeout:45000});
-await p.selectOption('#pj-job','professor');await p.locator('[data-pj-level="100"]').first().click();await p.selectOption('#pj-spec','academic');await p.waitForSelector('#pj-recipe');await p.fill('#pj-count','3');if(await p.locator('#pj-materials .pj-material').count()<1)throw Error('No materials');await p.locator('#pj-save').click();if(!await p.locator('#pj-total').innerText().then(t=>t.includes('1 níveis registrados')))throw Error('No accumulated profession materials');await p.selectOption('#pj-spec','alchemist');if(!await p.locator('#pj-total').innerText().then(t=>t.includes('Registre os crafts')))throw Error('Specialization plans must be separate');await p.evaluate(()=>{localStorage.removeItem('pxg-profession-level-plan-v1')});
- await p.evaluate(()=>location.hash='planner');await p.waitForSelector('#ac-xp');
- await p.fill('#ac-xp','105');await p.fill('#ac-craft','20');await p.fill('#ac-qty','3');await p.fill('#ac-stock','4');
- if(await p.locator('#ac-count').innerText()!=='6'||await p.locator('#ac-missing').innerText()!=='14')throw Error('Material calculation mismatch');
+ await p.evaluate(()=>location.hash='aventureiro');await p.waitForSelector('#pj-start');await p.selectOption('#pj-start','80');await p.selectOption('#pj-goal','100');if(!(await p.locator('.pj-route-summary').innerText()).includes('235'))throw Error('Historical adventurer route mismatch');
+ await p.evaluate(()=>location.hash='engenheiro');await p.waitForSelector('#pj-start');if(!(await p.locator('.pj-route-summary').innerText()).includes('Sem estimativa confiável'))throw Error('Missing honest uncertainty');
+ await p.evaluate(()=>location.hash='planner');await p.waitForSelector('[data-goal="0"]');
  await p.locator('[data-goal="0"]').check();await p.reload();await p.waitForSelector('[data-goal="0"]');if(!await p.locator('[data-goal="0"]').isChecked())throw Error('Checklist persistence failed');
  if(errors.length)throw Error(errors.join('\n'));await p.close();
 }
