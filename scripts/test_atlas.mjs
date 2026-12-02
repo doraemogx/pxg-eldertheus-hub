@@ -13,6 +13,7 @@ for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
   if(!data.content||data.external)throw Error(JSON.stringify(report.at(-1)));
   if(['home','professions','professor','planner'].includes(route))await p.screenshot({path:'test-output/'+viewport.width+'-'+route+'.png',fullPage:false});
  }
+ await p.evaluate(()=>location.hash='professor');await p.waitForSelector('#pj-recipe',{timeout:30000});await p.selectOption('#pj-job','professor');await p.locator('[data-pj-level="100"]').first().click();await p.selectOption('#pj-spec','academic');await p.waitForSelector('#pj-recipe');await p.fill('#pj-count','3');if(await p.locator('#pj-materials .pj-material').count()<1)throw Error('No materials');await p.locator('#pj-save').click();if(!await p.locator('#pj-total').innerText().then(t=>t.includes('1 níveis registrados')))throw Error('No accumulated profession materials');await p.selectOption('#pj-spec','alchemist');if(!await p.locator('#pj-total').innerText().then(t=>t.includes('Registre os crafts')))throw Error('Specialization plans must be separate');await p.evaluate(()=>{localStorage.removeItem('pxg-profession-level-plan-v1')});
  await p.evaluate(()=>location.hash='planner');await p.waitForSelector('#ac-xp');
  await p.fill('#ac-xp','105');await p.fill('#ac-craft','20');await p.fill('#ac-qty','3');await p.fill('#ac-stock','4');
  if(await p.locator('#ac-count').innerText()!=='6'||await p.locator('#ac-missing').innerText()!=='14')throw Error('Material calculation mismatch');
