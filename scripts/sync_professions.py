@@ -26,7 +26,7 @@ def main():
    ms=r.get("materials",[])
    if not ms or any(m.get("item_id") not in items or not isinstance(m.get("count"),(int,float)) or m["count"]<=0 for m in ms):continue
    recipes.append({f:r[f] for f in ("id","result_item_id","result_count","skill_required","rank","time_seconds","materials","specialization","specialization_id","specializations","unique","workshop_item_ids","xp","skill_xp","experience","skill_experience") if f in r})
-  pro[k]={"name":p.get("name",k),"recipes":recipes}
+  pro["stylist" if k=="estilista" else k]={"name":p.get("name",k),"recipes":recipes}
   print(k,len(recipes),"specialization examples",[(r["id"],{f:r[f] for f in r if "special" in f}) for r in recipes if any("special" in f for f in r)][:5])
  print("recipe fields",sorted(fields))
  if sum(len(p["recipes"]) for p in pro.values())<400 or not all(k in pro for k in ("professor","engineer","adventurer","stylist")):raise ValueError("Incomplete recipe data")
