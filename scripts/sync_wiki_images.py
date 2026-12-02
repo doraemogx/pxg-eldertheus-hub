@@ -32,7 +32,9 @@ def download(u):
     for attempt in range(2):
         for candidate in candidates:
             try:
-                req=urllib.request.Request(candidate,headers={"User-Agent":"PXGAtlas/1.0 (public wiki image cache)","Accept":"image/*"})
+                parts=urllib.parse.urlsplit(candidate)
+                encoded=urllib.parse.urlunsplit((parts.scheme,parts.netloc,urllib.parse.quote(parts.path,safe="/%"),parts.query,parts.fragment))
+                req=urllib.request.Request(encoded,headers={"User-Agent":"PXGAtlas/1.0 (public wiki image cache)","Accept":"image/*"})
                 with urllib.request.urlopen(req,timeout=15) as r:
                     ext=TYPES.get(r.headers.get_content_type())
                     b=r.read(8_000_001)
