@@ -1,12 +1,18 @@
 #!/usr/bin/env python3
 """Import factual official recipe records, not the Wiki application code."""
-import urllib.request,json,datetime,pathlib
+import urllib.request,json,datetime,pathlib,time
 from bs4 import BeautifulSoup
 URL="https://wiki.pokexgames.com/index.php/Craft_Profiss%C3%B5es"
 OUT=pathlib.Path("data/profession-recipes.json")
 def main():
  req=urllib.request.Request(URL,headers={"User-Agent":"PXGAtlas/1.0 (daily profession data)"})
- with urllib.request.urlopen(req,timeout=60) as r: doc=BeautifulSoup(r.read(),"html.parser")
+ for attempt in range(5):
+  try:
+   with urllib.request.urlopen(req,timeout=60) as r: doc=BeautifulSoup(r.read(),"html.parser")
+   break
+  except Exception:
+   if attempt==4:raise
+   time.sleep(4*(attempt+1))
  t=next(s.get_text() for s in doc.find_all("script") if "window.CraftProfData = /* CMS_DATA_START */" in s.get_text())
  d=json.JSONDecoder().raw_decode(t.split("/* CMS_DATA_START */",1)[1].lstrip())[0]
  items={k:{f:v[f] for f in ("name","image","category","wiki_page") if f in v} for k,v in d["items"].items()}
