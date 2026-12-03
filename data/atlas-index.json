@@ -736,6 +736,11 @@
       "modified": "2026-06-30T13:31:25Z"
     },
     {
+      "title": "Arceus Coin",
+      "revision": 143858,
+      "modified": "2026-12-01T20:13:02Z"
+    },
+    {
       "title": "Archen",
       "revision": 138869,
       "modified": "2026-10-03T23:59:54Z"
@@ -2231,6 +2236,56 @@
       "modified": "2026-10-03T23:51:01Z"
     },
     {
+      "title": "Caminho da Ascensão - Gardestrike",
+      "revision": 143843,
+      "modified": "2026-12-01T19:46:58Z"
+    },
+    {
+      "title": "Caminho da Ascensão - Ironhard",
+      "revision": 143844,
+      "modified": "2026-12-01T19:48:52Z"
+    },
+    {
+      "title": "Caminho da Ascensão - Malefic",
+      "revision": 143845,
+      "modified": "2026-12-01T19:51:44Z"
+    },
+    {
+      "title": "Caminho da Ascensão - Naturia",
+      "revision": 143846,
+      "modified": "2026-12-01T19:53:43Z"
+    },
+    {
+      "title": "Caminho da Ascensão - Orebound",
+      "revision": 143847,
+      "modified": "2026-12-01T19:55:23Z"
+    },
+    {
+      "title": "Caminho da Ascensão - Psycraft",
+      "revision": 143866,
+      "modified": "2026-12-02T13:53:34Z"
+    },
+    {
+      "title": "Caminho da Ascensão - Raibolt",
+      "revision": 143865,
+      "modified": "2026-12-02T13:48:11Z"
+    },
+    {
+      "title": "Caminho da Ascensão - Seavell",
+      "revision": 143850,
+      "modified": "2026-12-01T19:59:40Z"
+    },
+    {
+      "title": "Caminho da Ascensão - Volcanic",
+      "revision": 143851,
+      "modified": "2026-12-01T20:00:54Z"
+    },
+    {
+      "title": "Caminho da Ascensão - Wingeon",
+      "revision": 143852,
+      "modified": "2026-12-01T20:02:16Z"
+    },
+    {
       "title": "Candy Sofa",
       "revision": 89599,
       "modified": "2024-11-10T16:25:31Z"
@@ -3237,8 +3292,8 @@
     },
     {
       "title": "Computadores de Hacker",
-      "revision": 139541,
-      "modified": "2026-10-16T13:28:33Z"
+      "revision": 143790,
+      "modified": "2026-12-01T13:09:39Z"
     },
     {
       "title": "Confirmacao de e-mail",
@@ -3429,6 +3484,11 @@
       "title": "Corrupted Streak Tail",
       "revision": 90052,
       "modified": "2024-11-14T12:32:25Z"
+    },
+    {
+      "title": "Corrupted Talon",
+      "revision": 143862,
+      "modified": "2026-12-02T13:33:10Z"
     },
     {
       "title": "Corrupted Tree Branch",
@@ -4172,8 +4232,8 @@
     },
     {
       "title": "Daily Kill",
-      "revision": 139634,
-      "modified": "2026-10-16T17:22:33Z"
+      "revision": 143830,
+      "modified": "2026-12-01T16:12:24Z"
     },
     {
       "title": "Daily da Gruta",
@@ -5212,8 +5272,8 @@
     },
     {
       "title": "Dungeon de Acesso - Alpha Hisuian Arcanine",
-      "revision": 135466,
-      "modified": "2026-09-04T14:19:56Z"
+      "revision": 143817,
+      "modified": "2026-12-01T13:40:36Z"
     },
     {
       "title": "Dungeon de Acesso - Alpha Hisuian Electrode",
@@ -5857,8 +5917,8 @@
     },
     {
       "title": "Embedded Tower - Sétimo Andar",
-      "revision": 139804,
-      "modified": "2026-10-19T16:57:33Z"
+      "revision": 143874,
+      "modified": "2026-12-02T16:23:19Z"
     },
     {
       "title": "Embedded Tower EN",
@@ -5952,8 +6012,8 @@
     },
     {
       "title": "Engineer",
-      "revision": 143425,
-      "modified": "2026-11-21T18:55:26Z"
+      "revision": 143757,
+      "modified": "2026-12-01T02:53:50Z"
     },
     {
       "title": "Engineer Backpack",
@@ -6307,8 +6367,8 @@
     },
     {
       "title": "Festival do Herói do Arco-Íris",
-      "revision": 128705,
-      "modified": "2026-06-09T01:13:12Z"
+      "revision": 143823,
+      "modified": "2026-12-01T13:59:31Z"
     },
     {
       "title": "Fidough",
@@ -10377,8 +10437,8 @@
     },
     {
       "title": "Magmortar (TM)",
-      "revision": 143607,
-      "modified": "2026-11-27T13:19:39Z"
+      "revision": 143861,
+      "modified": "2026-12-02T13:31:09Z"
     },
     {
       "title": "Magmortar Bag",
@@ -11312,8 +11372,8 @@
     },
     {
       "title": "Metal Stone",
-      "revision": 143643,
-      "modified": "2026-11-27T13:22:34Z"
+      "revision": 143863,
+      "modified": "2026-12-02T13:34:44Z"
     },
     {
       "title": "Metal Trunk",
@@ -11642,8 +11702,8 @@
     },
     {
       "title": "Moedas",
-      "revision": 140313,
-      "modified": "2026-10-23T12:23:47Z"
+      "revision": 143859,
+      "modified": "2026-12-01T20:14:13Z"
     },
     {
       "title": "Mogul Kahn's Elixir",
@@ -11687,8 +11747,8 @@
     },
     {
       "title": "Monumentos",
-      "revision": 140548,
-      "modified": "2026-10-30T19:54:42Z"
+      "revision": 143788,
+      "modified": "2026-12-01T13:09:34Z"
     },
     {
       "title": "Moomoo Farm Quest",
@@ -12877,8 +12937,8 @@
     },
     {
       "title": "Nightmare Chests",
-      "revision": 140084,
-      "modified": "2026-10-21T14:04:01Z"
+      "revision": 143794,
+      "modified": "2026-12-01T13:09:50Z"
     },
     {
       "title": "Nightmare Clones",
@@ -12902,8 +12962,8 @@
     },
     {
       "title": "Nightmare Câmera",
-      "revision": 140013,
-      "modified": "2026-10-20T16:14:17Z"
+      "revision": 143789,
+      "modified": "2026-12-01T13:09:37Z"
     },
     {
       "title": "Nightmare Darwin",
@@ -13076,6 +13136,11 @@
       "modified": "2026-06-13T00:26:12Z"
     },
     {
+      "title": "Nightmare Hunt - Dragonite",
+      "revision": 143785,
+      "modified": "2026-12-01T13:09:18Z"
+    },
+    {
       "title": "Nightmare Hunt - Dragonite e Garchomp",
       "revision": 142086,
       "modified": "2026-11-03T19:22:47Z"
@@ -13151,14 +13216,19 @@
       "modified": "2026-10-20T14:44:31Z"
     },
     {
+      "title": "Nightmare Hunt - Garchomp",
+      "revision": 143792,
+      "modified": "2026-12-01T13:09:44Z"
+    },
+    {
       "title": "Nightmare Hunt - Gardevoir",
       "revision": 142082,
       "modified": "2026-11-03T19:20:16Z"
     },
     {
       "title": "Nightmare Hunt - Gible e Gabite",
-      "revision": 129047,
-      "modified": "2026-06-13T00:26:01Z"
+      "revision": 143793,
+      "modified": "2026-12-01T13:09:47Z"
     },
     {
       "title": "Nightmare Hunt - Glalie",
@@ -13234,6 +13304,11 @@
       "title": "Nightmare Hunt - Litwick e Lampent",
       "revision": 130395,
       "modified": "2026-07-01T21:39:19Z"
+    },
+    {
+      "title": "Nightmare Hunt - Lucario",
+      "revision": 143791,
+      "modified": "2026-12-01T13:09:41Z"
     },
     {
       "title": "Nightmare Hunt - Luxray",
@@ -13527,8 +13602,8 @@
     },
     {
       "title": "Nightmare Itens",
-      "revision": 135714,
-      "modified": "2026-09-09T13:36:33Z"
+      "revision": 143821,
+      "modified": "2026-12-01T13:54:43Z"
     },
     {
       "title": "Nightmare Junior",
@@ -13577,8 +13652,8 @@
     },
     {
       "title": "Nightmare Merchant (Resistance)",
-      "revision": 126235,
-      "modified": "2026-05-01T06:21:55Z"
+      "revision": 143820,
+      "modified": "2026-12-01T13:52:50Z"
     },
     {
       "title": "Nightmare Missões Diárias",
@@ -15032,8 +15107,8 @@
     },
     {
       "title": "Pokémon",
-      "revision": 143631,
-      "modified": "2026-11-27T13:22:10Z"
+      "revision": 143824,
+      "modified": "2026-12-01T14:01:44Z"
     },
     {
       "title": "Pokémon Egg",
@@ -15552,8 +15627,8 @@
     },
     {
       "title": "Punch Stone",
-      "revision": 143645,
-      "modified": "2026-11-27T13:22:38Z"
+      "revision": 143864,
+      "modified": "2026-12-02T13:35:47Z"
     },
     {
       "title": "Punching CD",
@@ -16897,8 +16972,8 @@
     },
     {
       "title": "Segredos do Mapa - Orre Chests",
-      "revision": 128973,
-      "modified": "2026-06-13T00:22:22Z"
+      "revision": 143796,
+      "modified": "2026-12-01T13:09:58Z"
     },
     {
       "title": "Segunda sequencia de desafios",
@@ -20177,8 +20252,8 @@
     },
     {
       "title": "Sprout Tower Quest",
-      "revision": 137851,
-      "modified": "2026-10-02T18:09:14Z"
+      "revision": 143827,
+      "modified": "2026-12-01T16:05:08Z"
     },
     {
       "title": "Squared Dark Pikachu Toy",
@@ -20267,8 +20342,8 @@
     },
     {
       "title": "Star Signs",
-      "revision": 143748,
-      "modified": "2026-11-30T12:52:49Z"
+      "revision": 143860,
+      "modified": "2026-12-01T20:26:08Z"
     },
     {
       "title": "Star TV Camera",
@@ -20517,8 +20592,8 @@
     },
     {
       "title": "Stylist",
-      "revision": 143029,
-      "modified": "2026-11-13T02:50:47Z"
+      "revision": 143756,
+      "modified": "2026-12-01T02:53:27Z"
     },
     {
       "title": "Stylist Backpack",
@@ -21131,6 +21206,11 @@
       "modified": "2024-02-07T15:25:33Z"
     },
     {
+      "title": "The Ascension Path Quest",
+      "revision": 143856,
+      "modified": "2026-12-01T20:07:21Z"
+    },
+    {
       "title": "The Charicific Valley Quest",
       "revision": 139675,
       "modified": "2026-10-16T20:09:03Z"
@@ -21292,8 +21372,8 @@
     },
     {
       "title": "The Duke (Resistance)",
-      "revision": 128196,
-      "modified": "2026-06-03T14:17:58Z"
+      "revision": 143822,
+      "modified": "2026-12-01T13:56:14Z"
     },
     {
       "title": "The Empty Realm",
@@ -23002,13 +23082,13 @@
     },
     {
       "title": "Wes Quest",
-      "revision": 137735,
-      "modified": "2026-10-01T14:41:54Z"
+      "revision": 143875,
+      "modified": "2026-12-02T16:26:13Z"
     },
     {
       "title": "Wes Quest - Boss e Mega Dungeons",
-      "revision": 143037,
-      "modified": "2026-11-13T12:41:21Z"
+      "revision": 143783,
+      "modified": "2026-12-01T13:09:14Z"
     },
     {
       "title": "Wes Quest - Boss y Mega Dungeons ESP",
@@ -25209,7 +25289,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-01T00:11:37.796706+00:00",
+  "checked": "2026-12-03T13:38:31.204687+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
