@@ -196,6 +196,11 @@
       "modified": "2026-10-03T23:39:11Z"
     },
     {
+      "title": "Aerodactyl Backpack",
+      "revision": 143975,
+      "modified": "2026-12-04T12:50:19Z"
+    },
+    {
       "title": "Aerodactyl Bag",
       "revision": 106571,
       "modified": "2025-08-01T23:50:26Z"
@@ -404,6 +409,11 @@
       "title": "Amazing Christmas Tree",
       "revision": 93709,
       "modified": "2024-12-16T21:23:17Z"
+    },
+    {
+      "title": "Amber Skyraider Outfit",
+      "revision": 143978,
+      "modified": "2026-12-04T12:50:25Z"
     },
     {
       "title": "Ambipom",
@@ -3817,8 +3827,8 @@
     },
     {
       "title": "Customizacao De Outfits",
-      "revision": 140475,
-      "modified": "2026-10-28T14:28:41Z"
+      "revision": 143981,
+      "modified": "2026-12-04T12:50:35Z"
     },
     {
       "title": "Cute Ball",
@@ -4582,8 +4592,8 @@
     },
     {
       "title": "Diamond Shop",
-      "revision": 143618,
-      "modified": "2026-11-27T13:20:45Z"
+      "revision": 143980,
+      "modified": "2026-12-04T12:50:33Z"
     },
     {
       "title": "Diggersby",
@@ -4702,8 +4712,8 @@
     },
     {
       "title": "Dodrio",
-      "revision": 138114,
-      "modified": "2026-10-03T23:34:46Z"
+      "revision": 143989,
+      "modified": "2026-12-04T14:48:32Z"
     },
     {
       "title": "Dodrio Feather",
@@ -10082,8 +10092,8 @@
     },
     {
       "title": "Lockers",
-      "revision": 143622,
-      "modified": "2026-11-27T13:21:14Z"
+      "revision": 143982,
+      "modified": "2026-12-04T12:50:38Z"
     },
     {
       "title": "Locksmith Of Shell",
@@ -10267,8 +10277,8 @@
     },
     {
       "title": "Luxio",
-      "revision": 138705,
-      "modified": "2026-10-03T23:54:31Z"
+      "revision": 143987,
+      "modified": "2026-12-04T14:26:37Z"
     },
     {
       "title": "Luxray",
@@ -10784,6 +10794,11 @@
       "title": "Mega Aerodactyl",
       "revision": 138247,
       "modified": "2026-10-03T23:39:13Z"
+    },
+    {
+      "title": "Mega Aerodactyl Backpack",
+      "revision": 143974,
+      "modified": "2026-12-04T12:50:17Z"
     },
     {
       "title": "Mega Aggron",
@@ -11697,8 +11712,8 @@
     },
     {
       "title": "Mochilas",
-      "revision": 143626,
-      "modified": "2026-11-27T13:21:22Z"
+      "revision": 143977,
+      "modified": "2026-12-04T12:50:23Z"
     },
     {
       "title": "Moedas",
@@ -12847,8 +12862,8 @@
     },
     {
       "title": "New Server",
-      "revision": 132856,
-      "modified": "2026-08-07T12:30:48Z"
+      "revision": 143973,
+      "modified": "2026-12-04T12:50:15Z"
     },
     {
       "title": "Nidoking",
@@ -13882,8 +13897,8 @@
     },
     {
       "title": "Noctowl",
-      "revision": 138297,
-      "modified": "2026-10-03T23:40:54Z"
+      "revision": 143990,
+      "modified": "2026-12-04T14:49:32Z"
     },
     {
       "title": "Noctowl Backpack",
@@ -14054,6 +14069,11 @@
       "title": "Old Amber",
       "revision": 70185,
       "modified": "2023-11-01T21:40:44Z"
+    },
+    {
+      "title": "Old Amber Backpack",
+      "revision": 143976,
+      "modified": "2026-12-04T12:50:20Z"
     },
     {
       "title": "Old Backpack",
@@ -14337,8 +14357,8 @@
     },
     {
       "title": "Outfits",
-      "revision": 143630,
-      "modified": "2026-11-27T13:22:06Z"
+      "revision": 143979,
+      "modified": "2026-12-04T12:50:28Z"
     },
     {
       "title": "Outfits da Arena Global",
@@ -17107,8 +17127,8 @@
     },
     {
       "title": "Shinx",
-      "revision": 140174,
-      "modified": "2026-10-22T19:32:15Z"
+      "revision": 143988,
+      "modified": "2026-12-04T14:47:00Z"
     },
     {
       "title": "Shinx Backpack",
@@ -18407,8 +18427,8 @@
     },
     {
       "title": "Shiny Mega Kangaskhan",
-      "revision": 140357,
-      "modified": "2026-10-23T17:56:59Z"
+      "revision": 143986,
+      "modified": "2026-12-04T14:12:29Z"
     },
     {
       "title": "Shiny Mega Lopunny",
@@ -21047,8 +21067,8 @@
     },
     {
       "title": "Tangela",
-      "revision": 138183,
-      "modified": "2026-10-03T23:37:03Z"
+      "revision": 143992,
+      "modified": "2026-12-04T14:59:48Z"
     },
     {
       "title": "Tangelo Island Quest",
@@ -22802,8 +22822,8 @@
     },
     {
       "title": "Vileplume",
-      "revision": 138009,
-      "modified": "2026-10-03T23:31:17Z"
+      "revision": 143991,
+      "modified": "2026-12-04T14:52:12Z"
     },
     {
       "title": "Vileplume Picnic Basket",
@@ -25289,7 +25309,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-03T13:38:31.204687+00:00",
+  "checked": "2026-12-04T19:48:35.230522+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
