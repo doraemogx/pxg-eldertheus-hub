@@ -1037,8 +1037,8 @@
     },
     {
       "title": "Ball Capsule",
-      "revision": 140305,
-      "modified": "2026-10-23T12:18:08Z"
+      "revision": 144034,
+      "modified": "2026-12-04T22:26:06Z"
     },
     {
       "title": "Balloon Arm",
@@ -13967,8 +13967,8 @@
     },
     {
       "title": "Nossa Equipe",
-      "revision": 143728,
-      "modified": "2026-11-27T20:38:45Z"
+      "revision": 144033,
+      "modified": "2026-12-04T20:33:04Z"
     },
     {
       "title": "Novice Dragon Tamer",
@@ -15772,8 +15772,8 @@
     },
     {
       "title": "Página principal",
-      "revision": 143547,
-      "modified": "2026-11-26T17:13:38Z"
+      "revision": 144036,
+      "modified": "2026-12-05T17:58:09Z"
     },
     {
       "title": "Páscoa - Cosméticos",
@@ -25309,7 +25309,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-04T19:48:35.230522+00:00",
+  "checked": "2026-12-05T19:25:34.783626+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
