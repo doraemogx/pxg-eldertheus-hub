@@ -13,7 +13,10 @@
           "pokemon": null,
           "num": null,
           "change": "Disponível a partir de 05/12/2026 às 07:40 (ajustado ao seu fuso horário).",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Quests e mapas",
@@ -21,7 +24,11 @@
           "pokemon": null,
           "num": null,
           "change": "Alteramos o bônus de teletransporte concedido em novos servidores. Agora, o bônus reduz o tempo de recarga de forma percentual, em vez de substituir o tempo padrão de teletransporte por 15 minutos.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "mapStatus": "Mapa oficial ainda não vinculado",
+          "category": "Conteúdo especial / quest",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -29,7 +36,10 @@
           "pokemon": null,
           "num": null,
           "change": "Motivo: A alteração permite que todos os jogadores aproveitem o bônus, inclusive aqueles que utilizam Held Items Y-Teleport de Tiers baixos, do 1 ao 4. Anteriormente, caso a redução concedida pelo Held Item fosse inferior à redução padrão do novo servidor, ela não gerava nenhum benefício adicional.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Quests e mapas",
@@ -37,7 +47,11 @@
           "pokemon": null,
           "num": null,
           "change": "Exemplo: Anteriormente, um jogador utilizando um Y-Teleport 3, que reduz o tempo de recarga em 10 minutos, não recebia nenhum benefício adicional, pois a redução padrão do novo servidor era superior à concedida pelo Held Item. Agora, como o bônus de 50% dos novos servidores é percentual, ambas as reduções são aplicadas em conjunto, fazendo com que o tempo de recarga do teletransporte desse jogador seja reduzido para 10 minutos.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "mapStatus": "Mapa oficial ainda não vinculado",
+          "category": "Conteúdo especial / quest",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Quests e mapas",
@@ -45,7 +59,11 @@
           "pokemon": null,
           "num": null,
           "change": "Alterações no conteúdo mensal pós-Giovanni's Return Quest",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "mapStatus": "Mapa oficial ainda não vinculado",
+          "category": "Conteúdo especial / quest",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Profissões e economia",
@@ -53,7 +71,10 @@
           "pokemon": null,
           "num": null,
           "change": "Reduzimos o custo do item Loaded Dice na delegacia de Goldenrod de 400 para 250 Silver Rocket Coins.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Profissões e economia",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -61,7 +82,10 @@
           "pokemon": null,
           "num": null,
           "change": "Aumentamos o tempo limite da luta contra o Mecha Rhyperior de 6 minutos para 6 minutos e 30 segundos.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -69,7 +93,10 @@
           "pokemon": null,
           "num": null,
           "change": "Reduzimos levemente o HP da Rocket Airship.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -77,7 +104,10 @@
           "pokemon": null,
           "num": null,
           "change": "Aumentamos o Level Cap da luta contra os quatro Executivos e Giovanni para 625.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -85,7 +115,10 @@
           "pokemon": null,
           "num": null,
           "change": "Aumentamos o Level Cap da invasão Rocket à Pokémon League para 625.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -93,7 +126,10 @@
           "pokemon": null,
           "num": null,
           "change": "Reduzimos o HP dos chefes Mewtwo e Mega Mewtwo.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -101,7 +137,10 @@
           "pokemon": null,
           "num": null,
           "change": "Reduzimos o dano causado pelos ataques especiais dos chefes Mewtwo e Mega Mewtwo Y de 50% para 25%.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -109,7 +148,10 @@
           "pokemon": null,
           "num": null,
           "change": "Reduzimos o dano causado pelo ataque de controle de arena do Mega Mewtwo Y de 25% para 15%.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Dimensional Zone",
@@ -117,7 +159,10 @@
           "pokemon": null,
           "num": null,
           "change": "Removemos o primeiro andar da dungeon do Celebi.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Conteúdo de alta dificuldade",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Quests e mapas",
@@ -125,7 +170,11 @@
           "pokemon": null,
           "num": null,
           "change": "Observação: Nenhuma das alterações acima afeta os conteúdos encontrados durante a Giovanni's Return Quest. As mudanças são exclusivas do conteúdo mensal pós-quest.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "mapStatus": "Mapa oficial ainda não vinculado",
+          "category": "Conteúdo especial / quest",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Quests e mapas",
@@ -133,7 +182,11 @@
           "pokemon": null,
           "num": null,
           "change": "Motivo: O conteúdo pós-quest possui uma proposta mais descontraída e focada em diversão. Por isso, acreditamos que o principal nível de desafio deve permanecer durante a quest.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "mapStatus": "Mapa oficial ainda não vinculado",
+          "category": "Conteúdo especial / quest",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -141,7 +194,10 @@
           "pokemon": null,
           "num": null,
           "change": "Fonte: canal oficial do PokeXGames no Discord.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -149,7 +205,10 @@
           "pokemon": null,
           "num": null,
           "change": "Alterações em Pokémon · 03/12/2026",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -157,7 +216,10 @@
           "pokemon": null,
           "num": null,
           "change": "Removemos os ataques Volt Fang, Charge e Intimidate.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -165,7 +227,10 @@
           "pokemon": null,
           "num": null,
           "change": "Adicionamos os ataques Shredder Team e Discharge.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -173,7 +238,10 @@
           "pokemon": null,
           "num": null,
           "change": "Rebalanceamos a força dos ataques.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -181,7 +249,10 @@
           "pokemon": null,
           "num": null,
           "change": "Removemos o ataque Wild Charge.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -189,7 +260,10 @@
           "pokemon": null,
           "num": null,
           "change": "Adicionamos o ataque Discharge.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -197,7 +271,10 @@
           "pokemon": null,
           "num": null,
           "change": "Adicionamos o ataque Stampede.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -205,7 +282,10 @@
           "pokemon": null,
           "num": null,
           "change": "Reduzimos a força do ataque Pluck.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -213,7 +293,10 @@
           "pokemon": null,
           "num": null,
           "change": "Aumentamos a força dos ataques Extrasensory e Confusion.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -221,7 +304,10 @@
           "pokemon": null,
           "num": null,
           "change": "Aumentamos o poder de cura do ataque Roost.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -229,7 +315,10 @@
           "pokemon": null,
           "num": null,
           "change": "Reduzimos o tempo de recarga dos seguintes ataques:",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -237,7 +326,10 @@
           "pokemon": null,
           "num": null,
           "change": "Extrasensory: 20 → 15 segundos.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -245,7 +337,10 @@
           "pokemon": null,
           "num": null,
           "change": "Confusion: 30 → 25 segundos.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -253,7 +348,10 @@
           "pokemon": null,
           "num": null,
           "change": "Aumentamos a força da habilidade passiva Mega Drain.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Builds e mecânicas",
@@ -261,7 +359,10 @@
           "pokemon": null,
           "num": null,
           "change": "Aumentamos a força dos ataques Absorb, Acid e Petal Dance.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Builds e mecânicas",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -269,7 +370,10 @@
           "pokemon": null,
           "num": null,
           "change": "Absorb: 20 → 10 segundos.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -277,7 +381,10 @@
           "pokemon": null,
           "num": null,
           "change": "Leech Seed: 15 → 10 segundos.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         },
         {
           "title": "Outras mudanças",
@@ -285,7 +392,10 @@
           "pokemon": null,
           "num": null,
           "change": "Sludge Bomb: 40 → 30 segundos.",
-          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
         }
       ],
       "source": "https://pxgtools.com.br/news",
