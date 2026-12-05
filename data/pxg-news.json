@@ -2,6 +2,296 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-04-12-2026",
+      "date": "04/12/2026",
+      "title": "Atualização PXG · 04/12/2026",
+      "body": "Disponível a partir de 05/12/2026 às 07:40 (ajustado ao seu fuso horário). \nAlterações Gerais \nAlteramos o bônus de teletransporte concedido em novos servidores. Agora, o bônus reduz o tempo de recarga de forma percentual, em vez de substituir o tempo padrão de teletransporte por 15 minutos. \nMotivo: A alteração permite que todos os jogadores aproveitem o bônus, inclusive aqueles que utilizam Held Items Y-Teleport de Tiers baixos, do 1 ao 4. Anteriormente, caso a redução concedida pelo Held Item fosse inferior à redução padrão do novo servidor, ela não gerava nenhum benefício adicional. \nExemplo: Anteriormente, um jogador utilizando um Y-Teleport 3, que reduz o tempo de recarga em 10 minutos, não recebia nenhum benefício adicional, pois a redução padrão do novo servidor era superior à concedida pelo Held Item. Agora, como o bônus de 50% dos novos servidores é percentual, ambas as reduções são aplicadas em conjunto, fazendo com que o tempo de recarga do teletransporte desse jogador seja reduzido para 10 minutos. \nAlterações no conteúdo mensal pós-Giovanni's Return Quest \nReduzimos o custo do item Loaded Dice na delegacia de Goldenrod de 400 para 250 Silver Rocket Coins. \nAumentamos o tempo limite da luta contra o Mecha Rhyperior de 6 minutos para 6 minutos e 30 segundos. \nReduzimos levemente o HP da Rocket Airship. \nAumentamos o Level Cap da luta contra os quatro Executivos e Giovanni para 625. \nAumentamos o Level Cap da invasão Rocket à Pokémon League para 625. \nReduzimos o HP dos chefes Mewtwo e Mega Mewtwo. \nReduzimos o dano causado pelos ataques especiais dos chefes Mewtwo e Mega Mewtwo Y de 50% para 25%. \nReduzimos o dano causado pelo ataque de controle de arena do Mega Mewtwo Y de 25% para 15%. \nRemovemos o primeiro andar da dungeon do Celebi. \nObservação: Nenhuma das alterações acima afeta os conteúdos encontrados durante a Giovanni's Return Quest. As mudanças são exclusivas do conteúdo mensal pós-quest. \nMotivo: O conteúdo pós-quest possui uma proposta mais descontraída e focada em diversão. Por isso, acreditamos que o principal nível de desafio deve permanecer durante a quest. \nFonte: canal oficial do PokeXGames no Discord. \nAlterações em Pokémon · 03/12/2026 \nLuxio - Rework \nRemovemos os ataques Volt Fang, Charge e Intimidate. \nAdicionamos os ataques Shredder Team e Discharge. \nRebalanceamos a força dos ataques. \nShinx - Buff \nRemovemos o ataque Wild Charge. \nAdicionamos o ataque Discharge. \nDodrio - Buff \nAdicionamos o ataque Stampede. \nReduzimos a força do ataque Pluck. \nNoctowl - Buff \nAumentamos a força dos ataques Extrasensory e Confusion. \nAumentamos o poder de cura do ataque Roost. \nReduzimos o tempo de recarga dos seguintes ataques: \nExtrasensory: 20 → 15 segundos. \nConfusion: 30 → 25 segundos. \nVileplume - Buff \nAumentamos a força da habilidade passiva Mega Drain. \nAumentamos a força dos ataques Absorb, Acid e Petal Dance. \nAbsorb: 20 → 10 segundos. \nLeech Seed: 15 → 10 segundos. \nSludge Bomb: 40 → 30 segundos. \nPoison Gas: 30 → 25 segundos. \nTangela - Buff \nAumentamos a força do ataque Seed Bomb. \nReduzimos o tempo de recarga do ataque Seed Bomb de 30 para 25 segundos. \nCorreções \nCorrigimos um erro na lista de trajes do jogador que fazia com que alguns trajes antigos de Natal fossem exibidos duas vezes. \nCorrigimos um erro que fazia com que o Mega Chimecho presente no Mega Laboratory do Rocket HQ de Olivine não causasse dano em Pokémon DARK-type. \nCorrigimos um erro que fazia com que os Pokémon presentes no Mega Laboratory Malefic do Rocket HQ de Olivine não causassem dano em Pokémon NORMAL-type. \nCorrigimos um erro que permitia que o Pokémon Mega Golisopod utilizasse o ataque First Impression contra inimigos fora do seu alcance de visão. \nCorrigimos um erro que fazia com que o ataque Air Cutter adaptado atravessasse paredes. \nCorrigimos um erro visual no Shiny Mega Lopunny da NPC Ariana durante uma das etapas da Giovanni's Return Quest. \nCorrigimos um erro na fala do NPC Proton durante o uso do ataque Rock Slide em uma das etapas da Giovanni's Return Quest. \nCorrigimos um erro que permitia que um Energy Drink presente no cenário do Rocket HQ de Olivine fosse utilizado pelos jogadores. \nCorrigimos um erro que permitia atravessar determinadas paredes do segundo andar do Rocket HQ de Olivine. \nCorrigimos um erro que fazia com que os Pokémon Shiny Mega Pyroar e Shiny Mega Barbaracle não deixassem seus corpos ao serem derrotados. \nCorrigimos um erro que fazia com que algumas dungeons da Giovanni's Return Quest fossem exibidas sem título. \n02/12 · Quests e tasks feitas nos guias \nNovo: marque as quests que você já fez. No guia de Quests, clique no círculo do card ou em &quot;Fiz esta quest&quot; na página da quest. O topo da lista mostra quantas você já fez, no total e por região, e o filtro Situação mostra só as que faltam. Logado, fica salvo no personagem aberto; sem login, neste navegador. Obrigado ao Rafael Domingues pela sugestão! \nNovo: marque as tasks que você já fez. No guia de Tasks, funciona como nas quests: o círculo no card ou &quot;Fiz esta task&quot; na página, o progresso no topo da lista, no total e por região, e o filtro Situação para ver só as que faltam. Mais uma sugestão do Rafael Domingues, valeu!",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 05/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o bônus de teletransporte concedido em novos servidores. Agora, o bônus reduz o tempo de recarga de forma percentual, em vez de substituir o tempo padrão de teletransporte por 15 minutos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: A alteração permite que todos os jogadores aproveitem o bônus, inclusive aqueles que utilizam Held Items Y-Teleport de Tiers baixos, do 1 ao 4. Anteriormente, caso a redução concedida pelo Held Item fosse inferior à redução padrão do novo servidor, ela não gerava nenhum benefício adicional.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Exemplo: Anteriormente, um jogador utilizando um Y-Teleport 3, que reduz o tempo de recarga em 10 minutos, não recebia nenhum benefício adicional, pois a redução padrão do novo servidor era superior à concedida pelo Held Item. Agora, como o bônus de 50% dos novos servidores é percentual, ambas as reduções são aplicadas em conjunto, fazendo com que o tempo de recarga do teletransporte desse jogador seja reduzido para 10 minutos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alterações no conteúdo mensal pós-Giovanni's Return Quest",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Profissões e economia",
+          "kind": "Profissões e economia",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos o custo do item Loaded Dice na delegacia de Goldenrod de 400 para 250 Silver Rocket Coins.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos o tempo limite da luta contra o Mecha Rhyperior de 6 minutos para 6 minutos e 30 segundos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos levemente o HP da Rocket Airship.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos o Level Cap da luta contra os quatro Executivos e Giovanni para 625.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos o Level Cap da invasão Rocket à Pokémon League para 625.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos o HP dos chefes Mewtwo e Mega Mewtwo.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos o dano causado pelos ataques especiais dos chefes Mewtwo e Mega Mewtwo Y de 50% para 25%.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos o dano causado pelo ataque de controle de arena do Mega Mewtwo Y de 25% para 15%.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos o primeiro andar da dungeon do Celebi.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Nenhuma das alterações acima afeta os conteúdos encontrados durante a Giovanni's Return Quest. As mudanças são exclusivas do conteúdo mensal pós-quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: O conteúdo pós-quest possui uma proposta mais descontraída e focada em diversão. Por isso, acreditamos que o principal nível de desafio deve permanecer durante a quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Fonte: canal oficial do PokeXGames no Discord.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Alterações em Pokémon · 03/12/2026",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos os ataques Volt Fang, Charge e Intimidate.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos os ataques Shredder Team e Discharge.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Rebalanceamos a força dos ataques.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos o ataque Wild Charge.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos o ataque Discharge.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos o ataque Stampede.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos a força do ataque Pluck.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos a força dos ataques Extrasensory e Confusion.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos o poder de cura do ataque Roost.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos o tempo de recarga dos seguintes ataques:",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Extrasensory: 20 → 15 segundos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Confusion: 30 → 25 segundos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos a força da habilidade passiva Mega Drain.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos a força dos ataques Absorb, Acid e Petal Dance.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Absorb: 20 → 10 segundos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Leech Seed: 15 → 10 segundos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Sludge Bomb: 40 → 30 segundos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-01-12-2026",
       "date": "01/12/2026",
       "title": "Atualização PXG · 01/12/2026",
