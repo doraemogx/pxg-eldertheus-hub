@@ -1172,8 +1172,8 @@
     },
     {
       "title": "Baús pelo Mapa",
-      "revision": 143451,
-      "modified": "2026-11-23T12:46:18Z"
+      "revision": 144042,
+      "modified": "2026-12-06T01:24:18Z"
     },
     {
       "title": "Bear Arm",
@@ -9842,8 +9842,8 @@
     },
     {
       "title": "Lampent",
-      "revision": 138905,
-      "modified": "2026-10-04T00:01:05Z"
+      "revision": 144038,
+      "modified": "2026-12-06T00:59:40Z"
     },
     {
       "title": "Lance Bag",
@@ -10077,8 +10077,8 @@
     },
     {
       "title": "Litwick",
-      "revision": 138904,
-      "modified": "2026-10-04T00:01:03Z"
+      "revision": 144039,
+      "modified": "2026-12-06T01:00:29Z"
     },
     {
       "title": "Lizard Tail",
@@ -12952,8 +12952,8 @@
     },
     {
       "title": "Nightmare Chests",
-      "revision": 143794,
-      "modified": "2026-12-01T13:09:50Z"
+      "revision": 144045,
+      "modified": "2026-12-06T02:27:12Z"
     },
     {
       "title": "Nightmare Clones",
@@ -21082,8 +21082,8 @@
     },
     {
       "title": "Tangle Island Quest",
-      "revision": 129238,
-      "modified": "2026-06-15T19:03:32Z"
+      "revision": 144040,
+      "modified": "2026-12-06T01:09:09Z"
     },
     {
       "title": "Tangrowth",
@@ -25309,7 +25309,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-05T19:25:34.783626+00:00",
+  "checked": "2026-12-06T19:26:16.937178+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
