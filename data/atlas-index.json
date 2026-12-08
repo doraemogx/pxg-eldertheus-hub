@@ -1392,8 +1392,8 @@
     },
     {
       "title": "Big Onix",
-      "revision": 138142,
-      "modified": "2026-10-03T23:35:41Z"
+      "revision": 144166,
+      "modified": "2026-12-08T11:42:32Z"
     },
     {
       "title": "Big Poison Bottle",
@@ -4952,8 +4952,8 @@
     },
     {
       "title": "Drop de Nightmare Terrors - TM Tank",
-      "revision": 132243,
-      "modified": "2026-07-24T15:11:31Z"
+      "revision": 144109,
+      "modified": "2026-12-07T17:15:58Z"
     },
     {
       "title": "Drowned City",
@@ -5232,8 +5232,8 @@
     },
     {
       "title": "Dungeon de Acadêmico - Power Plant",
-      "revision": 97700,
-      "modified": "2025-03-07T16:32:03Z"
+      "revision": 144164,
+      "modified": "2026-12-08T11:37:02Z"
     },
     {
       "title": "Dungeon de Acadêmico - Pântano de Cerulean",
@@ -5772,8 +5772,8 @@
     },
     {
       "title": "Elite Four - Agatha",
-      "revision": 107585,
-      "modified": "2025-08-09T19:52:20Z"
+      "revision": 144257,
+      "modified": "2026-12-08T13:33:38Z"
     },
     {
       "title": "Elite Four - Agatha ESP",
@@ -9987,8 +9987,8 @@
     },
     {
       "title": "Level",
-      "revision": 143603,
-      "modified": "2026-11-27T13:19:30Z"
+      "revision": 144304,
+      "modified": "2026-12-08T19:40:14Z"
     },
     {
       "title": "Lickilicky",
@@ -12232,8 +12232,8 @@
     },
     {
       "title": "NPC's",
-      "revision": 140041,
-      "modified": "2026-10-20T16:53:27Z"
+      "revision": 144259,
+      "modified": "2026-12-08T14:05:12Z"
     },
     {
       "title": "NPC Alberto",
@@ -12369,6 +12369,11 @@
       "title": "NPC Elon (Boss Charm)",
       "revision": 142350,
       "modified": "2026-11-06T19:03:05Z"
+    },
+    {
+      "title": "NPC Emma",
+      "revision": 144157,
+      "modified": "2026-12-08T11:21:43Z"
     },
     {
       "title": "NPC Engineer Akiko",
@@ -12517,8 +12522,8 @@
     },
     {
       "title": "NPC Max (Decoração)",
-      "revision": 124311,
-      "modified": "2026-04-10T15:43:45Z"
+      "revision": 144255,
+      "modified": "2026-12-08T13:17:14Z"
     },
     {
       "title": "NPC Mia",
@@ -12607,8 +12612,8 @@
     },
     {
       "title": "NPC Rupert",
-      "revision": 124213,
-      "modified": "2026-04-05T21:43:19Z"
+      "revision": 144154,
+      "modified": "2026-12-08T11:21:38Z"
     },
     {
       "title": "NPC Sakamoto",
@@ -12977,8 +12982,8 @@
     },
     {
       "title": "Nightmare Câmera",
-      "revision": 143789,
-      "modified": "2026-12-01T13:09:37Z"
+      "revision": 144167,
+      "modified": "2026-12-08T11:45:12Z"
     },
     {
       "title": "Nightmare Darwin",
@@ -13967,8 +13972,8 @@
     },
     {
       "title": "Nossa Equipe",
-      "revision": 144033,
-      "modified": "2026-12-04T20:33:04Z"
+      "revision": 144089,
+      "modified": "2026-12-07T11:59:59Z"
     },
     {
       "title": "Novice Dragon Tamer",
@@ -14257,8 +14262,8 @@
     },
     {
       "title": "Onix",
-      "revision": 138140,
-      "modified": "2026-10-03T23:35:37Z"
+      "revision": 144165,
+      "modified": "2026-12-08T11:38:52Z"
     },
     {
       "title": "Onix Tail",
@@ -15772,8 +15777,8 @@
     },
     {
       "title": "Página principal",
-      "revision": 144036,
-      "modified": "2026-12-05T17:58:09Z"
+      "revision": 144152,
+      "modified": "2026-12-07T21:08:02Z"
     },
     {
       "title": "Páscoa - Cosméticos",
@@ -21151,6 +21156,11 @@
       "modified": "2026-10-16T12:20:31Z"
     },
     {
+      "title": "Technological Hammer",
+      "revision": 144153,
+      "modified": "2026-12-08T01:37:33Z"
+    },
+    {
       "title": "Teddiursa",
       "revision": 138418,
       "modified": "2026-10-03T23:44:57Z"
@@ -25309,7 +25319,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-06T19:26:16.937178+00:00",
+  "checked": "2026-12-08T22:30:00.857382+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
