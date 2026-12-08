@@ -2,6 +2,296 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-07-12-2026",
+      "date": "07/12/2026",
+      "title": "Atualização PXG · 07/12/2026",
+      "body": "Disponível a partir de 08/12/2026 às 07:40 (ajustado ao seu fuso horário). \nAlterações Gerais \nReduzimos o tempo máximo de movimentação dos Pokémon normais após alcançarem seu alvo. \nObservação: Alguns Pokémon incomuns não foram afetados, como chefes de batalhas PokéView encontrados em Mystery Dungeons, Nightmare Terror e outros conteúdos, como as Bestas Lendárias. \nTransformamos as chaves da Zona Dimensional de Halloween em itens descartáveis. \nAtualizamos visualmente o ataque Protect. Confira na galeria. \nRevisamos o sistema de troca de Technical Machines (TMs) oferecido pelo NPC Rupert, na Silph Co., em Saffron. Agora, também é possível trocar TMs antigos da função OTDD por outro TM antigo da mesma função mediante o pagamento de 10KK. \nExemplo: Agora, é possível entregar um TM Shiny Machamp + 10KK para receber um TM Shiny Raichu. \nObservação: Os TMs envolvidos nessa troca foram removidos do Market antes da publicação deste changelog. \nAdicionamos a NPC Emma à Silph Co. A cientista é especializada em compatibilidade de dados e ficará responsável pela troca de TMs da função TANK pelo valor de 10KK. \nRevisamos diversas tarefas do Nightmare World, ajustando as recompensas de EXP, NW EXP e Cyan Nightmare Gems com base na quantidade de Pokémon necessária para concluir cada tarefa. \nMotivo: A alteração busca aproximar as recompensas entre as diferentes tarefas para que sejam igualmente atrativas e sigam um padrão mais consistente. \nObservação: Na maior parte das tarefas alteradas, as recompensas foram aumentadas. Alguns casos que estavam acima do novo padrão receberam reduções pontuais. \nAlteramos as tarefas do Nightmare World entregues pelos NPCs Lyle, Karl, Dillon e Brandon: \nLyle: 300 Beedrill e 20 Mega Beedrill → 300 Beedrill e 5 Mega Beedrill. \nKarl: 300 Machoke e 15 Shiny Machoke → 300 Machoke e 5 Shiny Machoke. \nDillon: 120 Ralts e 20 Kirlia → 200 Ralts e 10 Kirlia. \nBrandon: 50 Eelektrik e 20 Tynamo → 150 Tynamo e 50 Eelektrik. \nObservação: As recompensas de EXP, NW EXP e Cyan Nightmare Gems foram revisadas de acordo com as novas quantidades de Pokémon. Nos casos em que a quantidade necessária foi reduzida, como Kirlia, Mega Beedrill e Shiny Machoke, as tarefas que já estavam em progresso também foram atualizadas para os novos valores. \nAdicionamos as tapeçarias Dark Green Tapestry e Black Tapestry. Ambas podem ser adquiridas com o NPC Max. \nAtualizamos o visual de diversos itens decorativos vendidos pelo NPC Max, incluindo relógios, espelhos, quadros, tapeçarias, balcões e mesas. \nPadronizamos o nome de diversos itens decorativos de mapa, como paredes, bordas, gramas, grades, janelas e portas, para que correspondam melhor ao tipo e ao estilo de cada item. \nMotivo: Muitos desses itens possuíam nomes genéricos, como &quot;wall&quot; ou &quot;ground&quot;, mesmo quando eram bordas, grades ou arcos, dificultando sua identificação ao utilizar o comando look. \nCorrigimos um erro de mapa em uma das etapas da Ditto Mystery Quest. \nCorrigimos um erro visual em uma das escadas da Shell Island, no continente de Kanto, e ajustamos seu funcionamento para evitar que os jogadores alternem entre o Sandboard e a outfit normal ao passar pelo local. \nCorrigimos um erro de mapa no local de caça do Pokémon Phanpy, na Magma Island, no continente de Kanto. \nCorrigimos um erro que permitia visualizar uma borda preta no local de caça dos Pokémon Charmander e Charmeleon, em Cinnabar. \nCorrigimos um erro de mapa em uma das missões de Acadêmico da Darklight Island. \nCorrigimos um erro que permitia visualizar uma borda preta no local de caça do Pokémon Jynx, na Christmas Island. \nCorrigimos diversos erros de mapa em dungeons de Aventureiro. \nCorrigimos um erro que permitia empurrar Pokémon selvagens para dentro de uma zona de proteção na mansão de Cinnabar, no continente de Kanto. \nCorrigimos um erro que permitia remover indevidamente um sofá utilizado como decoração de mapa na cidade de Viridian, no continente de Kanto. \nCorrigimos um erro que permitia visualizar uma borda preta no local de caça do Pokémon Muk, no pântano de Cerulean, no continente de Kanto. \nCorrigimos um erro de mapa que permitia remover indevidamente alguns itens utilizados como decoração na cidade de Viridian, no continente de Kanto. \nCorrigimos um erro de mapa na estrutura da saída leste da cidade de Violet, no continente de Johto. \nCorrigimos um erro que permitia voar para fora dos limites do mapa no esgoto de Olivine, no continente de Johto. \nCorrigimos um erro que fazia com que a música não fosse interrompida corretamente em algumas casas da cidade de Alto Mare, no continente de Johto. \nCorrigimos um erro de mapa no local de caça do Pokémon Blastoise, na Sunny Island, no continente de Johto. \nCorrigimos um erro de mapa no píer da cidade de Ecruteak. \nCorrigimos um erro que permitia visualizar uma borda preta durante a batalha final da Muchmoney Quest. \nCorrigimos diversos erros de mapa no Mt. Quena, no continente de Johto. \nCorrigimos um erro que permitia descer de Fly diretamente para uma área submersa em uma das cavernas da Whirl Islands, no local de caça dos Pokémon Kingdra e Seadra, no continente de Johto. \nCorrigimos um erro que fazia com que duas músicas diferentes fossem reproduzidas simultaneamente no local de caça do Pokémon Togekiss, na caverna da Blossom Island, no continente de Johto. \nCorrigimos um erro de mapa na dungeon Ascension Path - Malefic do Pokémon Mega Sharpedo. \nCorrigimos um erro que permitia que os jogadores saíssem da arena do boss Giant Mamoswine utilizando ataques de dash. \nCorrigimos um erro de mapa que permitia remover indevidamente alguns itens utilizados como decoração na cidade de Cerulean, no Nightmare World. \nCorrigimos um erro de mapa no local de caça do Pokémon Pupitar, na Outland East. \nCorrigimos um erro de mapa no local de caça do Pokémon Ampharos, na Outland South. \nCorrigimos um erro no tipo de minério encontrado no local de caça do Pokémon Garchomp, no Nightmare World. \nCorrigimos um erro que fazia com que algumas criaturas encontradas no caminho para os Terrores fossem mais fracas do que deveriam. \nCorrigimos um erro de mapa que permitia visualizar uma borda preta em um dos andares elétricos do Secret Lab, no Nightmare World. \nCorrigimos um erro de mapa no caminho subterrâneo para a Power Plant, no Nightmare World. \nCorrigimos um erro que permitia encontrar baús de Aventureiro em locais inacessíveis na fortaleza do Dr. Sarkies, no Nightmare World. \nCorrigimos a posição da câmera de Hacker no local de caça do Pokémon Perrserker, no Nightmare World. \nNotas de Atualização \nBloqueamos o uso de First Impression pelos Pokémon Golisopod e Mega Golisopod selvagens. \nReduzimos a força do ataque Disarming Voice do Pokémon Shiny Mega Meganium utilizado pela NPC Domino durante a invasão da Equipe Rocket à Pokémon League na Giovanni's Return Quest. \nReduzimos a força geral dos ataques dos Pokémon Shiny Mega Feraligatr, Shiny Mega Chandelure e Shiny Mega Starmie utilizados pela NPC Sird durante a invasão da Equipe Rocket à Pokémon League na Giovanni's Return Quest. \nRemovemos o ataque Water Spout do Pokémon Shiny Mega Feraligatr utilizado pela NPC Sird durante a invasão da Equipe Rocket à Pokémon League na Giovanni's Return Quest. \nObservação: Essas alterações também afetam o conteúdo mensal pós-quest. \nCorreções \nCorrigimos um erro que fazia com que First Impression dos Pokémon Golisopod e Mega Golisopod não funcionasse corretamente. \nCorrigimos um erro que fazia com que o Pokémon Shiny Mega Victreebel utilizado pelo NPC Orm não causasse dano POISON-type em alvos STEEL-type. \nFonte: canal oficial do PokeXGames no Discord.",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 08/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos o tempo máximo de movimentação dos Pokémon normais após alcançarem seu alvo.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Alguns Pokémon incomuns não foram afetados, como chefes de batalhas PokéView encontrados em Mystery Dungeons, Nightmare Terror e outros conteúdos, como as Bestas Lendárias.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Transformamos as chaves da Zona Dimensional de Halloween em itens descartáveis.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos visualmente o ataque Protect. Confira na galeria.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Revisamos o sistema de troca de Technical Machines (TMs) oferecido pelo NPC Rupert, na Silph Co., em Saffron. Agora, também é possível trocar TMs antigos da função OTDD por outro TM antigo da mesma função mediante o pagamento de 10KK.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Raichu",
+          "kind": "Hunts e respawns",
+          "pokemon": "Raichu",
+          "num": 26,
+          "change": "Exemplo: Agora, é possível entregar um TM Shiny Machamp + 10KK para receber um TM Shiny Raichu.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Os TMs envolvidos nessa troca foram removidos do Market antes da publicação deste changelog.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos a NPC Emma à Silph Co. A cientista é especializada em compatibilidade de dados e ficará responsável pela troca de TMs da função TANK pelo valor de 10KK.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Revisamos diversas tarefas do Nightmare World, ajustando as recompensas de EXP, NW EXP e Cyan Nightmare Gems com base na quantidade de Pokémon necessária para concluir cada tarefa.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: A alteração busca aproximar as recompensas entre as diferentes tarefas para que sejam igualmente atrativas e sigam um padrão mais consistente.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Na maior parte das tarefas alteradas, as recompensas foram aumentadas. Alguns casos que estavam acima do novo padrão receberam reduções pontuais.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos as tarefas do Nightmare World entregues pelos NPCs Lyle, Karl, Dillon e Brandon:",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Lyle: 300 Beedrill e 20 Mega Beedrill → 300 Beedrill e 5 Mega Beedrill.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Karl: 300 Machoke e 15 Shiny Machoke → 300 Machoke e 5 Shiny Machoke.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Dillon: 120 Ralts e 20 Kirlia → 200 Ralts e 10 Kirlia.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Brandon: 50 Eelektrik e 20 Tynamo → 150 Tynamo e 50 Eelektrik.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: As recompensas de EXP, NW EXP e Cyan Nightmare Gems foram revisadas de acordo com as novas quantidades de Pokémon. Nos casos em que a quantidade necessária foi reduzida, como Kirlia, Mega Beedrill e Shiny Machoke, as tarefas que já estavam em progresso também foram atualizadas para os novos valores.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos as tapeçarias Dark Green Tapestry e Black Tapestry. Ambas podem ser adquiridas com o NPC Max.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos o visual de diversos itens decorativos vendidos pelo NPC Max, incluindo relógios, espelhos, quadros, tapeçarias, balcões e mesas.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Padronizamos o nome de diversos itens decorativos de mapa, como paredes, bordas, gramas, grades, janelas e portas, para que correspondam melhor ao tipo e ao estilo de cada item.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: Muitos desses itens possuíam nomes genéricos, como &quot;wall&quot; ou &quot;ground&quot;, mesmo quando eram bordas, grades ou arcos, dificultando sua identificação ao utilizar o comando look.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro de mapa em uma das etapas da Ditto Mystery Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro visual em uma das escadas da Shell Island, no continente de Kanto, e ajustamos seu funcionamento para evitar que os jogadores alternem entre o Sandboard e a outfit normal ao passar pelo local.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro de mapa no local de caça do Pokémon Phanpy, na Magma Island, no continente de Kanto.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia visualizar uma borda preta no local de caça dos Pokémon Charmander e Charmeleon, em Cinnabar.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro de mapa em uma das missões de Acadêmico da Darklight Island.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia visualizar uma borda preta no local de caça do Pokémon Jynx, na Christmas Island.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos diversos erros de mapa em dungeons de Aventureiro.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia empurrar Pokémon selvagens para dentro de uma zona de proteção na mansão de Cinnabar, no continente de Kanto.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia remover indevidamente um sofá utilizado como decoração de mapa na cidade de Viridian, no continente de Kanto.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia visualizar uma borda preta no local de caça do Pokémon Muk, no pântano de Cerulean, no continente de Kanto.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro de mapa que permitia remover indevidamente alguns itens utilizados como decoração na cidade de Viridian, no continente de Kanto.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro de mapa na estrutura da saída leste da cidade de Violet, no continente de Johto.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia voar para fora dos limites do mapa no esgoto de Olivine, no continente de Johto.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-04-12-2026",
       "date": "04/12/2026",
       "title": "Atualização PXG · 04/12/2026",
