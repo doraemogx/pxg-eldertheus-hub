@@ -2,6 +2,168 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-08-12-2026",
+      "date": "08/12/2026",
+      "title": "Atualização PXG · 08/12/2026",
+      "body": "Disponível a partir de 09/12/2026 às 07:40 (ajustado ao seu fuso horário). \nAlterações Gerais \nReduzimos o HP dos Rocket Machines e Elite Rocket Machines durante a versão mensal da luta contra a Team Rocket Airship. \nAdicionamos um aviso sobre Pokémon sem device na entrada das lutas contra Mewtwo e Mecha Rhyperior da Giovanni’s Return Quest. \nAlteramos as dungeons do Mt. Silver, Mt. Quena e dos Mega Laboratory da Giovanni’s Return Quest para que enviem seus respectivos minimapas ao jogador. \nAlteramos a versão mensal dos Mega Laboratory da Giovanni’s Return Quest para permitir que o HP do personagem seja recuperado normalmente por alimentos e ataques. \nAumentamos em 5 minutos o tempo máximo para concluir a versão mensal dos Mega Laboratory da Giovanni’s Return Quest na dificuldade Normal. \nAdicionamos o Pokémon Shiny Mismagius às duas versões do Mega Laboratory Malefic, no Rocket HQ de Olivine. \nCorreções \nCorrigimos um erro que permitia que Pokémon selvagens atacassem os jogadores após as cinemáticas do Mt. Silver durante a Giovanni’s Return Quest. \nCorrigimos um erro que, em algumas situações durante conteúdos PokéView, fazia com que o minimapa não acompanhasse corretamente o Pokémon do jogador. \nCorrigimos um erro que fazia com que a Sitrus Berry comum estivesse bloqueada nos dois primeiros andares do Rocket HQ de Olivine. \nCorrigimos o nome da armadilha de Shiny Weezing disponível durante a dungeon Poison da Giovanni’s Return Quest. \nCorrigimos um erro que permitia pescar nos laboratórios do Rocket HQ de Olivine. \nCorrigimos um erro que permitia entrar nos laboratórios do Rocket HQ de Olivine utilizando o Pokémon Shedinja. \nCorrigimos o posicionamento da animação de uma das armadilhas do Mega Laboratory Orebound, no Rocket HQ de Olivine. \nCorrigimos a imagem do Pokémon Shiny Mega Skarmory na Pokédex. \nCorrigimos a posição de uma das conchas da Whirl Islands Quest, que havia se tornado inacessível após uma alteração no mapa. \nCorrigimos um erro visual em uma das decorações do local de caça do Pokémon T1H Mienshao, no Nightmare World. \nCorrigimos um erro de deslocamento que afetava o Pokémon Sudowoodo em todas as suas versões. \nFonte: canal oficial do PokeXGames no Discord.",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 09/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos o HP dos Rocket Machines e Elite Rocket Machines durante a versão mensal da luta contra a Team Rocket Airship.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos um aviso sobre Pokémon sem device na entrada das lutas contra Mewtwo e Mecha Rhyperior da Giovanni’s Return Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos as dungeons do Mt. Silver, Mt. Quena e dos Mega Laboratory da Giovanni’s Return Quest para que enviem seus respectivos minimapas ao jogador.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos a versão mensal dos Mega Laboratory da Giovanni’s Return Quest para permitir que o HP do personagem seja recuperado normalmente por alimentos e ataques.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos em 5 minutos o tempo máximo para concluir a versão mensal dos Mega Laboratory da Giovanni’s Return Quest na dificuldade Normal.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos o Pokémon Shiny Mismagius às duas versões do Mega Laboratory Malefic, no Rocket HQ de Olivine.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia que Pokémon selvagens atacassem os jogadores após as cinemáticas do Mt. Silver durante a Giovanni’s Return Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que, em algumas situações durante conteúdos PokéView, fazia com que o minimapa não acompanhasse corretamente o Pokémon do jogador.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que a Sitrus Berry comum estivesse bloqueada nos dois primeiros andares do Rocket HQ de Olivine.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos o nome da armadilha de Shiny Weezing disponível durante a dungeon Poison da Giovanni’s Return Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia pescar nos laboratórios do Rocket HQ de Olivine.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia entrar nos laboratórios do Rocket HQ de Olivine utilizando o Pokémon Shedinja.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos o posicionamento da animação de uma das armadilhas do Mega Laboratory Orebound, no Rocket HQ de Olivine.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos a imagem do Pokémon Shiny Mega Skarmory na Pokédex.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos a posição de uma das conchas da Whirl Islands Quest, que havia se tornado inacessível após uma alteração no mapa.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro visual em uma das decorações do local de caça do Pokémon T1H Mienshao, no Nightmare World.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro de deslocamento que afetava o Pokémon Sudowoodo em todas as suas versões.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Fonte: canal oficial do PokeXGames no Discord.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-07-12-2026",
       "date": "07/12/2026",
       "title": "Atualização PXG · 07/12/2026",
