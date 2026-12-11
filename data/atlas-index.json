@@ -16312,8 +16312,8 @@
     },
     {
       "title": "Rival's Path: Silver's Journey",
-      "revision": 132190,
-      "modified": "2026-07-23T16:18:31Z"
+      "revision": 144374,
+      "modified": "2026-12-10T13:50:39Z"
     },
     {
       "title": "Roasted Magikarp",
@@ -17611,6 +17611,11 @@
       "modified": "2026-10-03T23:44:01Z"
     },
     {
+      "title": "Shiny Dusknoir",
+      "revision": 144448,
+      "modified": "2026-12-10T21:10:53Z"
+    },
+    {
       "title": "Shiny Dusknoir Bag",
       "revision": 106780,
       "modified": "2025-08-02T02:05:15Z"
@@ -18351,6 +18356,11 @@
       "modified": "2026-10-03T23:50:04Z"
     },
     {
+      "title": "Shiny Mega Absol Z",
+      "revision": 144440,
+      "modified": "2026-12-10T20:40:02Z"
+    },
+    {
       "title": "Shiny Mega Aggron",
       "revision": 140370,
       "modified": "2026-10-23T19:49:14Z"
@@ -18391,6 +18401,11 @@
       "modified": "2026-10-03T23:42:15Z"
     },
     {
+      "title": "Shiny Mega Barbaracle",
+      "revision": 144430,
+      "modified": "2026-12-10T19:36:46Z"
+    },
+    {
       "title": "Shiny Mega Blastoise",
       "revision": 137919,
       "modified": "2026-10-03T23:28:17Z"
@@ -18406,6 +18421,11 @@
       "modified": "2026-10-23T19:38:14Z"
     },
     {
+      "title": "Shiny Mega Chandelure",
+      "revision": 144434,
+      "modified": "2026-12-10T20:01:05Z"
+    },
+    {
       "title": "Shiny Mega Charizard X",
       "revision": 137906,
       "modified": "2026-10-03T23:27:52Z"
@@ -18414,6 +18434,51 @@
       "title": "Shiny Mega Charizard Y",
       "revision": 137907,
       "modified": "2026-10-03T23:27:54Z"
+    },
+    {
+      "title": "Shiny Mega Chesnaught",
+      "revision": 144444,
+      "modified": "2026-12-10T20:57:48Z"
+    },
+    {
+      "title": "Shiny Mega Clefable",
+      "revision": 144424,
+      "modified": "2026-12-10T19:17:53Z"
+    },
+    {
+      "title": "Shiny Mega Delphox",
+      "revision": 144437,
+      "modified": "2026-12-10T20:31:58Z"
+    },
+    {
+      "title": "Shiny Mega Dragonite",
+      "revision": 144432,
+      "modified": "2026-12-10T19:47:40Z"
+    },
+    {
+      "title": "Shiny Mega Drampa",
+      "revision": 144422,
+      "modified": "2026-12-10T19:02:57Z"
+    },
+    {
+      "title": "Shiny Mega Eelektross",
+      "revision": 144436,
+      "modified": "2026-12-10T20:08:41Z"
+    },
+    {
+      "title": "Shiny Mega Excadrill",
+      "revision": 144429,
+      "modified": "2026-12-10T19:31:38Z"
+    },
+    {
+      "title": "Shiny Mega Feraligatr",
+      "revision": 144416,
+      "modified": "2026-12-10T18:01:15Z"
+    },
+    {
+      "title": "Shiny Mega Froslass",
+      "revision": 144425,
+      "modified": "2026-12-10T19:23:10Z"
     },
     {
       "title": "Shiny Mega Gardevoir",
@@ -18436,6 +18501,21 @@
       "modified": "2025-01-31T00:19:05Z"
     },
     {
+      "title": "Shiny Mega Golurk",
+      "revision": 144452,
+      "modified": "2026-12-10T21:19:41Z"
+    },
+    {
+      "title": "Shiny Mega Greninja",
+      "revision": 144423,
+      "modified": "2026-12-10T19:12:36Z"
+    },
+    {
+      "title": "Shiny Mega Hawlucha",
+      "revision": 144431,
+      "modified": "2026-12-10T19:42:53Z"
+    },
+    {
       "title": "Shiny Mega Kangaskhan",
       "revision": 143986,
       "modified": "2026-12-04T14:12:29Z"
@@ -18449,6 +18529,11 @@
       "title": "Shiny Mega Lucario",
       "revision": 143317,
       "modified": "2026-11-19T14:06:58Z"
+    },
+    {
+      "title": "Shiny Mega Lucario Z",
+      "revision": 144441,
+      "modified": "2026-12-10T20:43:43Z"
     },
     {
       "title": "Shiny Mega Manectric",
@@ -18471,9 +18556,29 @@
       "modified": "2026-10-23T18:49:56Z"
     },
     {
+      "title": "Shiny Mega Meganium",
+      "revision": 144421,
+      "modified": "2026-12-10T18:32:37Z"
+    },
+    {
+      "title": "Shiny Mega Meowstic",
+      "revision": 144442,
+      "modified": "2026-12-10T20:47:12Z"
+    },
+    {
       "title": "Shiny Mega Pidgeot",
       "revision": 137941,
       "modified": "2026-10-03T23:29:01Z"
+    },
+    {
+      "title": "Shiny Mega Pyroar",
+      "revision": 144417,
+      "modified": "2026-12-10T18:07:32Z"
+    },
+    {
+      "title": "Shiny Mega Raichu Y",
+      "revision": 144439,
+      "modified": "2026-12-10T20:36:05Z"
     },
     {
       "title": "Shiny Mega Sableye",
@@ -18484,6 +18589,31 @@
       "title": "Shiny Mega Sceptile",
       "revision": 140367,
       "modified": "2026-10-23T19:42:10Z"
+    },
+    {
+      "title": "Shiny Mega Scolipede",
+      "revision": 144450,
+      "modified": "2026-12-10T21:14:47Z"
+    },
+    {
+      "title": "Shiny Mega Scrafty",
+      "revision": 144446,
+      "modified": "2026-12-10T21:06:33Z"
+    },
+    {
+      "title": "Shiny Mega Skarmory",
+      "revision": 144419,
+      "modified": "2026-12-10T18:15:00Z"
+    },
+    {
+      "title": "Shiny Mega Staraptor",
+      "revision": 144443,
+      "modified": "2026-12-10T20:51:24Z"
+    },
+    {
+      "title": "Shiny Mega Starmie",
+      "revision": 144433,
+      "modified": "2026-12-10T19:53:58Z"
     },
     {
       "title": "Shiny Mega Swampert",
@@ -18499,6 +18629,11 @@
       "title": "Shiny Mega Venusaur",
       "revision": 137894,
       "modified": "2026-10-03T23:27:28Z"
+    },
+    {
+      "title": "Shiny Mega Victreebel",
+      "revision": 144420,
+      "modified": "2026-12-10T18:21:10Z"
     },
     {
       "title": "Shiny Meganium",
@@ -21692,8 +21827,8 @@
     },
     {
       "title": "Togekiss",
-      "revision": 143308,
-      "modified": "2026-11-19T14:06:50Z"
+      "revision": 144468,
+      "modified": "2026-12-10T23:37:04Z"
     },
     {
       "title": "Togekiss (TR)",
@@ -25329,7 +25464,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-10T01:37:14.732445+00:00",
+  "checked": "2026-12-11T04:32:47.881858+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
