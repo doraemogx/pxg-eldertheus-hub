@@ -2,6 +2,224 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-10-12-2026",
+      "date": "10/12/2026",
+      "title": "Atualização PXG · 10/12/2026",
+      "body": "Disponível a partir de 11/12/2026 às 07:40 (ajustado ao seu fuso horário). \nNovidades \nAdicionamos o novo Pokémon TM Mega Mawile (Fairy), da categoria TM OTDD. Seus discos poderão ser obtidos por meio de trocas na cidade de Saffron, utilizando TMs OTDD dos Nightmare Terrors + 10KK por disco. \nObservação: Antes da publicação deste changelog, removemos do Market todos os itens relacionados a esse Pokémon, incluindo Mawile, sua Mega Stone, Embedded Box e os TMs OTDD dos Nightmare Terrors. \nMotivo: Esse lançamento é pontual e tem como principal objetivo oferecer uma nova opção para conteúdos em que o elemento FAIRY-type é obrigatório, especialmente nos duelos contra Proton e Archer da Giovanni's Return Quest. Esses NPCs utilizam Pokémon que recebem dano super efetivo apenas de FAIRY-type, elemento que atualmente possui apenas uma opção de TM OTDD. No momento, não existem outros TMs em produção pela equipe. \nAlterações Gerais \nRemovemos as condições negativas aplicadas ao usuário durante o uso do ataque Fairy Wind em conteúdos PokéView. \nAumentamos o tempo em que os lasers permanecem desativados no subsolo de Goldenrod durante uma das etapas da The Radio Tower Hijack Quest. \nReduzimos a quantidade de Pokémon utilizados pelos Rocket Grunts no subsolo de Goldenrod durante uma das etapas da The Radio Tower Hijack Quest. \nReduzimos a força dos membros da Team Rocket no subsolo de Goldenrod durante uma das etapas da The Radio Tower Hijack Quest. \nMotivo: As alterações visam permitir que a missão seja concluída individualmente, sem a necessidade de ajuda de outros jogadores. \nAlterações em Pokémon \nCopperajah - Buff \nAumentamos a velocidade de movimento. \nRemovemos o ataque Stomp. \nAdicionamos o ataque Steel Beam. \nReduzimos o tempo de recarga do ataque Flash Cannon de 35 para 30 segundos. \nTM Mega Mawile (Steel) - Ajuste \nAumentamos levemente a velocidade de movimento. \nRemovemos as condições negativas aplicadas ao usuário durante o uso do ataque Jaw-Lock Onslaught. \nAlteramos o ataque Jaw-Lock Onslaught para que não vire mais o usuário para cima. \nRemovemos a aplicação nativa da condição negativa STUN do ataque Jaw-Lock Onslaught. \nAdicionamos a habilidade passiva Mega Jaws, responsável por adicionar o efeito STUN ao ataque Jaw-Lock Onslaught. \nMotivo: A alteração permite que o novo Pokémon TM Mega Mawile (Fairy) utilize o ataque Jaw-Lock Onslaught sem aplicar STUN, efeito que não é desejado para um Pokémon da categoria OTDD. \nCorreções \nCorrigimos um erro que podia fazer com que o jogador ficasse preso no transporte do Nightmare World ao utilizar o Rotom Phone e a Time Flute simultaneamente. \nCorrigimos um erro que fazia com que os Pokémon Shiny Absol e Shiny Mega Absol Z não exibissem o indicativo de Pokémon Shiny próximo aos seus nomes. \nCorrigimos um erro que fazia com que um dos ataques do Shiny Mega Pidgeot utilizado pelo NPC Proton não aplicasse dano em determinadas situações. \nCorrigimos um erro que impedia acoplar o device em um Pokémon durante as dungeons mensais dos Executivos Rocket e de Giovanni. \nObservação: O device poderá ser acoplado na sala anterior ao início do duelo, mas continuará bloqueado durante o confronto. \nFonte: canal oficial do PokeXGames no Discord.",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 11/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos o novo Pokémon TM Mega Mawile (Fairy), da categoria TM OTDD. Seus discos poderão ser obtidos por meio de trocas na cidade de Saffron, utilizando TMs OTDD dos Nightmare Terrors + 10KK por disco.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Antes da publicação deste changelog, removemos do Market todos os itens relacionados a esse Pokémon, incluindo Mawile, sua Mega Stone, Embedded Box e os TMs OTDD dos Nightmare Terrors.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: Esse lançamento é pontual e tem como principal objetivo oferecer uma nova opção para conteúdos em que o elemento FAIRY-type é obrigatório, especialmente nos duelos contra Proton e Archer da Giovanni's Return Quest. Esses NPCs utilizam Pokémon que recebem dano super efetivo apenas de FAIRY-type, elemento que atualmente possui apenas uma opção de TM OTDD. No momento, não existem outros TMs em produção pela equipe.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos as condições negativas aplicadas ao usuário durante o uso do ataque Fairy Wind em conteúdos PokéView.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos o tempo em que os lasers permanecem desativados no subsolo de Goldenrod durante uma das etapas da The Radio Tower Hijack Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos a quantidade de Pokémon utilizados pelos Rocket Grunts no subsolo de Goldenrod durante uma das etapas da The Radio Tower Hijack Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos a força dos membros da Team Rocket no subsolo de Goldenrod durante uma das etapas da The Radio Tower Hijack Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: As alterações visam permitir que a missão seja concluída individualmente, sem a necessidade de ajuda de outros jogadores.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos a velocidade de movimento.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos o ataque Stomp.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos o ataque Steel Beam.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos o tempo de recarga do ataque Flash Cannon de 35 para 30 segundos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "TM Mega Mawile (Steel) - Ajuste",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos levemente a velocidade de movimento.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos as condições negativas aplicadas ao usuário durante o uso do ataque Jaw-Lock Onslaught.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o ataque Jaw-Lock Onslaught para que não vire mais o usuário para cima.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos a aplicação nativa da condição negativa STUN do ataque Jaw-Lock Onslaught.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos a habilidade passiva Mega Jaws, responsável por adicionar o efeito STUN ao ataque Jaw-Lock Onslaught.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: A alteração permite que o novo Pokémon TM Mega Mawile (Fairy) utilize o ataque Jaw-Lock Onslaught sem aplicar STUN, efeito que não é desejado para um Pokémon da categoria OTDD.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que podia fazer com que o jogador ficasse preso no transporte do Nightmare World ao utilizar o Rotom Phone e a Time Flute simultaneamente.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que os Pokémon Shiny Absol e Shiny Mega Absol Z não exibissem o indicativo de Pokémon Shiny próximo aos seus nomes.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que um dos ataques do Shiny Mega Pidgeot utilizado pelo NPC Proton não aplicasse dano em determinadas situações.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que impedia acoplar o device em um Pokémon durante as dungeons mensais dos Executivos Rocket e de Giovanni.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: O device poderá ser acoplado na sala anterior ao início do duelo, mas continuará bloqueado durante o confronto.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Fonte: canal oficial do PokeXGames no Discord.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-08-12-2026",
       "date": "08/12/2026",
       "title": "Atualização PXG · 08/12/2026",
