@@ -3377,8 +3377,8 @@
     },
     {
       "title": "Copperajah",
-      "revision": 139070,
-      "modified": "2026-10-04T00:06:27Z"
+      "revision": 144475,
+      "modified": "2026-12-11T14:45:53Z"
     },
     {
       "title": "Corphish",
@@ -11127,8 +11127,13 @@
     },
     {
       "title": "Mega Mawile (TM)",
-      "revision": 143640,
-      "modified": "2026-11-27T13:22:26Z"
+      "revision": 144476,
+      "modified": "2026-12-11T14:51:13Z"
+    },
+    {
+      "title": "Mega Mawile Fairy (TM)",
+      "revision": 144477,
+      "modified": "2026-12-11T15:26:48Z"
     },
     {
       "title": "Mega Medicham",
@@ -12612,8 +12617,8 @@
     },
     {
       "title": "NPC Rupert",
-      "revision": 144154,
-      "modified": "2026-12-08T11:21:38Z"
+      "revision": 144474,
+      "modified": "2026-12-11T14:35:14Z"
     },
     {
       "title": "NPC Sakamoto",
@@ -12987,8 +12992,8 @@
     },
     {
       "title": "Nightmare Câmera",
-      "revision": 144167,
-      "modified": "2026-12-08T11:45:12Z"
+      "revision": 144469,
+      "modified": "2026-12-11T14:00:44Z"
     },
     {
       "title": "Nightmare Darwin",
@@ -15137,8 +15142,8 @@
     },
     {
       "title": "Pokémon",
-      "revision": 143824,
-      "modified": "2026-12-01T14:01:44Z"
+      "revision": 144478,
+      "modified": "2026-12-11T15:31:13Z"
     },
     {
       "title": "Pokémon Egg",
@@ -23282,8 +23287,8 @@
     },
     {
       "title": "Whirl Islands Quest",
-      "revision": 136268,
-      "modified": "2026-09-17T17:59:15Z"
+      "revision": 144473,
+      "modified": "2026-12-11T14:32:42Z"
     },
     {
       "title": "Whirlipede",
@@ -25464,7 +25469,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-11T04:32:47.881858+00:00",
+  "checked": "2026-12-12T04:23:05.923036+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
