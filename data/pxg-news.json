@@ -2,6 +2,296 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-14-12-2026",
+      "date": "14/12/2026",
+      "title": "Atualização PXG · 14/12/2026",
+      "body": "Disponível a partir de 15/12/2026 às 07:40 (ajustado ao seu fuso horário). \nAlterações Gerais \nAlteramos o sistema de recuperação de stamina para permitir que ela também seja recuperada enquanto o jogador estiver online dentro de uma zona de proteção. \nObservação: Após permanecer 2 minutos consecutivos em uma zona de proteção, a stamina começará a ser recuperada no mesmo ritmo aplicado enquanto o jogador está offline. Ao sair da zona de proteção, o tempo de espera será reiniciado. \nAdicionamos uma nova opção para exibir avisos sempre que uma habilidade do Pokémon estiver disponível para uso novamente. \nO aviso exibe o ícone e o nome da habilidade disponível, facilitando a identificação dos ataques que já podem ser utilizados. \nA exibição pode ser personalizada para desativar completamente a funcionalidade, ocultar apenas o nome das habilidades e manter seus ícones visíveis ou exibir os avisos somente durante o PokéView. \nObservação: A funcionalidade também se aplica aos itens presentes na barra de ações. Para habilitar os avisos desses itens, basta clicar com o botão direito do mouse sobre eles e selecionar a opção &quot;Habilitar notificação de cooldown&quot;. \nAlteramos a interface dos duelos contra NPCs para exibir os Pokémon do treinador na ordem em que são utilizados durante a batalha, em vez da ordem da Pokédex. \nAdicionamos o sistema de TM/TR inativo, permitindo que um Pokémon equipe múltiplos TMs e TRs compatíveis. \nObservação: Apenas um TM ou TR poderá permanecer ativo por vez. Os demais ficarão inativos e poderão ser alternados pela janela de customização do Pokémon, de forma semelhante ao funcionamento dos Held Items inativos. \nObservação: O tempo de espera entre as trocas do TM/TR ativo é de 30 minutos. Esse tempo é ignorado enquanto o jogador estiver em uma Protection Zone. \nAlteramos a janela de customização da Poké Ball para que Held Items, TMs e Device possuam uma aba própria. \nAlteramos o Police Rotom Phone para ocultar os conteúdos mensais pós-Giovanni's Return Quest que já tenham sido concluídos no mês atual. \nAlteramos o Pokémon Shiny Slowking utilizado pela NPC Ariana durante o desafio da Waterfall Cave, na Giovanni's Return Quest, para que ataque a curta distância. \nAdicionamos uma Protection Zone e um locker à área do cofre da delegacia de Goldenrod. \nAdicionamos o NPC Rotom Phone à área do cofre da delegacia de Goldenrod, oferecendo uma forma alternativa de acesso aos conteúdos mensais pós-Giovanni's Return Quest. \nMotivo: A área passa a funcionar como um lobby adicional para os conteúdos mensais. Dessa forma, jogadores que preferirem não utilizar o item Police Rotom Phone a cada tentativa poderão acessar os conteúdos por meio do NPC fixo. \nConvertemos o item Rocket Boss Statue, uma das recompensas da Giovanni's Return Quest, em Packaged Rocket Boss Statue. Agora, o pacote deve ser aberto dentro de uma casa de jogador para posicionar a estátua. \nMotivo: A alteração visa evitar situações em que partes da estátua sejam ocultadas por outros elementos do cenário. \nObservação: Para abrir o pacote corretamente, é necessário manter desimpedido o espaço atrás da posição em que a estátua será colocada. \nColeta unificada \nAdaptamos a Lock Pick, a Shovel e a Tool Box para funcionarem por meio do atalho de coleta unificada de recursos. \nObservação: A Lock Pick continua existindo e sendo necessária para abrir baús. Apenas seu atalho de utilização foi unificado aos demais atalhos de coleta de recursos das profissões. \nDefinimos a prioridade de uso do atalho quando houver mais de um recurso disponível na mesma posição: \nEstilista. \nProfessor ou Engenheiro. \nAventureiro. \nLock Pick \nAlteramos o minigame da Lock Pick para que seja reiniciado automaticamente quando uma Lock Pick quebrar, desde que o jogador possua outra disponível na bag. \nMotivo: A alteração visa facilitar as tentativas consecutivas utilizando o atalho, sem exigir que o jogador reposicione o cursor do mouse entre elas. \nMantivemos o consumo da Lock Pick sempre que o jogador falhar no minigame. \nShovel \nRemovemos a opção de comprar a Shovel com o NPC de profissão. O item continuará podendo ser vendido, mas deixou de ser necessário para sua antiga função. \nRevisamos a tarefa semanal de Aventureiro e seu tutorial. Agora, basta clicar no buraco com o botão direito do mouse, sem a necessidade de utilizar a Shovel ou um atalho. \nAtualizamos a descrição da Shovel. \nTool Box \nAtualizamos a descrição da Tool Box. \nObservação: As demais características do item, incluindo seu craft e sua entrega em determinados locais, permanecem inalteradas. \nAlterações no NPC Red \nRemovemos o ataque Scary Face do Shiny Mega Charizard X utilizado pelo NPC Red, no Mt. Silver. \nAlteramos a ordem dos Pokémon utilizados pelo NPC Red na dificuldade Grand Master. Agora, o Shiny Mega Charizard X entra em batalha antes do Shiny Mega Blastoise. \nAlterações em Pokémon \nTM Shiny Machamp - Ajuste \nRemovemos o ataque Arm Thrust. \nAdicionamos o ataque Cross Chop. \nMotivo: Com base no desempenho recente do Pokémon após seu último rework, especialmente em conteúdos como Mystery Dungeons Red e nos duelos da Giovanni's Return Quest, decidimos remover mais um ataque que aplica STUCK e substituí-lo pelo ataque frontal Cross Chop, que também é característico do Machamp. \nCorreções \nCorrigimos um erro que fazia com que os Pokémon utilizados pelo NPC Red executassem um ataque enquanto outro ainda estava sendo preparado, causando a sobreposição dos dois ataques. \nCorrigimos um erro de mapa em uma das etapas da Slowpoke Well Quest e em sua Mystery Dungeon. \nCorrigimos um erro que fazia com que o Giant Tyranitar aplicasse tipos de dano diferentes do esperado, incluindo ataques com dano NORMAL-type e FIRE-type. \nObservação: Devido à correção, revisamos os danos dessa batalha em todos os níveis. As berries elementais ROCK-type e DARK-type passam a ter maior efetividade nesse confronto e são altamente recomendadas. \nCorrigimos um erro de mapa na dungeon de Acadêmico da Power Plant. \nCorrigimos um erro que fazia com que o traje de mergulho fosse ativado incorretamente no local de caça do Pokémon Mantine, próximo a Cianwood, no continente de Johto. \nCorrigimos um erro no diálogo do NPC Eusine durante um de seus encontros com o jogador em Johto. \nCorrigimos um erro que fazia com que as habilidades passivas do Pokémon do jogador fossem ativadas mesmo enquanto ele estivesse em uma zona de proteção. \nCorrigimos um erro que fazia com que o clã do jogador fosse exibido incorretamente nas mensagens do canal de torneio. \nCorrigimos um erro que fazia com que o minimapa não acompanhasse corretamente o Pokémon do jogador durante o PokéView. \nFonte: canal oficial do PokeXGames no Discord. \nEvento de Natal e próximos passos \nOlá, pessoal! Como vocês estão? \nO Natal está chegando à PxG, e já estamos nos preparando para celebrar mais uma vez com vocês! Antes de encerrarmos o ano, queremos compartilhar algumas novidades sobre o evento e trazer atualizações importantes sobre nossos projetos para 2027. \nPara fechar 2026, o evento de Natal combinará atividades já conhecidas pela comunidade com novos conteúdos e desafios, deixando de lado os conteúdos que não tiveram uma boa recepção, como as dungeons da Fábrica de Presentes e o Granbull Defensor do Natal. Assim, daremos continuidade à proposta que começamos a implementar no Halloween, com o evento da Pierrot. \nLogo no início do ano, teremos o lançamento dos novos Pokémon T1H BDD, previsto para 29 de janeiro. Na sequência, traremos todos os detalhes sobre o Remake da The Chosen One no dia 5 de fevereiro. Já o desenvolvimento da Hunt 600+ está com o início previsto para fevereiro e será a principal prioridade da nossa equipe de novos conteúdos durante o primeiro semestre do ano. \nAo longo deste ano, trabalhamos para trazer novos conteúdos envolvendo quests, sistemas e Pokémon, além de implementar diversas melhorias para tornar o dia a dia no jogo cada vez melhor. Ficamos felizes em acompanhar a participação da comunidade em cada uma das novidades que trouxemos e estamos ainda mais animados com as ideias e os projetos que estamos preparando para o próximo ano. \nEm nome de toda a equipe, agradeço pelo carinho, pela confiança e por continuarem fazendo parte da história da PxG. Espero que aproveitem o evento de Natal e tenham um ótimo final de ano!",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 15/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o sistema de recuperação de stamina para permitir que ela também seja recuperada enquanto o jogador estiver online dentro de uma zona de proteção.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Após permanecer 2 minutos consecutivos em uma zona de proteção, a stamina começará a ser recuperada no mesmo ritmo aplicado enquanto o jogador está offline. Ao sair da zona de proteção, o tempo de espera será reiniciado.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos uma nova opção para exibir avisos sempre que uma habilidade do Pokémon estiver disponível para uso novamente.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "O aviso exibe o ícone e o nome da habilidade disponível, facilitando a identificação dos ataques que já podem ser utilizados.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "A exibição pode ser personalizada para desativar completamente a funcionalidade, ocultar apenas o nome das habilidades e manter seus ícones visíveis ou exibir os avisos somente durante o PokéView.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: A funcionalidade também se aplica aos itens presentes na barra de ações. Para habilitar os avisos desses itens, basta clicar com o botão direito do mouse sobre eles e selecionar a opção &quot;Habilitar notificação de cooldown&quot;.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos a interface dos duelos contra NPCs para exibir os Pokémon do treinador na ordem em que são utilizados durante a batalha, em vez da ordem da Pokédex.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos o sistema de TM/TR inativo, permitindo que um Pokémon equipe múltiplos TMs e TRs compatíveis.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Profissões e economia",
+          "kind": "Profissões e economia",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Apenas um TM ou TR poderá permanecer ativo por vez. Os demais ficarão inativos e poderão ser alternados pela janela de customização do Pokémon, de forma semelhante ao funcionamento dos Held Items inativos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: O tempo de espera entre as trocas do TM/TR ativo é de 30 minutos. Esse tempo é ignorado enquanto o jogador estiver em uma Protection Zone.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Profissões e economia",
+          "kind": "Profissões e economia",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos a janela de customização da Poké Ball para que Held Items, TMs e Device possuam uma aba própria.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o Police Rotom Phone para ocultar os conteúdos mensais pós-Giovanni's Return Quest que já tenham sido concluídos no mês atual.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o Pokémon Shiny Slowking utilizado pela NPC Ariana durante o desafio da Waterfall Cave, na Giovanni's Return Quest, para que ataque a curta distância.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos uma Protection Zone e um locker à área do cofre da delegacia de Goldenrod.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos o NPC Rotom Phone à área do cofre da delegacia de Goldenrod, oferecendo uma forma alternativa de acesso aos conteúdos mensais pós-Giovanni's Return Quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: A área passa a funcionar como um lobby adicional para os conteúdos mensais. Dessa forma, jogadores que preferirem não utilizar o item Police Rotom Phone a cada tentativa poderão acessar os conteúdos por meio do NPC fixo.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Convertemos o item Rocket Boss Statue, uma das recompensas da Giovanni's Return Quest, em Packaged Rocket Boss Statue. Agora, o pacote deve ser aberto dentro de uma casa de jogador para posicionar a estátua.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: A alteração visa evitar situações em que partes da estátua sejam ocultadas por outros elementos do cenário.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Para abrir o pacote corretamente, é necessário manter desimpedido o espaço atrás da posição em que a estátua será colocada.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Profissões e economia",
+          "kind": "Profissões e economia",
+          "pokemon": null,
+          "num": null,
+          "change": "Adaptamos a Lock Pick, a Shovel e a Tool Box para funcionarem por meio do atalho de coleta unificada de recursos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Profissões e economia",
+          "kind": "Profissões e economia",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: A Lock Pick continua existindo e sendo necessária para abrir baús. Apenas seu atalho de utilização foi unificado aos demais atalhos de coleta de recursos das profissões.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Definimos a prioridade de uso do atalho quando houver mais de um recurso disponível na mesma posição:",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Professor ou Engenheiro.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o minigame da Lock Pick para que seja reiniciado automaticamente quando uma Lock Pick quebrar, desde que o jogador possua outra disponível na bag.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: A alteração visa facilitar as tentativas consecutivas utilizando o atalho, sem exigir que o jogador reposicione o cursor do mouse entre elas.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Mantivemos o consumo da Lock Pick sempre que o jogador falhar no minigame.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos a opção de comprar a Shovel com o NPC de profissão. O item continuará podendo ser vendido, mas deixou de ser necessário para sua antiga função.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Revisamos a tarefa semanal de Aventureiro e seu tutorial. Agora, basta clicar no buraco com o botão direito do mouse, sem a necessidade de utilizar a Shovel ou um atalho.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos a descrição da Shovel.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Atualizamos a descrição da Tool Box.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: As demais características do item, incluindo seu craft e sua entrega em determinados locais, permanecem inalteradas.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Charizard",
+          "kind": "Hunts e respawns",
+          "pokemon": "Charizard",
+          "num": 6,
+          "change": "Removemos o ataque Scary Face do Shiny Mega Charizard X utilizado pelo NPC Red, no Mt. Silver.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Charizard",
+          "kind": "Dimensional Zone",
+          "pokemon": "Charizard",
+          "num": 6,
+          "change": "Alteramos a ordem dos Pokémon utilizados pelo NPC Red na dificuldade Grand Master. Agora, o Shiny Mega Charizard X entra em batalha antes do Shiny Mega Blastoise.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "TM Shiny Machamp - Ajuste",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-10-12-2026",
       "date": "10/12/2026",
       "title": "Atualização PXG · 10/12/2026",
