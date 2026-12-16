@@ -912,8 +912,8 @@
     },
     {
       "title": "Aventureiro",
-      "revision": 143427,
-      "modified": "2026-11-21T21:05:44Z"
+      "revision": 144505,
+      "modified": "2026-12-15T18:02:15Z"
     },
     {
       "title": "Aventurero",
@@ -4987,8 +4987,8 @@
     },
     {
       "title": "Duelo Contra o Red",
-      "revision": 135302,
-      "modified": "2026-09-01T16:45:07Z"
+      "revision": 144512,
+      "modified": "2026-12-15T18:25:23Z"
     },
     {
       "title": "Duelos PVP",
@@ -6017,13 +6017,13 @@
     },
     {
       "title": "Engenheiro",
-      "revision": 143439,
-      "modified": "2026-11-21T22:59:21Z"
+      "revision": 144506,
+      "modified": "2026-12-15T18:15:20Z"
     },
     {
       "title": "Engineer",
-      "revision": 143757,
-      "modified": "2026-12-01T02:53:50Z"
+      "revision": 144508,
+      "modified": "2026-12-15T18:16:07Z"
     },
     {
       "title": "Engineer Backpack",
@@ -9137,8 +9137,8 @@
     },
     {
       "title": "Ingeniero",
-      "revision": 143441,
-      "modified": "2026-11-21T23:01:27Z"
+      "revision": 144507,
+      "modified": "2026-12-15T18:15:40Z"
     },
     {
       "title": "Inhibitor Chip",
@@ -9172,13 +9172,13 @@
     },
     {
       "title": "Interface de Personalização da Poké Bola",
-      "revision": 121004,
-      "modified": "2026-02-24T23:34:28Z"
+      "revision": 144500,
+      "modified": "2026-12-15T17:52:41Z"
     },
     {
       "title": "Interfaz de Personalización de Poké Ball",
-      "revision": 121003,
-      "modified": "2026-02-24T23:34:24Z"
+      "revision": 144504,
+      "modified": "2026-12-15T17:54:39Z"
     },
     {
       "title": "Introdução às Especializações",
@@ -9987,8 +9987,8 @@
     },
     {
       "title": "Level",
-      "revision": 144315,
-      "modified": "2026-12-09T12:36:36Z"
+      "revision": 144482,
+      "modified": "2026-12-15T16:23:36Z"
     },
     {
       "title": "Lickilicky",
@@ -13982,8 +13982,8 @@
     },
     {
       "title": "Nossa Equipe",
-      "revision": 144089,
-      "modified": "2026-12-07T11:59:59Z"
+      "revision": 144485,
+      "modified": "2026-12-15T16:30:33Z"
     },
     {
       "title": "Novice Dragon Tamer",
@@ -15092,8 +15092,8 @@
     },
     {
       "title": "Poké Ball Customization Interface",
-      "revision": 121005,
-      "modified": "2026-02-24T23:34:52Z"
+      "revision": 144502,
+      "modified": "2026-12-15T17:54:17Z"
     },
     {
       "title": "Pokéball Quest",
@@ -15597,8 +15597,8 @@
     },
     {
       "title": "Psycraft",
-      "revision": 143641,
-      "modified": "2026-11-27T13:22:30Z"
+      "revision": 144483,
+      "modified": "2026-12-15T16:25:09Z"
     },
     {
       "title": "Psycraft Backpack",
@@ -18222,8 +18222,8 @@
     },
     {
       "title": "Shiny Machamp (TM)",
-      "revision": 140459,
-      "modified": "2026-10-28T13:06:15Z"
+      "revision": 144513,
+      "modified": "2026-12-15T18:28:02Z"
     },
     {
       "title": "Shiny Machoke",
@@ -20482,8 +20482,8 @@
     },
     {
       "title": "Stamina",
-      "revision": 104944,
-      "modified": "2025-07-09T19:44:20Z"
+      "revision": 144486,
+      "modified": "2026-12-15T16:41:13Z"
     },
     {
       "title": "Stantler",
@@ -20892,8 +20892,8 @@
     },
     {
       "title": "Super Recursos",
-      "revision": 139842,
-      "modified": "2026-10-19T18:22:48Z"
+      "revision": 144511,
+      "modified": "2026-12-15T18:24:49Z"
     },
     {
       "title": "Super Resources",
@@ -21292,8 +21292,8 @@
     },
     {
       "title": "Technical Machine (TM)",
-      "revision": 143604,
-      "modified": "2026-11-27T13:19:34Z"
+      "revision": 144484,
+      "modified": "2026-12-15T16:26:19Z"
     },
     {
       "title": "Technical Records (TR)",
@@ -22947,8 +22947,8 @@
     },
     {
       "title": "Viagens",
-      "revision": 137355,
-      "modified": "2026-09-25T19:29:25Z"
+      "revision": 144493,
+      "modified": "2026-12-15T17:37:03Z"
     },
     {
       "title": "Viajes",
@@ -25469,7 +25469,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-15T08:49:08.522975+00:00",
+  "checked": "2026-12-16T05:06:55.036426+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
