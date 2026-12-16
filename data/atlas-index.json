@@ -851,6 +851,11 @@
       "modified": "2021-12-12T22:05:38Z"
     },
     {
+      "title": "Ataque Natalino",
+      "revision": 144612,
+      "modified": "2026-12-16T11:38:08Z"
+    },
+    {
       "title": "Ataques nevermiss",
       "revision": 57780,
       "modified": "2023-01-19T18:18:47Z"
@@ -1037,8 +1042,8 @@
     },
     {
       "title": "Ball Capsule",
-      "revision": 144034,
-      "modified": "2026-12-04T22:26:06Z"
+      "revision": 144578,
+      "modified": "2026-12-16T11:37:35Z"
     },
     {
       "title": "Balloon Arm",
@@ -2821,6 +2826,11 @@
       "modified": "2025-12-21T23:01:36Z"
     },
     {
+      "title": "Christmas 2026 Outfit",
+      "revision": 144571,
+      "modified": "2026-12-16T11:37:25Z"
+    },
+    {
       "title": "Christmas Abomasnow Big Figure",
       "revision": 89445,
       "modified": "2024-11-10T00:26:13Z"
@@ -3002,8 +3012,8 @@
     },
     {
       "title": "Christmas Town",
-      "revision": 46270,
-      "modified": "2021-12-26T19:36:09Z"
+      "revision": 144651,
+      "modified": "2026-12-16T11:50:30Z"
     },
     {
       "title": "Christmas Tree 2",
@@ -3042,8 +3052,8 @@
     },
     {
       "title": "Christmas Workshop",
-      "revision": 115494,
-      "modified": "2026-01-10T22:40:28Z"
+      "revision": 144606,
+      "modified": "2026-12-16T11:38:01Z"
     },
     {
       "title": "Chucky's Bride Big Figure",
@@ -3721,6 +3731,11 @@
       "modified": "2026-10-04T00:01:24Z"
     },
     {
+      "title": "Crystal Backpack",
+      "revision": 144590,
+      "modified": "2026-12-16T11:37:51Z"
+    },
+    {
       "title": "Crystal Cube",
       "revision": 139578,
       "modified": "2026-10-16T15:12:15Z"
@@ -3827,8 +3842,8 @@
     },
     {
       "title": "Customizacao De Outfits",
-      "revision": 143981,
-      "modified": "2026-12-04T12:50:35Z"
+      "revision": 144585,
+      "modified": "2026-12-16T11:37:43Z"
     },
     {
       "title": "Cute Ball",
@@ -3902,8 +3917,8 @@
     },
     {
       "title": "Câmeras",
-      "revision": 140315,
-      "modified": "2026-10-23T12:24:53Z"
+      "revision": 144580,
+      "modified": "2026-12-16T11:37:39Z"
     },
     {
       "title": "DZ Accelgor",
@@ -6936,6 +6951,11 @@
       "modified": "2026-03-29T19:09:55Z"
     },
     {
+      "title": "Gamepass Christmas 2026 Outfit",
+      "revision": 144570,
+      "modified": "2026-12-16T11:37:24Z"
+    },
+    {
       "title": "Gamepass Easter 2022",
       "revision": 48886,
       "modified": "2022-04-16T21:59:19Z"
@@ -8189,6 +8209,11 @@
       "title": "Guardiões de Território",
       "revision": 133676,
       "modified": "2026-08-18T13:10:44Z"
+    },
+    {
+      "title": "Guerra de Bolas de Neve!",
+      "revision": 144619,
+      "modified": "2026-12-16T11:38:14Z"
     },
     {
       "title": "Guild",
@@ -11717,8 +11742,8 @@
     },
     {
       "title": "Mochilas",
-      "revision": 143977,
-      "modified": "2026-12-04T12:50:23Z"
+      "revision": 144587,
+      "modified": "2026-12-16T11:37:47Z"
     },
     {
       "title": "Moedas",
@@ -12786,14 +12811,29 @@
       "modified": "2023-05-02T20:18:34Z"
     },
     {
+      "title": "Napolibark",
+      "revision": 144631,
+      "modified": "2026-12-16T11:38:24Z"
+    },
+    {
       "title": "Natal",
-      "revision": 114915,
-      "modified": "2025-12-20T22:09:06Z"
+      "revision": 144653,
+      "modified": "2026-12-16T11:54:56Z"
     },
     {
       "title": "Natal - Addons",
-      "revision": 132820,
-      "modified": "2026-08-06T18:27:20Z"
+      "revision": 144636,
+      "modified": "2026-12-16T11:38:29Z"
+    },
+    {
+      "title": "Natal - Guardião de Território",
+      "revision": 144569,
+      "modified": "2026-12-16T11:37:22Z"
+    },
+    {
+      "title": "Natal - Invasão Rocket",
+      "revision": 144566,
+      "modified": "2026-12-16T11:37:17Z"
     },
     {
       "title": "Natburger",
@@ -12869,6 +12909,11 @@
       "title": "Neutron Bomb",
       "revision": 144306,
       "modified": "2026-12-09T01:11:49Z"
+    },
+    {
+      "title": "Nevasca de Olivine",
+      "revision": 144616,
+      "modified": "2026-12-16T11:38:11Z"
     },
     {
       "title": "New Bark Quest",
@@ -14281,6 +14326,16 @@
       "modified": "2023-11-01T20:07:02Z"
     },
     {
+      "title": "Operação: Noite Feliz",
+      "revision": 144609,
+      "modified": "2026-12-16T11:38:05Z"
+    },
+    {
+      "title": "Operação: Teia de Aranha",
+      "revision": 144623,
+      "modified": "2026-12-16T11:38:18Z"
+    },
+    {
       "title": "Orange",
       "revision": 106950,
       "modified": "2025-08-02T04:00:06Z"
@@ -14372,8 +14427,8 @@
     },
     {
       "title": "Outfits",
-      "revision": 143979,
-      "modified": "2026-12-04T12:50:28Z"
+      "revision": 144576,
+      "modified": "2026-12-16T11:37:31Z"
     },
     {
       "title": "Outfits da Arena Global",
@@ -15787,8 +15842,8 @@
     },
     {
       "title": "Página principal",
-      "revision": 144152,
-      "modified": "2026-12-07T21:08:02Z"
+      "revision": 144677,
+      "modified": "2026-12-16T13:20:00Z"
     },
     {
       "title": "Páscoa - Cosméticos",
@@ -16354,6 +16409,11 @@
       "title": "Rocket Ball Cam",
       "revision": 133784,
       "modified": "2026-08-19T12:48:28Z"
+    },
+    {
+      "title": "Rocket Christmas TV Camera",
+      "revision": 144579,
+      "modified": "2026-12-16T11:37:37Z"
     },
     {
       "title": "Rocket Criminal",
@@ -19411,6 +19471,11 @@
       "modified": "2026-10-03T23:45:03Z"
     },
     {
+      "title": "Shiny Vanillish Backpack",
+      "revision": 144588,
+      "modified": "2026-12-16T11:37:49Z"
+    },
+    {
       "title": "Shiny Vaporeon",
       "revision": 138235,
       "modified": "2026-10-03T23:38:49Z"
@@ -19687,8 +19752,8 @@
     },
     {
       "title": "Sistema de Grama Alta",
-      "revision": 128438,
-      "modified": "2026-06-05T14:32:22Z"
+      "revision": 144637,
+      "modified": "2026-12-16T11:38:31Z"
     },
     {
       "title": "Sistema de Hierba Alta",
@@ -20154,6 +20219,11 @@
       "title": "Snowman Refrigerator",
       "revision": 89564,
       "modified": "2024-11-10T15:59:52Z"
+    },
+    {
+      "title": "Snowy Backpack",
+      "revision": 144589,
+      "modified": "2026-12-16T11:37:50Z"
     },
     {
       "title": "Snubbull",
@@ -21722,8 +21792,8 @@
     },
     {
       "title": "Tier e Funções",
-      "revision": 143646,
-      "modified": "2026-11-27T13:22:42Z"
+      "revision": 144684,
+      "modified": "2026-12-16T19:16:54Z"
     },
     {
       "title": "Tiers (listagem)",
@@ -22804,6 +22874,11 @@
       "title": "Vanillish",
       "revision": 138881,
       "modified": "2026-10-04T00:00:17Z"
+    },
+    {
+      "title": "Vanillish Backpack",
+      "revision": 144586,
+      "modified": "2026-12-16T11:37:45Z"
     },
     {
       "title": "Vanillite",
@@ -25469,7 +25544,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-16T05:06:55.036426+00:00",
+  "checked": "2026-12-16T20:22:21.246890+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
