@@ -12817,8 +12817,8 @@
     },
     {
       "title": "Natal",
-      "revision": 144653,
-      "modified": "2026-12-16T11:54:56Z"
+      "revision": 144714,
+      "modified": "2026-12-17T16:09:26Z"
     },
     {
       "title": "Natal - Addons",
@@ -12832,8 +12832,8 @@
     },
     {
       "title": "Natal - Invasão Rocket",
-      "revision": 144566,
-      "modified": "2026-12-16T11:37:17Z"
+      "revision": 144688,
+      "modified": "2026-12-16T23:25:32Z"
     },
     {
       "title": "Natburger",
@@ -25544,7 +25544,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-16T20:22:21.246890+00:00",
+  "checked": "2026-12-17T17:16:16.020618+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
