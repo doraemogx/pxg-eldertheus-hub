@@ -2,6 +2,184 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-16-12-2026",
+      "date": "16/12/2026",
+      "title": "Atualização PXG · 16/12/2026",
+      "body": "Disponível a partir de 17/12/2026 às 07:40 (ajustado ao seu fuso horário). \nAlterações Gerais \nAlteramos o ataque Barrier do Pokémon Unown Legion para que afete apenas o próprio Unown Legion e os Pokémon dos membros do seu grupo. \nObservação: Anteriormente, o ataque também deixava imóveis e invulneráveis outros Pokémon que estivessem na área. \nAlteramos os Pokémon que passeiam pelo saguão da Dimensional Zone para os Pokémon que receberam novos addons nesta edição do evento. \nAlteramos a posição de alguns Pokémon na Dungeon de Natal Olivine Blizzard. \nReduzimos o dano do ataque Take Down do Police Granbull, chefe da Dungeon de Natal Operation: Happy Night, em todas as dificuldades. \nMovemos a NPC Rudolphine para o centro do Trade Center, ao lado da NPC Holly. \nObservação: A Rudolphine concede a tarefa de derrotar os Snowy Pokémon e recompensa o treinador com o Christmas Amulet. \nAlteramos o posicionamento de diversos Pokémon na dungeon Napolibark. \nCorreções \nCorrigimos um erro que fez com que as promoções de Natal não ficassem disponíveis no início do evento. \nObservação: Por esse motivo, as promoções terão 1 dia adicional de duração. \nCorrigimos um erro que fazia com que os NPCs Mark e Heather não fossem posicionados no saguão da Dimensional Zone. \nCorrigimos os limites de nível da dificuldade Ultimate das Dungeons de Natal: \nEm Christmas Assault, Napolibark, Olivine Blizzard e Operation: Spider Web, o limite era 650, e não 625. \nEm Operation: Happy Night e Snowball Showdown, a dificuldade Ultimate não possuía limite de nível. \nCorrigimos um erro na descrição da conquista Véspera de Natal e no diálogo do NPC Looker, que solicitavam 5 Invasões Rocket em vez de 3, quantidade necessária para concluir a conquista. \nCorrigimos um erro que fazia com que a Flareon Plushie fosse exibida sem descrição no Christmas Workshop. \nCorrigimos um erro que fazia com que o item Time Flute deixasse de funcionar corretamente por causa da Invasão Rocket. \nCorrigimos alguns diálogos do NPC Rocket Agent Noel que mencionavam indevidamente uma recompensa, evitando possíveis confusões para os jogadores. \nCorrigimos um erro que fazia com que algumas árvores da dungeon Napolibark bloqueassem projéteis e ataques. \nFonte: canal oficial do PokeXGames no Discord.",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 17/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o ataque Barrier do Pokémon Unown Legion para que afete apenas o próprio Unown Legion e os Pokémon dos membros do seu grupo.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Anteriormente, o ataque também deixava imóveis e invulneráveis outros Pokémon que estivessem na área.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos os Pokémon que passeiam pelo saguão da Dimensional Zone para os Pokémon que receberam novos addons nesta edição do evento.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos a posição de alguns Pokémon na Dungeon de Natal Olivine Blizzard.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Granbull",
+          "kind": "Dimensional Zone",
+          "pokemon": "Granbull",
+          "num": 210,
+          "change": "Reduzimos o dano do ataque Take Down do Police Granbull, chefe da Dungeon de Natal Operation: Happy Night, em todas as dificuldades.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Movemos a NPC Rudolphine para o centro do Trade Center, ao lado da NPC Holly.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: A Rudolphine concede a tarefa de derrotar os Snowy Pokémon e recompensa o treinador com o Christmas Amulet.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o posicionamento de diversos Pokémon na dungeon Napolibark.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fez com que as promoções de Natal não ficassem disponíveis no início do evento.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Por esse motivo, as promoções terão 1 dia adicional de duração.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que os NPCs Mark e Heather não fossem posicionados no saguão da Dimensional Zone.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos os limites de nível da dificuldade Ultimate das Dungeons de Natal:",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Em Christmas Assault, Napolibark, Olivine Blizzard e Operation: Spider Web, o limite era 650, e não 625.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Em Operation: Happy Night e Snowball Showdown, a dificuldade Ultimate não possuía limite de nível.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro na descrição da conquista Véspera de Natal e no diálogo do NPC Looker, que solicitavam 5 Invasões Rocket em vez de 3, quantidade necessária para concluir a conquista.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Profissões e economia",
+          "kind": "Profissões e economia",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que a Flareon Plushie fosse exibida sem descrição no Christmas Workshop.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que o item Time Flute deixasse de funcionar corretamente por causa da Invasão Rocket.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos alguns diálogos do NPC Rocket Agent Noel que mencionavam indevidamente uma recompensa, evitando possíveis confusões para os jogadores.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que algumas árvores da dungeon Napolibark bloqueassem projéteis e ataques.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Fonte: canal oficial do PokeXGames no Discord.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-15-12-2026",
       "date": "15/12/2026",
       "title": "Atualização PXG · 15/12/2026",
