@@ -2,6 +2,296 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-17-12-2026",
+      "date": "17/12/2026",
+      "title": "Atualização PXG · 17/12/2026",
+      "body": "Disponível a partir de 18/12/2026 às 07:40 (ajustado ao seu fuso horário). \nNovidades \nAdicionamos novos locais de caça para os Pokémon Golett e Golurk no Nightmare World. As versões Nightmare desses Pokémon são focadas em dano GROUND-type e voltadas para jogadores dos clãs Seavell, Naturia e Malefic. \nMotivo: Com a adição do Pokémon Mega Golurk, a procura por esse Pokémon cresceu consideravelmente. Por isso, adicionamos um novo local de caça no Nightmare World, tornando sua captura mais acessível aos jogadores. \nObservação: O local está situado no subsolo da Lost Island, na parte sudoeste da ilha. \nAdicionamos os NPCs Rachel e Brendan ao novo local, com tarefas de derrotar Golett e Golurk. \nAdicionamos o spoiler da Giovanni’s Return Quest à nossa Wiki, que pode ser consultado clicando aqui. \nMelhorias no sistema de avisos de recarga \nApós acompanharmos o feedback da comunidade, realizamos melhorias no sistema de avisos de recarga, buscando torná-lo mais discreto e oferecer maior controle sobre as notificações exibidas. \nRemovemos o título &quot;Cooldown Ready&quot;, deixando os avisos mais discretos na tela. \nAlteramos o aviso sonoro dos itens para diferenciá-lo dos avisos de habilidades. \nAdicionamos uma opção para silenciar os avisos sonoros, mantendo apenas as notificações visuais. \nObservação: A opção está disponível em Opções &gt; Áudio &gt; Geral. \nAdicionamos a possibilidade de desativar as notificações de recarga de habilidades específicas de cada Pokémon. Para isso, basta clicar com o botão direito do mouse sobre a habilidade e selecionar a opção &quot;Desativar notificação de recarga&quot;. \nAdicionamos uma nova opção para exibir um aviso ao trocar o modo de batalha, indicando se o modo atual é Ofensivo ou Defensivo. Assim como nas notificações de habilidades, é possível configurar sua exibição para sempre, somente durante o PokéView ou nunca. \nObservação: Essa opção vem desativada por padrão e pode ser habilitada em Opções &gt; Interface &gt; Golpes. \nAlterações no Evento de Natal \nAumentamos em 20% a chance de aparição dos Snowy Pokémon em todas as regiões. \nAdicionamos novos horários da Rocket Invasion em todos os dias da semana para que mais jogadores consigam participar: \nSegunda-feira: 09:00. \nTerça-feira: 22:00. \nQuarta-feira: 22:00. \nQuinta-feira: 09:00 e 16:00. \nSexta-feira: 01:00, na madrugada de sexta-feira para sábado. \nSábado: 09:00. \nDomingo: 22:00. \nObservação: Os horários anteriores continuam disponíveis normalmente. Todos os horários informados seguem o horário de Brasília (GMT-3) e podem ser consultados no tópico informativo do evento ou diretamente no calendário do jogo, na opção Eventos Diários, onde serão exibidos de acordo com o fuso horário local de cada jogador. \nAumentamos o dano causado por todas as habilidades do balão da Equipe Rocket presente na Invasão Rocket e no Guardião de Território. \nAlterações na Giovanni's Return Quest \nReduzimos consideravelmente as situações em que inimigos podiam utilizar mais de um ataque com alerta simultaneamente durante duelos PokéView de diferentes partes da quest. \nObservação: Algumas situações continuarão ocorrendo de forma intencional, como no ataque Psy Impact utilizado pelos Pokémon Metagross, Mega Starmie, Mewtwo e Mega Mewtwo Y encontrados durante a quest. \nObservação: Ataques utilizados sem alertas ainda poderão ocorrer em conjunto normalmente. \nAumentamos levemente o delay de uso de ataques nas batalhas contra Rocket Grunts e Rocket Executives nas dificuldades Normal e Hard. \nObservação: A dificuldade Extreme não foi alterada. \nAumentamos o delay de uso de alguns ataques utilizados pelos Pokémon do Rocket Grunt Seavell. \nAumentamos o delay de uso do ataque Zap Cannon utilizado pelo Pokémon Shiny Lanturn do Rocket Grunt Raibolt. \nReduzimos a força do ataque Zap Cannon utilizado pelo Pokémon Shiny Lanturn do Rocket Grunt Raibolt e do ataque Psy Impact utilizado pelo Metagross do Rocket Grunt Psycraft. \nReduzimos consideravelmente o HP dos inimigos comuns na dungeon Abyssal Badlands. \nReduzimos levemente o HP dos inimigos comuns nas dungeons Murky Cave, Waterfall Cave e Silent Chasm. \nReduzimos consideravelmente o HP dos inimigos Shiny Mega nas 4 dungeons do Mt. Silver. \nObservação: Devido a essas alterações, o tempo limite para concluir as dungeons também foi reduzido. \nMotivo: A alteração visa reduzir a quantidade de movimentos repetitivos necessários para concluir o conteúdo, tornando-o mais rápido sem necessariamente afetar sua dificuldade, já que os lures e as armadilhas das dungeons permanecem os mesmos. \nReposicionamos dois inimigos da dungeon Abyssal Badlands. \nReposicionamos um inimigo da dungeon Murky Cave. \nRemovemos 6 decorações de mapa da dungeon Murky Cave. \nAumentamos a velocidade dos Pokémon Shiny Umbreon e Shiny Tyranitar da dungeon Murky Cave. \nObservação: Essa alteração não afeta outros locais em que esses Pokémon são encontrados. \nAumentamos a velocidade de movimento do jogador durante os dois primeiros andares do Rocket HQ de Olivine para a mesma velocidade de jogadores que possuem o item Running Shoes. \nAdicionamos a interface de duelo aos NPCs da invasão Rocket à Pokémon League, exibindo quais Pokémon eles utilizam antes do início do duelo. \nRemovemos o multiplicador de dano por distância do Fight-The-Bite Meowth encontrado durante a dungeon Mewtwo Hideout do Mount Quena. \nObservação: Essa alteração não afeta o mesmo chefe em outros locais em que ele é encontrado. \nRemovemos duas câmeras e um Rocket Grunt do primeiro andar do Rocket HQ de Olivine. \nReduzimos o HP dos Pokémon utilizados pelos NPCs Jessie, James, Cassidy, Butch e pelos Rocket Grunts no primeiro e segundo andar do Rocket HQ de Olivine. \nAlteramos a animação do alerta de alguns ataques dos chefes Mewtwo e Mega Mewtwo Y. \nReduzimos o HP dos seguintes conteúdos mensais pós-quest: Ariana, Archer, Proton, Petrel, Giovanni, Mewtwo e Mega Mewtwo Y. \nObservação: Essa alteração não afeta os conteúdos encontrados durante a quest. \nAlteramos a versão mensal do Mega Laboratory para que seja concluída automaticamente após o último Pokémon ser derrotado. \nTM Mega Alakazam - Buff \nRevisamos o ataque Instant Teleportation: \nAumentamos consideravelmente a velocidade de movimento concedida. \nAdicionamos invulnerabilidade a dano durante o ataque. \nTM Alolan Raticate - Ajuste \nAlteramos o ataque Ruinous Claws para impedir que os inimigos desviem enquanto se movem em direção ao Alolan Raticate. \nShiny Sandslash - Buff \nAlteramos o ataque Dig para que o Shiny Sandslash cave um buraco e salte até seu alvo. O ataque pode ser utilizado novamente para retornar ao ponto inicial, de forma semelhante a ataques como Power-Up Punch do Pokémon TM Shiny Infernape. \nAlteramos a versão do ataque Drill Run utilizada por esse Pokémon para que acerte os 3 espaços à frente. \nObservação: Essa alteração não afeta os demais Pokémon que utilizam o ataque. \nAumentamos o tempo de recarga do ataque Dig de 35 para 40 segundos apenas no PvE. \nRapidash - Buff \nAlteramos o ataque Flame Charge para a versão presente no moveset do Pokémon TM Mega Houndoom, que concede Focus, IMPARÁVEL e bônus de velocidade sem causar dano. \nRemovemos o ataque Fire Spin. \nAdicionamos o ataque Hellfire Storm. \nRebalanceamos a força geral dos ataques do Pokémon. \nObservação: O dano total do combo foi mantido. \nRevisamos o tempo de recarga dos ataques apenas no PvP. \nLucario - Nerf \nRemovemos a habilidade passiva Counter Punch. \nAlterações em Locais de Caça \nOrre \nAgate Village \nAmpliamos o local de caça de Absol, localizado no subsolo da vila de Agate. \nMotivo: Buscando trazer mais qualidade de vida ao projeto de captura desse Pokémon, criamos túneis que conectam todo o andar. Além disso, aumentamos a quantidade de Absol encontrados no local de 4 para 18. \nNightmare World \nNightmare Lucario \nReduzimos a força e a frequência de uso de alguns ataques do Nightmare Lucario. \nNightmare Steelix \nReduzimos a força e a frequência de uso de alguns ataques do Nightmare Steelix. \nRemovemos os obstáculos presentes no meio do caminho. \nReposicionamos os Pokémon do local de caça. \nReposicionamos o monumento de Decorador e a câmera de Hacker. \nScrafty e Drifblim \nReduzimos a força e o tempo de respawn e alteramos o posicionamento dos Pokémon Scrafty, Scraggy, Drifblim e Drifloon em Hoenn, no Nightmare World. \nReduzimos a chance de aparição das versões corrompidas dos Pokémon Scraggy, Scrafty e Drifloon, tornando suas versões normais mais comuns. \nAmpliamos levemente as áreas de caça de Scraggy e Drifblim. \nCorreções \nCorrigimos o HP do Pokémon Nightmare Wormadam (Trash Cloak) selvagem, que estava abaixo do esperado no Nightmare World. \nCorrigimos um erro que permitia coletar dois recursos diferentes simultaneamente por meio do sistema de coleta unificada. \nCorrigimos alguns erros de mapa no local de caça dos Pokémon Gyarados e Mantine, na Outland North. \nCorrigimos um erro que teleportava os jogadores para fora das batalhas contra o Mask of Ice e o Ho-Oh durante a missão The Rainbow Hero, fazendo com que permanecessem no modo PokéView. \nCorrigimos um erro que impedia alguns jogadores de interagir corretamente com a Rainbow Wing durante o encontro com Ho-Oh, em uma das etapas da Rainbow Hero Quest. \nFonte: canal oficial do PokeXGames no Discord.",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 18/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos novos locais de caça para os Pokémon Golett e Golurk no Nightmare World. As versões Nightmare desses Pokémon são focadas em dano GROUND-type e voltadas para jogadores dos clãs Seavell, Naturia e Malefic.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: Com a adição do Pokémon Mega Golurk, a procura por esse Pokémon cresceu consideravelmente. Por isso, adicionamos um novo local de caça no Nightmare World, tornando sua captura mais acessível aos jogadores.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: O local está situado no subsolo da Lost Island, na parte sudoeste da ilha.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos os NPCs Rachel e Brendan ao novo local, com tarefas de derrotar Golett e Golurk.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos o spoiler da Giovanni’s Return Quest à nossa Wiki, que pode ser consultado clicando aqui.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Melhorias no sistema de avisos de recarga",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Após acompanharmos o feedback da comunidade, realizamos melhorias no sistema de avisos de recarga, buscando torná-lo mais discreto e oferecer maior controle sobre as notificações exibidas.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Removemos o título &quot;Cooldown Ready&quot;, deixando os avisos mais discretos na tela.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o aviso sonoro dos itens para diferenciá-lo dos avisos de habilidades.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos uma opção para silenciar os avisos sonoros, mantendo apenas as notificações visuais.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: A opção está disponível em Opções &gt; Áudio &gt; Geral.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos a possibilidade de desativar as notificações de recarga de habilidades específicas de cada Pokémon. Para isso, basta clicar com o botão direito do mouse sobre a habilidade e selecionar a opção &quot;Desativar notificação de recarga&quot;.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos uma nova opção para exibir um aviso ao trocar o modo de batalha, indicando se o modo atual é Ofensivo ou Defensivo. Assim como nas notificações de habilidades, é possível configurar sua exibição para sempre, somente durante o PokéView ou nunca.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Essa opção vem desativada por padrão e pode ser habilitada em Opções &gt; Interface &gt; Golpes.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Alterações no Evento de Natal",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos em 20% a chance de aparição dos Snowy Pokémon em todas as regiões.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Adicionamos novos horários da Rocket Invasion em todos os dias da semana para que mais jogadores consigam participar:",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Quinta-feira: 09:00 e 16:00.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Sexta-feira: 01:00, na madrugada de sexta-feira para sábado.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Os horários anteriores continuam disponíveis normalmente. Todos os horários informados seguem o horário de Brasília (GMT-3) e podem ser consultados no tópico informativo do evento ou diretamente no calendário do jogo, na opção Eventos Diários, onde serão exibidos de acordo com o fuso horário local de cada jogador.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos o dano causado por todas as habilidades do balão da Equipe Rocket presente na Invasão Rocket e no Guardião de Território.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alterações na Giovanni's Return Quest",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos consideravelmente as situações em que inimigos podiam utilizar mais de um ataque com alerta simultaneamente durante duelos PokéView de diferentes partes da quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Algumas situações continuarão ocorrendo de forma intencional, como no ataque Psy Impact utilizado pelos Pokémon Metagross, Mega Starmie, Mewtwo e Mega Mewtwo Y encontrados durante a quest.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Ataques utilizados sem alertas ainda poderão ocorrer em conjunto normalmente.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos levemente o delay de uso de ataques nas batalhas contra Rocket Grunts e Rocket Executives nas dificuldades Normal e Hard.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: A dificuldade Extreme não foi alterada.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Builds e mecânicas",
+          "kind": "Builds e mecânicas",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos o delay de uso de alguns ataques utilizados pelos Pokémon do Rocket Grunt Seavell.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Aumentamos o delay de uso do ataque Zap Cannon utilizado pelo Pokémon Shiny Lanturn do Rocket Grunt Raibolt.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Hunts e respawns",
+          "kind": "Hunts e respawns",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos a força do ataque Zap Cannon utilizado pelo Pokémon Shiny Lanturn do Rocket Grunt Raibolt e do ataque Psy Impact utilizado pelo Metagross do Rocket Grunt Psycraft.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos consideravelmente o HP dos inimigos comuns na dungeon Abyssal Badlands.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos levemente o HP dos inimigos comuns nas dungeons Murky Cave, Waterfall Cave e Silent Chasm.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Reduzimos consideravelmente o HP dos inimigos Shiny Mega nas 4 dungeons do Mt. Silver.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Observação: Devido a essas alterações, o tempo limite para concluir as dungeons também foi reduzido.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-16-12-2026",
       "date": "16/12/2026",
       "title": "Atualização PXG · 16/12/2026",
