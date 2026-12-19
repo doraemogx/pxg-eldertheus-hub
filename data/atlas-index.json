@@ -8957,8 +8957,8 @@
     },
     {
       "title": "Holders",
-      "revision": 115067,
-      "modified": "2025-12-21T23:03:27Z"
+      "revision": 144869,
+      "modified": "2026-12-18T17:29:06Z"
     },
     {
       "title": "Homem do Progresso",
@@ -25709,7 +25709,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-18T16:51:29.509475+00:00",
+  "checked": "2026-12-19T15:57:57.819904+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
