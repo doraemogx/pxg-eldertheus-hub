@@ -2,6 +2,64 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-20-12-2026",
+      "date": "20/12/2026",
+      "title": "Atualização PXG · 20/12/2026",
+      "body": "Disponível a partir de 21/12/2026 às 07:40 (ajustado ao seu fuso horário). \nAlterações \nAlteramos a tarefa do NPC Ash Ketchum, presente no lobby do evento de Natal, que deixa de ser semanal e passa a ser uma tarefa contínua, com 6 missões em sequência. Antes, eram 3 missões por semana. Cada missão exige concluir uma Rocket Invasion e mantém a mesma recompensa. Ao concluir cada uma, é necessário conversar com o Ash para receber a recompensa e iniciar a próxima. \nMotivo: Essa alteração visa facilitar a visualização e o entendimento do progresso da tarefa. Tarefas periódicas são finalizadas automaticamente assim que o objetivo é cumprido, o que fazia com que muitos jogadores se confundissem sobre seu progresso e acreditassem não ter recebido a recompensa. \nFonte: canal oficial do PokeXGames no Discord. \n20/12 · Terrores da NW em sequência nos Ganhos \nNovo: Terrores da NW em sequência nos Ganhos. Quem faz os Terrores da NW em sequência agora importa o JSON da sessão inteira e escolhe a ordem em que fez; o site divide os drops e os gastos entre os Terrores (o drop exclusivo vai para o Terror dele, o resto em partes iguais), dá para ajustar cada número e os lembretes de todos ficam marcados. Para usar, em &quot;Importar do jogo (JSON)&quot; escolha &quot;Terrores da NW&quot; e depois &quot;Vários em sequência&quot;.",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 21/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Quests e mapas",
+          "kind": "Quests e mapas",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos a tarefa do NPC Ash Ketchum, presente no lobby do evento de Natal, que deixa de ser semanal e passa a ser uma tarefa contínua, com 6 missões em sequência. Antes, eram 3 missões por semana. Cada missão exige concluir uma Rocket Invasion e mantém a mesma recompensa. Ao concluir cada uma, é necessário conversar com o Ash para receber a recompensa e iniciar a próxima.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Motivo: Essa alteração visa facilitar a visualização e o entendimento do progresso da tarefa. Tarefas periódicas são finalizadas automaticamente assim que o objetivo é cumprido, o que fazia com que muitos jogadores se confundissem sobre seu progresso e acreditassem não ter recebido a recompensa.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Fonte: canal oficial do PokeXGames no Discord.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "20/12 · Terrores da NW em sequência nos Ganhos",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Novo: Terrores da NW em sequência nos Ganhos. Quem faz os Terrores da NW em sequência agora importa o JSON da sessão inteira e escolhe a ordem em que fez; o site divide os drops e os gastos entre os Terrores (o drop exclusivo vai para o Terror dele, o resto em partes iguais), dá para ajustar cada número e os lembretes de todos ficam marcados. Para usar, em &quot;Importar do jogo (JSON)&quot; escolha &quot;Terrores da NW&quot; e depois &quot;Vários em sequência&quot;.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-18-12-2026",
       "date": "18/12/2026",
       "title": "Atualização PXG · 18/12/2026",
