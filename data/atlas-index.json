@@ -11092,8 +11092,8 @@
     },
     {
       "title": "Mega Evoluções",
-      "revision": 144730,
-      "modified": "2026-12-17T19:45:59Z"
+      "revision": 144918,
+      "modified": "2026-12-23T15:37:37Z"
     },
     {
       "title": "Mega Excadrill",
@@ -21827,13 +21827,13 @@
     },
     {
       "title": "The Rainbow Hero - Capitulo 4",
-      "revision": 143499,
-      "modified": "2026-11-26T02:39:59Z"
+      "revision": 144916,
+      "modified": "2026-12-22T18:38:00Z"
     },
     {
       "title": "The Rainbow Hero - Capitulo 5",
-      "revision": 143404,
-      "modified": "2026-11-19T19:24:20Z"
+      "revision": 144917,
+      "modified": "2026-12-23T15:28:47Z"
     },
     {
       "title": "The Rainbow Hero - Capitulo 6",
@@ -23752,8 +23752,8 @@
     },
     {
       "title": "Wynaut",
-      "revision": 138652,
-      "modified": "2026-10-03T23:52:46Z"
+      "revision": 144919,
+      "modified": "2026-12-23T15:42:08Z"
     },
     {
       "title": "Wyrdeer",
@@ -25709,7 +25709,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-22T18:04:53.460535+00:00",
+  "checked": "2026-12-23T18:00:27.128664+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
