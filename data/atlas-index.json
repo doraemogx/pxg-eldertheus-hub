@@ -11617,8 +11617,8 @@
     },
     {
       "title": "Mike Quest",
-      "revision": 106010,
-      "modified": "2025-07-22T15:44:45Z"
+      "revision": 144923,
+      "modified": "2026-12-26T16:36:11Z"
     },
     {
       "title": "Milcery",
@@ -17177,8 +17177,8 @@
     },
     {
       "title": "Segredos do Mapa - Orre Chests",
-      "revision": 143796,
-      "modified": "2026-12-01T13:09:58Z"
+      "revision": 144920,
+      "modified": "2026-12-26T15:54:15Z"
     },
     {
       "title": "Segunda sequencia de desafios",
@@ -25709,7 +25709,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-25T17:52:15.267223+00:00",
+  "checked": "2026-12-26T16:55:31.176603+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
