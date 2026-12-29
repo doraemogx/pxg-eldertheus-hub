@@ -23462,8 +23462,8 @@
     },
     {
       "title": "Wes Quest",
-      "revision": 143875,
-      "modified": "2026-12-02T16:26:13Z"
+      "revision": 144924,
+      "modified": "2026-12-29T02:13:12Z"
     },
     {
       "title": "Wes Quest - Boss e Mega Dungeons",
@@ -25709,7 +25709,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-28T21:37:08.004438+00:00",
+  "checked": "2026-12-29T18:57:53.497223+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
