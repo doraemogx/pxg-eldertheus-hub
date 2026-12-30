@@ -2,6 +2,117 @@
   "source": "https://pxgtools.com.br/news",
   "notes": [
     {
+      "id": "pxg-29-12-2026",
+      "date": "29/12/2026",
+      "title": "Atualização PXG · 29/12/2026",
+      "body": "Disponível a partir de 30/12/2026 às 07:40 (ajustado ao seu fuso horário). \nAlterações \nAlteramos os pisos de neve e gelo da dungeon de Natal Napolibark para que não ativem mais o Ski nem reduzam a velocidade de movimentação dos personagens e de seus Pokémon. \nAlteramos os Rocket Chests concedidos por completar a Rocket Invasion para que não sejam mais itens únicos. \nAlteramos o ataque Fire Ball do Fight-the-Bite Meowth, chefe da Rocket Invasion e da dungeon Muchmoney and the runaway Precious, para que lance no máximo 3 bolas de fogo por uso, em alvos aleatórios. Antes, o ataque lançava uma bola de fogo em cada Pokémon ao alcance. \nCorreções \nCorrigimos um erro que permitia atravessar as bordas do mapa da dungeon de Natal Snowball Showdown! com o efeito do Kasib Lum Tea. O item não tem mais efeito dentro da dungeon. \nCorrigimos um erro que fazia com que, em determinadas situações, os escudos dos Pokémon Competitor Delibird e Competitor Ninetales permanecessem ativos por tempo indeterminado na dungeon de Natal Snowball Showdown!. \nCorrigimos um erro que impedia o aparecimento de Snowy Pokémon nos locais de caça de Golett e Golurk no Nightmare World. \nCorrigimos um erro no mapa da dungeon de Natal Operation: Christmas Assault que fazia com que um NPC andasse sobre um item que deveria bloquear a passagem. \nFonte: canal oficial do PokeXGames no Discord.",
+      "sections": [
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Disponível a partir de 30/12/2026 às 07:40 (ajustado ao seu fuso horário).",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos os pisos de neve e gelo da dungeon de Natal Napolibark para que não ativem mais o Ski nem reduzam a velocidade de movimentação dos personagens e de seus Pokémon.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Conteúdo de alta dificuldade",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos os Rocket Chests concedidos por completar a Rocket Invasion para que não sejam mais itens únicos.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Alteramos o ataque Fire Ball do Fight-the-Bite Meowth, chefe da Rocket Invasion e da dungeon Muchmoney and the runaway Precious, para que lance no máximo 3 bolas de fogo por uso, em alvos aleatórios. Antes, o ataque lançava uma bola de fogo em cada Pokémon ao alcance.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Conteúdo de alta dificuldade",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que permitia atravessar as bordas do mapa da dungeon de Natal Snowball Showdown! com o efeito do Kasib Lum Tea. O item não tem mais efeito dentro da dungeon.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "mapStatus": "Mapa oficial ainda não vinculado",
+          "category": "Conteúdo de alta dificuldade",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que fazia com que, em determinadas situações, os escudos dos Pokémon Competitor Delibird e Competitor Ninetales permanecessem ativos por tempo indeterminado na dungeon de Natal Snowball Showdown!.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Conteúdo de alta dificuldade",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro que impedia o aparecimento de Snowy Pokémon nos locais de caça de Golett e Golurk no Nightmare World.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Conteúdo especial / quest",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
+        },
+        {
+          "title": "Dimensional Zone",
+          "kind": "Dimensional Zone",
+          "pokemon": null,
+          "num": null,
+          "change": "Corrigimos um erro no mapa da dungeon de Natal Operation: Christmas Assault que fazia com que um NPC andasse sobre um item que deveria bloquear a passagem.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "mapStatus": "Mapa oficial ainda não vinculado",
+          "category": "Conteúdo de alta dificuldade",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
+        },
+        {
+          "title": "Outras mudanças",
+          "kind": "Outras mudanças",
+          "pokemon": null,
+          "num": null,
+          "change": "Fonte: canal oficial do PokeXGames no Discord.",
+          "impact": "Verificar aplicabilidade ao Raibolt nível 598, levando em conta tipo, perigo, acesso e redução de XP/loot. Não há taxa ou rendimento presumido.",
+          "category": "Outras mudanças",
+          "trainerContext": "Eldertheus · nível 598 · Raibolt · equipe elétrica com cinco Attack T8 e um Attack T7",
+          "verification": "Mecânicas específicas do PXG ainda dependem de confirmação."
+        }
+      ],
+      "source": "https://pxgtools.com.br/news",
+      "sourceType": "Comunicado público reproduzido"
+    },
+    {
       "id": "pxg-20-12-2026",
       "date": "20/12/2026",
       "title": "Atualização PXG · 20/12/2026",
