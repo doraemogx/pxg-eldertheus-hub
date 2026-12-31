@@ -21487,8 +21487,8 @@
     },
     {
       "title": "Technical Machine (TM)",
-      "revision": 144484,
-      "modified": "2026-12-15T16:26:19Z"
+      "revision": 144926,
+      "modified": "2026-12-31T13:39:00Z"
     },
     {
       "title": "Technical Records (TR)",
@@ -25709,7 +25709,7 @@
       "clan": "Ironhard"
     }
   ],
-  "checked": "2026-12-30T19:51:15.906599+00:00",
+  "checked": "2026-12-31T18:54:43.962495+00:00",
   "errors": {
     "quests": "Quest markup changed; retained previous dataset"
   },
